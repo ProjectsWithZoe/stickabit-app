@@ -1,0 +1,44 @@
+{
+  "slug": "bonus",
+  "order": 1,
+  "status": "draft",
+  "question": "I got a bonus. Which debt do I put it on?",
+  "topics": [
+    "paying-off"
+  ],
+  "situation": "Example: a £3,000 bonus, £500 in savings and two loans. One is £2,900 at 19%. The other is £3,400 at 32%.",
+  "options": [
+    {
+      "name": "Clear the smaller loan",
+      "good": "One debt gone, and one less payment to think about.",
+      "but": "The 32% loan still costs about £91 a month in interest."
+    },
+    {
+      "name": "Put it on the 32% loan",
+      "good": "Cuts interest by about £80 a month.",
+      "but": "You still have two payments every month."
+    },
+    {
+      "name": "Keep £1,000 back",
+      "good": "£1,500 ready if something breaks.",
+      "but": "The other £2,000 won’t clear either loan."
+    }
+  ],
+  "ask": [
+    "Which would bother you more: a surprise bill, or two payments every month?",
+    "Does either loan charge a fee for paying early?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: Pay off debt, save or invest first?",
+      "url": "https://www.moneyhelper.org.uk/en/blog/debt-help/pay-off-debt-save-or-invest-first"
+    },
+    {
+      "title": "MoneyHelper: How to reduce your borrowing",
+      "url": "https://www.moneyhelper.org.uk/en/everyday-money/credit/reduce-borrowing-on-credit"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

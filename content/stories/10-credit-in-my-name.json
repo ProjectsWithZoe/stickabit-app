@@ -1,0 +1,48 @@
+{
+  "slug": "credit-in-my-name",
+  "order": 10,
+  "status": "draft",
+  "question": "My mum took out credit in my name",
+  "topics": [
+    "family"
+  ],
+  "situation": "Example: a £1,900 catalogue account you never opened. Your mum says she will pay it, but two payments are late.",
+  "options": [
+    {
+      "name": "Tell the lender",
+      "good": "You are usually not liable for credit taken out through identity fraud, and collection should pause while they look into it.",
+      "but": "They will ask what happened, and your mum’s name may come up."
+    },
+    {
+      "name": "Report it as fraud",
+      "good": "There is an official record to support you.",
+      "but": "It could have consequences for your mum, and you can’t control how far it goes."
+    },
+    {
+      "name": "Settle it in the family",
+      "good": "It stays private, and paying on time avoids more late marks.",
+      "but": "You could end up paying for something you never borrowed."
+    }
+  ],
+  "ask": [
+    "Is there anything else on your credit file you don’t recognise?",
+    "Who could you talk to about this who isn’t involved?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "National Debtline: Dealing with fraud",
+      "url": "https://nationaldebtline.org/get-information/guides/dealing-with-fraud-ew/"
+    },
+    {
+      "title": "StepChange: Debts not in my name",
+      "url": "https://www.stepchange.org/debt-info/your-rights/debts-not-in-my-name.aspx"
+    },
+    {
+      "title": "StepChange: Coerced debt",
+      "url": "https://www.stepchange.org/debt-info/coerced-debt.aspx"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

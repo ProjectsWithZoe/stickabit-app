@@ -1,0 +1,45 @@
+{
+  "slug": "before-a-baby",
+  "order": 14,
+  "status": "draft",
+  "question": "How do we cut back before having a baby?",
+  "topics": [
+    "family",
+    "saving"
+  ],
+  "situation": "Example: a baby due in six months, £1,200 on a card, and one income about to drop.",
+  "options": [
+    {
+      "name": "Try the smaller income now",
+      "good": "You find the tight spots early, and save the difference.",
+      "but": "It is hard to do while you are also buying things for the baby."
+    },
+    {
+      "name": "Buy less, borrow more",
+      "good": "Other parents can tell you what they really used.",
+      "but": "It takes some asking around, and some things you will want new."
+    },
+    {
+      "name": "Check for help",
+      "good": "You might get Universal Credit, Child Benefit or a grant.",
+      "but": "It depends on your income and where you live."
+    }
+  ],
+  "ask": [
+    "Which month will have the least coming in?",
+    "What would you miss most, and could it stay?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: Budgeting when you’re pregnant",
+      "url": "https://www.moneyhelper.org.uk/en/family-and-care/becoming-a-parent/sorting-out-your-money-when-youre-pregnant"
+    },
+    {
+      "title": "MoneyHelper: Maternity leave and pay",
+      "url": "https://www.moneyhelper.org.uk/en/family-and-care/becoming-a-parent/maternity-pay-and-leave"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

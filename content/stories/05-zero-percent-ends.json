@@ -1,0 +1,40 @@
+{
+  "slug": "zero-percent-ends",
+  "order": 5,
+  "status": "draft",
+  "question": "All my debt is at 0%. What happens when it ends?",
+  "topics": [
+    "paying-off"
+  ],
+  "situation": "Example: £3,600 on a 0% card with nine months left. £200 a month is going to it now.",
+  "options": [
+    {
+      "name": "Clear it by the end date",
+      "good": "No interest to pay at all.",
+      "but": "It takes £400 a month, double what goes to it now."
+    },
+    {
+      "name": "Move what’s left",
+      "good": "At £200 a month, £1,800 would be left to move to another 0% card.",
+      "but": "A fee of 2% to 4% would add £36 to £72, and you might not be accepted."
+    },
+    {
+      "name": "Build a pot for it",
+      "good": "The money stays yours until the end date, in case something breaks.",
+      "but": "Anything not cleared by then is charged the card’s standard rate."
+    }
+  ],
+  "ask": [
+    "Do you know the exact date the 0% ends?",
+    "What is the card’s rate after that?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: Transferring your credit card balance",
+      "url": "https://www.moneyhelper.org.uk/en/everyday-money/credit/deciding-whether-to-transfer-your-credit-card-balance"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

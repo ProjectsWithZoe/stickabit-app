@@ -1,0 +1,47 @@
+{
+  "slug": "behind-on-rent",
+  "order": 7,
+  "status": "draft",
+  "question": "I’m behind on rent and my cards are full. What comes first?",
+  "topics": [
+    "stuck",
+    "paying-off"
+  ],
+  "situation": "Example: two months behind on rent, two cards at their limit, and £200 spare this month.",
+  "options": [
+    {
+      "name": "Talk to the landlord",
+      "good": "Rent is called a priority debt because your home could be at risk. Agreeing a plan early shows you are dealing with it.",
+      "but": "The card companies still need an answer, and may add interest and charges."
+    },
+    {
+      "name": "Ask about Breathing Space",
+      "good": "In England and Wales it can pause most enforcement, interest and charges for up to 60 days.",
+      "but": "A debt adviser has to apply for you, and regular bills still need paying."
+    },
+    {
+      "name": "Split what you have",
+      "good": "Everyone gets something this month.",
+      "but": "Rent arrears can keep growing while the money is spread thinly."
+    }
+  ],
+  "ask": [
+    "Has anyone sent you a letter with a date on it?",
+    "Could you call a free adviser today and read that letter to them?"
+  ],
+  "support": [
+    "crisis"
+  ],
+  "sources": [
+    {
+      "title": "National Debtline: If you can’t afford your essential costs",
+      "url": "https://nationaldebtline.org/get-information/guides/cost-living-if-you-cant-afford-essential-costs-ew/"
+    },
+    {
+      "title": "GOV.UK: Breathing Space",
+      "url": "https://www.gov.uk/options-for-dealing-with-your-debts/breathing-space"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

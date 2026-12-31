@@ -1,0 +1,45 @@
+{
+  "slug": "save-in-debt",
+  "order": 3,
+  "status": "draft",
+  "question": "Can I save while I’m in debt?",
+  "topics": [
+    "saving",
+    "paying-off"
+  ],
+  "situation": "Example: £2,000 on a card at 24%, nothing saved, and about £120 spare each month.",
+  "options": [
+    {
+      "name": "Debt first",
+      "good": "Interest, now about £40 a month, falls fastest this way.",
+      "but": "A broken boiler could go straight back on the card."
+    },
+    {
+      "name": "A small cushion first",
+      "good": "About £480 is ready after four months.",
+      "but": "The card keeps costing about £40 a month while you save."
+    },
+    {
+      "name": "A bit of both",
+      "good": "Both numbers move every month.",
+      "but": "Each one moves at half the speed."
+    }
+  ],
+  "ask": [
+    "When did you last have a surprise bill, and how did you pay it?",
+    "Would seeing some savings help you keep going?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: Pay off debt, save or invest first?",
+      "url": "https://www.moneyhelper.org.uk/en/blog/debt-help/pay-off-debt-save-or-invest-first"
+    },
+    {
+      "title": "MoneyHelper: How much to save for an emergency",
+      "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

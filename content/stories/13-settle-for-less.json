@@ -1,0 +1,44 @@
+{
+  "slug": "settle-for-less",
+  "order": 13,
+  "status": "draft",
+  "question": "Should I settle for less than I owe?",
+  "topics": [
+    "paying-off"
+  ],
+  "situation": "Example: £4,000 owed on a defaulted card, and a relative offering £1,600 to help.",
+  "options": [
+    {
+      "name": "Offer the lump sum",
+      "good": "If the lender agrees, the other £2,400 is written off.",
+      "but": "They can refuse, and your credit file can show the debt as partially settled."
+    },
+    {
+      "name": "Keep paying it all",
+      "good": "Your credit file can show the debt as repaid in full.",
+      "but": "At £100 a month it takes at least three years and four months."
+    },
+    {
+      "name": "Talk to an adviser first",
+      "good": "They can check how an offer fits with your other debts.",
+      "but": "It takes a little time, and the money may not wait forever."
+    }
+  ],
+  "ask": [
+    "Would the lender confirm it in writing before you send anything?",
+    "Do you owe anyone else who would need to be told?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "National Debtline: Full and final settlement offers",
+      "url": "https://nationaldebtline.org/get-information/guides/full-and-final-settlement-offers-ew/"
+    },
+    {
+      "title": "StepChange: Settlement offers",
+      "url": "https://www.stepchange.org/debt-info/settlement-offers-to-creditors.aspx"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

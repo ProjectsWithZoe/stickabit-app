@@ -1,0 +1,49 @@
+{
+  "slug": "start-again",
+  "order": 15,
+  "status": "draft",
+  "question": "I spent all my savings. How do I start again?",
+  "topics": [
+    "saving",
+    "stuck"
+  ],
+  "situation": "Example: £4,500 of savings went on a car repair and three months between jobs. Work has started again.",
+  "options": [
+    {
+      "name": "Start tiny",
+      "good": "£10 a week is £520 in a year, and any amount counts.",
+      "but": "It can feel slow next to what you had."
+    },
+    {
+      "name": "Set an amount on payday",
+      "good": "It is saved before you can spend it.",
+      "but": "Set it too high and it may come straight back out."
+    },
+    {
+      "name": "See if Help to Save fits",
+      "good": "The government adds 50p for every £1 you save.",
+      "but": "It is only for some people who get Universal Credit, and the bonus takes two years to arrive."
+    }
+  ],
+  "ask": [
+    "Did the savings do the job they were there for?",
+    "What is the first amount that would let you breathe out?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "StepChange: How to save for an emergency",
+      "url": "https://www.stepchange.org/debt-info/how-to-save-for-an-emergency.aspx"
+    },
+    {
+      "title": "GOV.UK: Help to Save",
+      "url": "https://www.gov.uk/get-help-savings-low-income"
+    },
+    {
+      "title": "MoneyHelper: How much to save for an emergency",
+      "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

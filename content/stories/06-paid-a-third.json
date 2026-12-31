@@ -1,0 +1,41 @@
+{
+  "slug": "paid-a-third",
+  "order": 6,
+  "status": "draft",
+  "question": "I’ve paid off a third. Why does it feel like nothing?",
+  "topics": [
+    "stuck",
+    "paying-off"
+  ],
+  "situation": "Example: £9,000 at the start, £3,000 paid off over 14 months, and £6,000 to go.",
+  "options": [
+    {
+      "name": "Look back, not ahead",
+      "good": "£3,000 is about £214 for every month you kept going.",
+      "but": "It does not change how long the rest will take."
+    },
+    {
+      "name": "Mark a milestone",
+      "good": "The next £500 is much closer than the last £6,000.",
+      "but": "Small targets can start to feel endless too."
+    },
+    {
+      "name": "Make room for one treat",
+      "good": "A small planned treat can make a long plan easier to keep.",
+      "but": "£20 a month is £240 a year that does not go to the debt."
+    }
+  ],
+  "ask": [
+    "What would the you of 14 months ago say about today?",
+    "Is it the money that is tiring, or doing it alone?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: Managing your money",
+      "url": "https://www.moneyhelper.org.uk/en/everyday-money/budgeting/beginners-guide-to-managing-your-money"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

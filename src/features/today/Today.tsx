@@ -2,7 +2,7 @@
 
 import { useRef, useState } from 'react';
 import { useAppData } from '@/data/useAppData';
-import { addLog, newId, removeLog, restoreDebt } from '@/domain/actions';
+import { addLog, newId, removeLog, restoreDebt, tickStep } from '@/domain/actions';
 import { monthName } from '@/domain/days';
 import { activeDebts, activeGoals } from '@/domain/totals';
 import type { DayKey, Log } from '@/domain/types';
@@ -18,6 +18,7 @@ import { DebtList } from './DebtList';
 import { LoggedScreen } from './LoggedScreen';
 import { LogForm, type Amount } from './LogForm';
 import { MonthSheet } from './MonthSheet';
+import { StepCard } from './StepCard';
 import { StickerPicker } from './StickerPicker';
 import styles from './today.module.css';
 import { Totals } from './Totals';
@@ -68,6 +69,18 @@ export function Today() {
     }
   };
 
+  const tick = async () => {
+    const id = newId();
+    let made: Log | undefined;
+    const ok = await change((d, now) => {
+      const next = tickStep(d, { id, on: now.today, at: now.at });
+      made = next.logs.find((l) => l.id === id);
+      return next;
+    });
+    setFailed(!ok);
+    if (ok && made) setOpen({ what: 'logged', log: made });
+  };
+
   const putDebtBack = async (id: string) => {
     const ok = await change((d) => restoreDebt(d, id));
     setFailed(!ok);
@@ -79,6 +92,7 @@ export function Today() {
       <ScreenHeader title={monthName(shown)} />
       <MonthSheet data={data} today={today} month={shown} onMonth={(day) => setMonth(day.slice(0, 7) === today.slice(0, 7) ? null : day)} onDay={(on) => setOpen({ what: 'day', on })} />
 
+      <StepCard data={data} today={today} onTick={() => void tick()} />
       <section className={styles.pick}>
         <h2>Pick today’s sticker</h2>
         <StickerPicker hasDebts={activeDebts(data).length > 0} onPick={(kind) => void pick(kind)} />

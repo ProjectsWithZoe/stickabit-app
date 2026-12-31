@@ -1,0 +1,49 @@
+{
+  "slug": "maternity-pay",
+  "order": 8,
+  "status": "draft",
+  "question": "I’m on maternity pay and in debt. Where do I start?",
+  "topics": [
+    "family",
+    "paying-off"
+  ],
+  "situation": "Example: pay has dropped to £194.32 a week after the first six weeks. Card payments are £210 a month.",
+  "options": [
+    {
+      "name": "Tell the lenders early",
+      "good": "Some agree lower payments or a short break.",
+      "but": "A break can show on your credit file, and interest may still be added."
+    },
+    {
+      "name": "Check what you can claim",
+      "good": "Universal Credit or Child Benefit might add to what comes in.",
+      "but": "It depends on your household, and a claim takes time."
+    },
+    {
+      "name": "Drop to the minimum for now",
+      "good": "It frees cash for the months with less pay.",
+      "but": "Interest keeps being added, so the debt lasts longer."
+    }
+  ],
+  "ask": [
+    "Which month will be the tightest, and what is due then?",
+    "Does your employer pay anything on top of statutory pay?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: Maternity leave and pay",
+      "url": "https://www.moneyhelper.org.uk/en/family-and-care/becoming-a-parent/maternity-pay-and-leave"
+    },
+    {
+      "title": "StepChange: Credit card debt",
+      "url": "https://www.stepchange.org/debt-info/credit-card-debt.aspx"
+    },
+    {
+      "title": "MoneyHelper: Budgeting when you’re pregnant",
+      "url": "https://www.moneyhelper.org.uk/en/family-and-care/becoming-a-parent/sorting-out-your-money-when-youre-pregnant"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "earn-well",
+  "order": 12,
+  "status": "draft",
+  "question": "I earn well. Why am I always broke?",
+  "topics": [
+    "stuck",
+    "saving"
+  ],
+  "situation": "Example: £3,200 a month after tax, £650 going on cards and a car, and nothing left by the 20th.",
+  "options": [
+    {
+      "name": "Keep a spending diary",
+      "good": "Four weeks of notes shows where it really goes.",
+      "but": "It is a bit of a chore, and the answer may sting."
+    },
+    {
+      "name": "Split it on payday",
+      "good": "Bills, debt and savings leave first, so what’s left is yours.",
+      "but": "Get the split wrong and you may have to move money back."
+    },
+    {
+      "name": "Look at the fixed costs",
+      "good": "One change, like a phone deal, saves money every month.",
+      "but": "Contracts can take months to end, and some charge you to leave."
+    }
+  ],
+  "ask": [
+    "What do you spend the most on in the first week after payday?",
+    "What would you want the money to be doing instead?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: Managing your money",
+      "url": "https://www.moneyhelper.org.uk/en/everyday-money/budgeting/beginners-guide-to-managing-your-money"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

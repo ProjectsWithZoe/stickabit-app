@@ -7,7 +7,9 @@
   },
   "scripts": {
     "dev": "next dev",
+    "dev:drafts": "SHOW_DRAFTS=1 next dev",
     "build": "next build",
+    "build:drafts": "SHOW_DRAFTS=1 next build",
     "test": "vitest run",
     "e2e": "playwright test",
     "typecheck": "next typegen && tsc --noEmit",

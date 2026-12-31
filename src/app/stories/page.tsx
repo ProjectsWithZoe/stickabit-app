@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
-import { ScreenHeader } from '@/ui/ScreenHeader';
+import { loadStories } from '@/content/stories';
+import { StoryList } from '@/features/stories/StoryList';
 
-export const metadata: Metadata = { title: 'Stories' };
+export const metadata: Metadata = { title: 'People like me' };
 
 export default function Page() {
-  return <ScreenHeader title="People like me" />;
+  return <StoryList stories={loadStories()} />;
 }

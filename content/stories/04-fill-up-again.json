@@ -1,0 +1,45 @@
+{
+  "slug": "fill-up-again",
+  "order": 4,
+  "status": "draft",
+  "question": "We clear the cards, then fill them up again",
+  "topics": [
+    "stuck",
+    "family"
+  ],
+  "situation": "Example: a couple who have cleared £4,000 of card debt twice in five years. It is back to £2,300.",
+  "options": [
+    {
+      "name": "Lower the limits",
+      "good": "There is less room for it to build back up.",
+      "but": "There is less to fall back on, and a change can affect your credit file."
+    },
+    {
+      "name": "Agree fun money",
+      "good": "You both know what is free to spend, with no guilt.",
+      "but": "It means a money chat every month, even in tight ones."
+    },
+    {
+      "name": "Find the trigger",
+      "good": "A four-week spending diary can show when it happens.",
+      "but": "It takes weeks, and does not lower the balance by itself."
+    }
+  ],
+  "ask": [
+    "What was going on the last time the balance went up?",
+    "Is it one big thing each time, or lots of small ones?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "StepChange: Credit card debt",
+      "url": "https://www.stepchange.org/debt-info/credit-card-debt.aspx"
+    },
+    {
+      "title": "MoneyHelper: Managing your money",
+      "url": "https://www.moneyhelper.org.uk/en/everyday-money/budgeting/beginners-guide-to-managing-your-money"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

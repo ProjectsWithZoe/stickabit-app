@@ -1,0 +1,49 @@
+{
+  "slug": "stop-paying",
+  "order": 2,
+  "status": "draft",
+  "question": "What if I just stop paying my cards?",
+  "topics": [
+    "paying-off",
+    "stuck"
+  ],
+  "situation": "Example: £6,000 across three cards. The minimum payments come to £150 a month, and money runs out before payday.",
+  "options": [
+    {
+      "name": "Ask for a payment plan",
+      "good": "A lender may look at your budget and agree payments you can afford.",
+      "but": "They can say no, and an arrangement may show on your credit file."
+    },
+    {
+      "name": "Keep to the minimum",
+      "good": "Your accounts stay up to date.",
+      "but": "Minimums can be less than the interest added, so the debt may barely move."
+    },
+    {
+      "name": "Stop paying",
+      "good": "There is more for food and rent this month.",
+      "but": "Interest keeps building. A default stays on your credit file for six years, and court action can follow."
+    }
+  ],
+  "ask": [
+    "Is this a tight month, or does it happen every month?",
+    "Have the lenders heard from you yet?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "StepChange: Credit card debt",
+      "url": "https://www.stepchange.org/debt-info/credit-card-debt.aspx"
+    },
+    {
+      "title": "StepChange: Default notices and missed payments",
+      "url": "https://www.stepchange.org/debt-info/debt-collection/default-notices-and-missed-payments.aspx"
+    },
+    {
+      "title": "StepChange: Persistent debt",
+      "url": "https://www.stepchange.org/persistent-debt.aspx"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

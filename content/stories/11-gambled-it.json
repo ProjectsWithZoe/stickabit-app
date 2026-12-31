@@ -1,0 +1,44 @@
+{
+  "slug": "gambled-it",
+  "order": 11,
+  "status": "draft",
+  "question": "I gambled it, and now I owe it. Can I come back from this?",
+  "topics": [
+    "stuck",
+    "paying-off"
+  ],
+  "situation": "Example: £8,000 borrowed on two loans over six months, most of it lost on betting apps.",
+  "options": [
+    {
+      "name": "Put blocks in place",
+      "good": "Your bank may block gambling payments, and GAMSTOP covers all online gambling companies licensed in the UK.",
+      "but": "Blocks do not touch the debt, and they do not cover everything."
+    },
+    {
+      "name": "Tell someone you trust",
+      "good": "You are not carrying it alone, and they could look after your money for a while.",
+      "but": "It is a hard conversation to start."
+    },
+    {
+      "name": "Get help with both",
+      "good": "A debt adviser who knows about the gambling can shape the help around it.",
+      "but": "It takes more than one call, and things can feel slow at first."
+    }
+  ],
+  "ask": [
+    "What time of day is it hardest?",
+    "Who would you want to know, if telling them was easy?"
+  ],
+  "support": [
+    "crisis",
+    "gambling"
+  ],
+  "sources": [
+    {
+      "title": "MoneyHelper: Tackling problem gambling and debt",
+      "url": "https://www.moneyhelper.org.uk/en/money-troubles/dealing-with-debt/tackling-problem-gambling-and-debt"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

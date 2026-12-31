@@ -22,10 +22,13 @@ A static Next.js site (`output: 'export'`, no server) for people in the UK payin
 - `src/data`: saving on the device.
 - `src/ui`: shared pieces in the sticker look, each with a CSS module. Colours come from the tokens in `src/app/globals.css`.
 - `src/features`: one folder per screen. `src/app` holds thin routes.
-- `content/stories`: story files. Only `"status": "ready"` ones are built.
+- `content/stories`: story files. Only `"status": "ready"` ones are built, and a build with none stops. Never mark one ready, or set `adviserChecked`, unless a person says it has been checked. `lastChecked` is the day they checked it.
+- `src/config.ts`: app name and help contacts, with the date the numbers were read.
 
 ## Commands
 
-`npm run dev`, `npm test`, `npm run typecheck`, `npm run lint`, `npm run build && npm run e2e`
+`npm run dev:drafts`, `npm test`, `npm run typecheck`, `npm run lint`, `npm run build:drafts && npm run e2e`
+
+The `:drafts` versions show draft stories. Use plain `npm run build` for the public site.
 
 TypeScript stays on 6.0 and ESLint on 9 until `eslint-config-next` supports newer ones.

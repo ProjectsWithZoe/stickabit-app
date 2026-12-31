@@ -1,0 +1,45 @@
+{
+  "slug": "partners-debt",
+  "order": 9,
+  "status": "draft",
+  "question": "My partner isn’t paying off their debt",
+  "topics": [
+    "family",
+    "stuck"
+  ],
+  "situation": "Example: one partner owes £5,500 in their own name and has stopped opening the letters. The other pays most of the bills.",
+  "options": [
+    {
+      "name": "Keep money separate",
+      "good": "A debt in their name stays theirs, even if you are married.",
+      "but": "Shared bills can still go short if their money runs out."
+    },
+    {
+      "name": "Make a plan together",
+      "good": "You both see the whole picture, with no surprises.",
+      "but": "It can feel like checking up, and you may end up carrying more of it."
+    },
+    {
+      "name": "They talk to a free adviser",
+      "good": "Someone outside the relationship can go through it with them.",
+      "but": "It only works if they want to call."
+    }
+  ],
+  "ask": [
+    "Is any of the debt, or a bank account, in both your names?",
+    "Do you feel safe talking to them about money? If not, StepChange can talk it through in confidence."
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "StepChange: How joint debts affect you",
+      "url": "https://www.stepchange.org/debt-info/how-joint-debts-affect-me.aspx"
+    },
+    {
+      "title": "StepChange: Coerced debt",
+      "url": "https://www.stepchange.org/debt-info/coerced-debt.aspx"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}
