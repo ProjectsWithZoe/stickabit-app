@@ -1,0 +1,10 @@
+.header { padding: 18px var(--gutter) 0; }
+.header > p { margin-top: 10px; font-size: 18px; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.title { font-size: clamp(27px, 8.4vw, 34px); min-width: 0; }
+.big { margin-top: 16px; font-size: clamp(32px, 10.5vw, 43px); line-height: 1.04; }
+.help {
+  flex: none; min-height: 44px; padding: 0 18px; display: inline-flex; align-items: center;
+  border: 2px solid var(--ink); border-radius: 22px; font-weight: 800; font-size: 16px; text-decoration: none;
+}
+.back { min-height: 44px; display: inline-flex; align-items: center; gap: 6px; font-weight: 800; text-decoration: none; }

@@ -1,0 +1,14 @@
+.sticker {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid var(--white);
+  box-shadow: var(--drop) var(--drop) 0 var(--ink);
+  transform: rotate(var(--tilt));
+}
+.pay { background: var(--pink); color: var(--white); border-radius: 50%; }
+.save { background: var(--lime); color: var(--ink); border-radius: 30%; }
+.skip { background: var(--ink); color: var(--white); border-radius: 30% 50% 50% 50%; }
+.hard { background: var(--sky); color: var(--ink); border-radius: 50% 50% 22% 22%; }
+.step { background: var(--blush); color: var(--ink); border-radius: 50% 22% 50% 22%; }

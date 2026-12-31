@@ -1,0 +1,16 @@
+.sheet {
+  width: min(480px, 100%);
+  max-width: 100%;
+  max-height: 92dvh;
+  margin: auto auto 0;
+  padding: 20px var(--gutter) 28px;
+  border: 0;
+  border-radius: 24px 24px 0 0;
+  background: var(--paper);
+  color: var(--ink);
+  overflow-y: auto;
+}
+.sheet::backdrop { background: rgb(27 24 19 / 0.6); }
+.head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+.head h2 { font-size: 25px; padding-top: 8px; min-width: 0; }
+.head button { flex: none; }

@@ -1,0 +1,14 @@
+.card {
+  min-width: 0;
+  padding: 16px;
+  border: 6px solid var(--white);
+  border-radius: 18px;
+  box-shadow: 5px 6px 0 var(--ink);
+  transform: rotate(var(--tilt));
+}
+.lime { background: var(--lime); }
+.ink { background: var(--ink); color: var(--white); }
+.pink { background: var(--pink); color: var(--white); }
+.white { background: var(--white); }
+.sky { background: var(--sky); }
+.blush { background: var(--blush); }

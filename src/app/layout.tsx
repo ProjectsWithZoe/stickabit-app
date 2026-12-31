@@ -1,0 +1,28 @@
+import type { Metadata, Viewport } from 'next';
+import '@fontsource/bowlby-one-sc/latin-400.css';
+import '@fontsource-variable/sofia-sans/wght.css';
+import './globals.css';
+import { APP_DESCRIPTION, APP_NAME } from '@/config';
+import { Nav } from '@/ui/Nav';
+
+export const metadata: Metadata = {
+  title: { default: APP_NAME, template: `%s | ${APP_NAME}` },
+  description: APP_DESCRIPTION,
+  referrer: 'no-referrer',
+};
+
+export const viewport: Viewport = { themeColor: '#f5f0e7', width: 'device-width', initialScale: 1, viewportFit: 'cover' };
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en-GB">
+      <body>
+        <a href="#main" className="skip">Skip to content</a>
+        <div className="shell">
+          <main id="main">{children}</main>
+          <Nav />
+        </div>
+      </body>
+    </html>
+  );
+}
