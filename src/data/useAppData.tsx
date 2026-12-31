@@ -66,6 +66,8 @@ export function AppDataProvider({ children }: { children: React.ReactNode }) {
     window.addEventListener('focus', tick);
     return () => {
       other?.close();
+      // Work still finishing must not post to a closed channel.
+      channel.current = null;
       clearInterval(timer);
       document.removeEventListener('visibilitychange', tick);
       window.removeEventListener('focus', tick);

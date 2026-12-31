@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import { act, render, screen, waitFor } from '@testing-library/react';
 import { addLog } from '@/domain/actions';
 import { emptyData } from '@/domain/types';
-import { changeData, clearData, replaceData } from './store';
+import { changeData, clearData, loadData, replaceData } from './store';
 import { AppDataProvider, useAppData, type AppDataValue } from './useAppData';
 
 const latest: Record<string, AppDataValue> = {};
@@ -92,4 +92,27 @@ test('a tab that finds its sample data gone never saves into it', async () => {
   await act(async () => { ok = await latest.one!.change((d, now) => addLog(d, { kind: 'hard', on: now.today, at: now.at }, now.today)); });
   expect(ok).toBe(false);
   expect(await screen.findByText(/ready 0 .* real/)).toBeVisible();
+});
+
+test('a save that finishes after the screen closes still reports success', async () => {
+  const { unmount } = open();
+  await screen.findByText(/ready 0/);
+  const saving = latest.one!.change((d, now) => addLog(d, { kind: 'hard', on: now.today, at: now.at }, now.today));
+  unmount();
+  expect(await saving).toBe(true);
+  expect((await loadData('real')).logs).toHaveLength(1);
+});
+
+test('entering or leaving sample data can finish after the screen closes', async () => {
+  const first = open();
+  await screen.findByText(/ready 0/);
+  const entering = latest.one!.enterSample();
+  first.unmount();
+  await expect(entering).resolves.toBe(true);
+
+  const second = open();
+  await screen.findByText(/ready .* sample/);
+  const leaving = latest.one!.leaveSample();
+  second.unmount();
+  await expect(leaving).resolves.toBeUndefined();
 });
