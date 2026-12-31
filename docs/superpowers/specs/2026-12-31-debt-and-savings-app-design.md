@@ -80,7 +80,7 @@ This tab is optional, and Today works fully without it. People can enter what th
 
 ### People like me
 
-A list of stories, some made up and some based on posts, titled with the questions people ask. Everyone sees the same stories in the same order and can filter by topic.
+A list of stories, some made up and some based on posts, titled with the questions people ask. Everyone sees the same stories in the same order: UK first, then those that do not say, then the US and other countries. They can filter by topic and country, and the list opens 20 at a time.
 
 ```
  "Should I use my savings to clear my card?"

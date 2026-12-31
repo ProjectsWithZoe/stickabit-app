@@ -1,4 +1,8 @@
-.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.group { margin-top: 16px; }
+.label { margin-bottom: 6px; font-size: 15px; font-weight: 700; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.count { margin-top: 16px; font-weight: 700; }
+.more { padding: 28px var(--gutter) 0; }
 .filter { min-height: 44px; padding: 0 16px; border: 2px solid var(--ink); border-radius: 22px; background: transparent; font-weight: 700; font-size: 16px; }
 .filter[aria-pressed='true'] { background: var(--ink); color: var(--white); }
 .list { display: flex; flex-direction: column; gap: 22px; padding: 24px var(--gutter) 0; }

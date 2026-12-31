@@ -7,7 +7,7 @@ import { twoDebts } from '@/domain/fixtures';
 import { emptyData } from '@/domain/types';
 import { blockSaving, renderWith, setToday } from '../../../test/render';
 import { Home } from '../welcome/Home';
-import { toListItem } from './listItem';
+import { toList } from './listItem';
 import { StoryList } from './StoryList';
 import { StoryPage } from './StoryPage';
 
@@ -22,13 +22,60 @@ const story = (patch: Partial<Story> = {}): Story => ({
 });
 const tap = (name: string | RegExp) => userEvent.click(screen.getByRole('button', { name }));
 
-test('filters keep the order', async () => {
-  await renderWith(<StoryList stories={[story(), story({ slug: 'b', question: 'Two?', topics: ['behind'] }), story({ slug: 'c', question: 'Three?', topics: ['spending', 'saving'] })].map(toListItem)} />);
-  await tap('Saving');
-  expect(screen.getAllByRole('heading', { level: 2 }).map((h) => h.textContent)).toEqual(['One?', 'Three?']);
-  expect(screen.getByRole('button', { name: 'Saving' })).toHaveAttribute('aria-pressed', 'true');
-  await tap('All');
-  expect(screen.getAllByRole('heading', { level: 2 })).toHaveLength(3);
+const questions = () => screen.queryAllByRole('heading', { level: 2 }).map((h) => h.textContent);
+const pick = (group: string, name: string) => userEvent.click(within(screen.getByRole('group', { name: group })).getByRole('button', { name }));
+const mixed = () => toList([
+  story({ slug: 'a', order: 1, question: 'US saving?', country: 'US' }),
+  story({ slug: 'b', order: 2, question: 'Canada?', country: 'other' }),
+  story({ slug: 'c', order: 3, question: 'Not stated?', country: null }),
+  story({ slug: 'd', order: 4, question: 'UK behind?', topics: ['behind'] }),
+  story({ slug: 'e', order: 5, question: 'UK saving?', topics: ['spending', 'saving'] }),
+]);
+const many = (n: number) => toList(Array.from({ length: n }, (_, i) => story({ slug: `s${i + 1}`, order: i + 1, question: `Story ${i + 1}?`, country: i < 25 ? 'UK' : 'US' })));
+
+test('UK stories come first, then not stated, then US, then other', async () => {
+  await renderWith(<StoryList stories={mixed()} />);
+  expect(questions()).toEqual(['UK behind?', 'UK saving?', 'Not stated?', 'US saving?', 'Canada?']);
+});
+
+test('topic and country work together, start on All and say how many there are', async () => {
+  await renderWith(<StoryList stories={mixed()} />);
+  for (const group of ['Topic', 'Country']) expect(within(screen.getByRole('group', { name: group })).getByRole('button', { name: 'All' })).toHaveAttribute('aria-pressed', 'true');
+  expect(screen.getByRole('status')).toHaveTextContent('5 stories');
+  await pick('Topic', 'Saving');
+  expect(questions()).toEqual(['UK saving?', 'Not stated?', 'US saving?', 'Canada?']);
+  await pick('Country', 'UK');
+  expect(questions()).toEqual(['UK saving?']);
+  expect(screen.getByRole('status')).toHaveTextContent(/^1 story$/);
+  await pick('Country', 'Other or not stated');
+  expect(questions()).toEqual(['Not stated?', 'Canada?']);
+  await pick('Topic', 'Behind on payments');
+  expect(questions()).toEqual([]);
+  expect(screen.getByRole('status')).toHaveTextContent('No stories here. Try another topic or country.');
+  await pick('Topic', 'All');
+  await pick('Country', 'All');
+  expect(questions()).toHaveLength(5);
+});
+
+test('a long list opens 20 at a time and moves focus to the first new story', async () => {
+  await renderWith(<StoryList stories={many(45)} />);
+  expect(questions()).toHaveLength(20);
+  expect(screen.getByRole('status')).toHaveTextContent('45 stories');
+  await tap('Show more');
+  expect(questions()).toHaveLength(40);
+  expect(screen.getByRole('link', { name: /^Story 21\?/ })).toHaveFocus();
+  await tap('Show more');
+  expect(questions()).toHaveLength(45);
+  expect(screen.queryByRole('button', { name: 'Show more' })).toBeNull();
+});
+
+test('changing a filter goes back to the first 20', async () => {
+  await renderWith(<StoryList stories={many(60)} />);
+  await tap('Show more');
+  await pick('Country', 'US');
+  expect(questions()).toHaveLength(20);
+  expect(questions()[0]).toBe('Story 26?');
+  expect(within(screen.getByRole('group', { name: 'Country' })).getByRole('button', { name: 'US' })).toHaveFocus();
 });
 
 test('options look alike: same heading level, same classes apart from colour, good and but on each', async () => {
@@ -58,7 +105,7 @@ test('each page says where the story came from', async () => {
 });
 
 test('the list does not call every story made up', async () => {
-  await renderWith(<StoryList stories={[toListItem(story())]} />);
+  await renderWith(<StoryList stories={toList([story()])} />);
   expect(screen.getByText(/Some are made-up examples and some are based on posts people shared online/)).toBeVisible();
 });
 
