@@ -1,7 +1,7 @@
 {
   "slug": "siblings-and-an-inheritance",
   "order": 150,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "My brother and sister will each inherit over $200,000. How could it last them?",
@@ -55,7 +55,16 @@
     "How much would rent cost each year?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "Investor.gov: Annuities (US)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/insurance-products/annuities"
+    },
+    {
+      "title": "MyCreditUnion.gov: Guide to budgeting and savings (US)",
+      "url": "https://mycreditunion.gov/brochure-publications/brochure/money-basics-guide-budgeting-and-savings"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

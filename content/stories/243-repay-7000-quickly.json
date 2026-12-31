@@ -1,7 +1,7 @@
 {
   "slug": "repay-7000-quickly",
   "order": 243,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "other",
   "question": "I have 7,000 of credit to repay. How can I do it quickly?",
@@ -54,7 +54,12 @@
     "What is left after bills each month?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

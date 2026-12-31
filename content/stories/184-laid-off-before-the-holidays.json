@@ -1,7 +1,7 @@
 {
   "slug": "laid-off-before-the-holidays",
   "order": 184,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "Our only wage has stopped and we have a small child. What do we sort out first?",
@@ -52,7 +52,16 @@
     "How long would the savings cover them?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "USAGov: Unemployment benefits (US)",
+      "url": "https://www.usa.gov/unemployment-benefits"
+    },
+    {
+      "title": "USAGov: Food assistance (US)",
+      "url": "https://www.usa.gov/food-help"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

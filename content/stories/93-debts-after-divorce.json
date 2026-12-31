@@ -1,7 +1,7 @@
 {
   "slug": "debts-after-divorce",
   "order": 93,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I earn $85,000 after a divorce and it all goes on debt. What else is there besides settling?",
@@ -67,7 +67,16 @@
     "What is the car worth compared with the loan?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    },
+    {
+      "title": "MyCreditUnion.gov: Auto loans (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/auto-loans"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

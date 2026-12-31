@@ -1,7 +1,7 @@
 {
   "slug": "laid-off-and-400-behind",
   "order": 189,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I’ve been laid off and I’m $400 behind. What can I do this week?",
@@ -54,7 +54,16 @@
     "Is there a last payday still to come?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "USAGov: Unemployment benefits (US)",
+      "url": "https://www.usa.gov/unemployment-benefits"
+    },
+    {
+      "title": "USAGov: Help with utility bills (US)",
+      "url": "https://www.usa.gov/help-with-bills"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

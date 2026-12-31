@@ -1,7 +1,7 @@
 {
   "slug": "first-job-high-interest",
   "order": 86,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "My first job pays well but $600 a month goes on interest. What are the ways out?",
@@ -90,7 +90,12 @@
     "Are any more course costs due?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

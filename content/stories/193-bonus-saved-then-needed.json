@@ -1,7 +1,7 @@
 {
   "slug": "bonus-saved-then-needed",
   "order": 193,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I saved $200 of a bonus and needed it for food a week later. Is saving still worth it?",
@@ -48,7 +48,16 @@
     "What would $200 have covered if it had stayed?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "USAGov: Food assistance (US)",
+      "url": "https://www.usa.gov/food-help"
+    },
+    {
+      "title": "Investor.gov: Figure out your finances (US)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/figure-out-your-finances"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

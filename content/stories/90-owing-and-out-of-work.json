@@ -1,7 +1,7 @@
 {
   "slug": "owing-and-out-of-work",
   "order": 90,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I owe $50,000 and have just lost my job. What can I do first?",
@@ -59,7 +59,12 @@
     "Which bills are due in the next two weeks?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "first-card-cleared",
   "order": 123,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I cleared my smallest card, $640. Where does that payment go now?",
@@ -54,7 +54,16 @@
     "What is the next balance on your list?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "LawHelp Minnesota: Dealing with debt (US, Minnesota)",
+      "url": "https://www.lawhelpmn.org/self-help-library/booklet/dealing-debt"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

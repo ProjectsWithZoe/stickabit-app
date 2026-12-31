@@ -1,7 +1,7 @@
 {
   "slug": "large-payment-due",
   "order": 68,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "A large part of what I owe is due within days. How can that be handled?",
@@ -57,7 +57,12 @@
   "support": [
     "gambling"
   ],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "LawHelp Minnesota: Dealing with debt (US, Minnesota)",
+      "url": "https://www.lawhelpmn.org/self-help-library/booklet/dealing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

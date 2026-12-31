@@ -1,7 +1,7 @@
 {
   "slug": "two-court-claims",
   "order": 75,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "Two old debts have gone to court and I can’t keep up with a deal. What are the choices?",
@@ -65,7 +65,16 @@
     "How much is left after food, housing and the car?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "LawHelp Minnesota: Dealing with debt (US, Minnesota)",
+      "url": "https://www.lawhelpmn.org/self-help-library/booklet/dealing-debt"
+    },
+    {
+      "title": "United States Courts: Chapter 7 bankruptcy basics (US)",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

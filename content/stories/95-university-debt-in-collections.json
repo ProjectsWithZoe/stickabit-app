@@ -1,7 +1,7 @@
 {
   "slug": "university-debt-in-collections",
   "order": 95,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "Do I pay $150 a month for six years or save up to settle?",
@@ -61,7 +61,16 @@
     "How much could you save in a year?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "LawHelp Minnesota: Dealing with debt (US, Minnesota)",
+      "url": "https://www.lawhelpmn.org/self-help-library/booklet/dealing-debt"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "relatives-on-the-list",
   "order": 227,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I owe family money and they will get a bankruptcy letter. Do I tell them first?",
@@ -54,7 +54,16 @@
     "When will the letters go out?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "United States Courts: Chapter 7 bankruptcy basics (US)",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics"
+    },
+    {
+      "title": "United States Courts: Discharge in bankruptcy (US)",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/discharge-bankruptcy-bankruptcy-basics"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

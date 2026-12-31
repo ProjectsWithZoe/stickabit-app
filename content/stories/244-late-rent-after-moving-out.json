@@ -1,7 +1,7 @@
 {
   "slug": "late-rent-after-moving-out",
   "order": 244,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I moved out, but three months of unpaid rent is on my credit file. How do I fix it?",
@@ -47,7 +47,16 @@
     "Which emails show the notice you gave?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "USAGov: Dispute errors on your credit report (US)",
+      "url": "https://www.usa.gov/credit-report-errors"
+    },
+    {
+      "title": "LawHelp Minnesota: Tenants' rights (US, Minnesota)",
+      "url": "https://www.lawhelpmn.org/self-help-library/booklet/tenants-rights-minnesota"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

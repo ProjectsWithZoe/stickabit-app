@@ -1,7 +1,7 @@
 {
   "slug": "moving-in-with-family-to-save",
   "order": 144,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "We owe $18,000 with a second child coming. Does moving in with family help?",
@@ -64,7 +64,16 @@
     "How much of the debt could go in a year and a half?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "LawHelp Minnesota: Tenants' rights (US, Minnesota)",
+      "url": "https://www.lawhelpmn.org/self-help-library/booklet/tenants-rights-minnesota"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

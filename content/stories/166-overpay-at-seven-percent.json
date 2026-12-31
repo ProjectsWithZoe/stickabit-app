@@ -1,7 +1,7 @@
 {
   "slug": "overpay-at-seven-percent",
   "order": 166,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "My mortgage rate is just over 7%. Does spare money go there or into investments?",
@@ -55,7 +55,16 @@
     "What would you do if rates fell?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "Investor.gov: Diversify your investments (US)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/diversify-your-investments"
+    },
+    {
+      "title": "Investor.gov: Gauge your risk tolerance (US)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/gauge-your-risk-tolerance"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

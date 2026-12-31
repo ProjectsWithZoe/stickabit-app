@@ -1,7 +1,7 @@
 {
   "slug": "how-much-to-save-each-month",
   "order": 154,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I save $600 a month from $3,800. Is it worth pushing for $1,000?",
@@ -65,7 +65,16 @@
     "How many months would $5,000 cover?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Guide to budgeting and savings (US)",
+      "url": "https://mycreditunion.gov/brochure-publications/brochure/money-basics-guide-budgeting-and-savings"
+    },
+    {
+      "title": "Investor.gov: Figure out your finances (US)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/figure-out-your-finances"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

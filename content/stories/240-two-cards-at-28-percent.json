@@ -1,7 +1,7 @@
 {
   "slug": "two-cards-at-28-percent",
   "order": 240,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I owe $19,000 on two cards at 28% and have a better job. How do I clear it?",
@@ -60,7 +60,12 @@
     "How much interest was added last month?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "everyone-repaid",
   "order": 54,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I have repaid about 8,000 of gambling debt. How do I start saving again?",
@@ -50,7 +50,16 @@
   "support": [
     "gambling"
   ],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "GambleAware: Tools and support (UK)",
+      "url": "https://www.gambleaware.org/tools-and-support/"
+    },
+    {
+      "title": "MyCreditUnion.gov: Savings accounts (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/credit-union-accounts-services/savings-accounts"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

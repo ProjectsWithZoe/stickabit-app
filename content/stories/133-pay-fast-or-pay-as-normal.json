@@ -1,7 +1,7 @@
 {
   "slug": "pay-fast-or-pay-as-normal",
   "order": 133,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "My debt payments are manageable. Do I rush to clear it or build savings?",
@@ -55,7 +55,16 @@
     "What would you give up to finish a year sooner?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    },
+    {
+      "title": "Investor.gov: Save for a rainy day (US)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/save-rainy-day"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

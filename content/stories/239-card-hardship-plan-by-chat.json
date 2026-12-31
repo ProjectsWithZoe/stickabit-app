@@ -1,7 +1,7 @@
 {
   "slug": "card-hardship-plan-by-chat",
   "order": 239,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "My card lender offered 60 months at 7.4%. What does saying yes change?",
@@ -55,7 +55,12 @@
     "What happens to the plan if one payment is late?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

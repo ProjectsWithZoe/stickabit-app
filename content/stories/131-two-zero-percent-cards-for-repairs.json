@@ -1,7 +1,7 @@
 {
   "slug": "two-zero-percent-cards-for-repairs",
   "order": 131,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "Repairs put me $11,000 in debt at 0%. Do I carry on with $1,500 a month?",
@@ -60,7 +60,16 @@
     "How much would cover the next repair?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    },
+    {
+      "title": "Investor.gov: Save for a rainy day (US)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/save-rainy-day"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

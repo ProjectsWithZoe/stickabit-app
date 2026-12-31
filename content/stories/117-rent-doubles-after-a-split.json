@@ -1,7 +1,7 @@
 {
   "slug": "rent-doubles-after-a-split",
   "order": 117,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "other",
   "question": "My rent will go from 700 to about 1,700 after a split. Can I still pay my debts?",
@@ -64,7 +64,16 @@
     "What is the total of your minimum payments?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    },
+    {
+      "title": "MyCreditUnion.gov: Guide to budgeting and savings (US)",
+      "url": "https://mycreditunion.gov/brochure-publications/brochure/money-basics-guide-budgeting-and-savings"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

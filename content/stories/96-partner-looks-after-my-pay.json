@@ -1,7 +1,7 @@
 {
   "slug": "partner-looks-after-my-pay",
   "order": 96,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "other",
   "question": "I lost money on crypto and owe 16,000. Would it work if my partner handled my pay?",
@@ -55,7 +55,16 @@
     "Who does each debt belong to?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Guide to budgeting and savings (US)",
+      "url": "https://mycreditunion.gov/brochure-publications/brochure/money-basics-guide-budgeting-and-savings"
+    },
+    {
+      "title": "FCA: 5 questions to ask before you invest (UK)",
+      "url": "https://www.fca.org.uk/investsmart/5-questions-ask-you-invest"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "high-salary-tight-month",
   "order": 146,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I earn $250,000 but nearly $9,000 a month is already spoken for. What could give?",
@@ -97,7 +97,16 @@
     "Where does the last $2,000 go?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    },
+    {
+      "title": "MyCreditUnion.gov: Auto loans (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/auto-loans"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

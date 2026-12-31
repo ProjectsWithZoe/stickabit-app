@@ -1,7 +1,7 @@
 {
   "slug": "partner-living-rent-free",
   "order": 53,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "My partner pays no bills so they can clear their debt. It has barely dropped. What now?",
@@ -65,7 +65,16 @@
     "What does their pay go on each month?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Guide to budgeting and savings (US)",
+      "url": "https://mycreditunion.gov/brochure-publications/brochure/money-basics-guide-budgeting-and-savings"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

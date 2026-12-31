@@ -1,7 +1,7 @@
 {
   "slug": "after-the-business-closed",
   "order": 81,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "My business closed and I owe four cards, a vehicle loan and a court judgment. Is bankruptcy one route?",
@@ -85,7 +85,16 @@
     "Which of these debts are in your own name?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "United States Courts: Chapter 7 bankruptcy basics (US)",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

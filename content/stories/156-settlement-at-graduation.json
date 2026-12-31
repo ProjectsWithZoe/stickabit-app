@@ -1,7 +1,7 @@
 {
   "slug": "settlement-at-graduation",
   "order": 156,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I’m about to graduate with a $510,000 settlement. What do I decide first?",
@@ -58,7 +58,16 @@
     "How much would a year of living costs be after graduation?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Share insurance (US)",
+      "url": "https://mycreditunion.gov/protect-your-money/share-insurance"
+    },
+    {
+      "title": "Investor.gov: Diversify your investments (US)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/diversify-your-investments"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

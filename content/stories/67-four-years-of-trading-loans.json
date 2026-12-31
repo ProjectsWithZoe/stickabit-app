@@ -1,7 +1,7 @@
 {
   "slug": "four-years-of-trading-loans",
   "order": 67,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "Loans taken out for trading have grown for four years. What are the choices?",
@@ -54,7 +54,16 @@
     "Which payments are due this month?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    },
+    {
+      "title": "Investor.gov: Gauge your risk tolerance (US)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/gauge-your-risk-tolerance"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "lease-miles-used-up",
   "order": 158,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I’ve used three years of lease miles in one year. Hand the car back or buy it?",
@@ -54,7 +54,12 @@
     "Could you save towards the $16,000 from now?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Auto loans (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/auto-loans"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

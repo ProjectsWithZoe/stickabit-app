@@ -1,7 +1,7 @@
 {
   "slug": "loan-payment-not-a-console",
   "order": 119,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I put $700 on my student loan and skipped a big buy. Is there a middle way?",
@@ -55,7 +55,16 @@
     "What would you like to buy once it is gone?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Guide to budgeting and savings (US)",
+      "url": "https://mycreditunion.gov/brochure-publications/brochure/money-basics-guide-budgeting-and-savings"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

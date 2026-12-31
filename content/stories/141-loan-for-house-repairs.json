@@ -1,7 +1,7 @@
 {
   "slug": "loan-for-house-repairs",
   "order": 141,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I can’t keep up with a 13,000 loan for house repairs. What can I ask for?",
@@ -60,7 +60,12 @@
     "Have you missed a payment yet?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

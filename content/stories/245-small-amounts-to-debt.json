@@ -1,7 +1,7 @@
 {
   "slug": "small-amounts-to-debt",
   "order": 245,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "Is it worth putting every spare $5 or $20 towards my debt?",
@@ -55,7 +55,12 @@
     "Does your lender take small extra payments?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

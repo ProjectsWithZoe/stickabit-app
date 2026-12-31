@@ -1,7 +1,7 @@
 {
   "slug": "loan-made-it-harder",
   "order": 124,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I owe 35,000 and my hours have been cut. What can ease it?",
@@ -54,7 +54,12 @@
     "What does each debt cost a month?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

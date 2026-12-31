@@ -1,7 +1,7 @@
 {
   "slug": "big-car-payment-while-studying",
   "order": 125,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "My car costs $800 a month and I’m still studying. Keep it, sell it or swap it?",
@@ -66,7 +66,16 @@
     "How much could you pay the cards with half of that $800?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Auto loans (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/auto-loans"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

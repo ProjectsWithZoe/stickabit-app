@@ -1,7 +1,7 @@
 {
   "slug": "full-time-and-nothing-left",
   "order": 183,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I earn $25 an hour and nothing is left each month. Where does it go?",
@@ -52,7 +52,12 @@
     "What would you do if the car stopped tomorrow?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Guide to budgeting and savings (US)",
+      "url": "https://mycreditunion.gov/brochure-publications/brochure/money-basics-guide-budgeting-and-savings"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

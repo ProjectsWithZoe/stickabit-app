@@ -1,7 +1,7 @@
 {
   "slug": "business-lost-then-trading",
   "order": 62,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "other",
   "question": "My business failed, then trading losses grew. How do I repay friends and family?",
@@ -55,7 +55,16 @@
     "Is each loan written down?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "FCA: 5 questions to ask before you invest (UK)",
+      "url": "https://www.fca.org.uk/investsmart/5-questions-ask-you-invest"
+    },
+    {
+      "title": "MyCreditUnion.gov: Guide to budgeting and savings (US)",
+      "url": "https://mycreditunion.gov/brochure-publications/brochure/money-basics-guide-budgeting-and-savings"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

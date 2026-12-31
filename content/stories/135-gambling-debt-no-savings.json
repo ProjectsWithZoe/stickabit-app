@@ -1,7 +1,7 @@
 {
   "slug": "gambling-debt-no-savings",
   "order": 135,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "Gambling left me about 100,000 in debt with no savings. Where can I start?",
@@ -61,7 +61,16 @@
   "support": [
     "gambling"
   ],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "National Council on Problem Gambling: Money guide for families (US)",
+      "url": "https://nyproblemgambling.org/wp-content/uploads/2022/03/loved_ones_guide_ncpg_booklet.pdf"
+    },
+    {
+      "title": "GambleAware: Tools and support (UK)",
+      "url": "https://www.gambleaware.org/tools-and-support/"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "studying-with-card-debt",
   "order": 111,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I owe $5,500 on cards and my course leaves little time to work. What can move it?",
@@ -54,7 +54,16 @@
     "How much can one holiday of work bring in?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "IRS: Early withdrawals from retirement plans (US)",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-tax-on-early-distributions"
+    },
+    {
+      "title": "GOV.UK: University and college hardship funds (UK)",
+      "url": "https://www.gov.uk/extra-money-pay-university/university-and-college-hardship-funds"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

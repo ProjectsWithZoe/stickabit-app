@@ -1,7 +1,7 @@
 {
   "slug": "refused-for-combining-loan",
   "order": 137,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I have never missed a payment but get refused for a combining loan. What else is there?",
@@ -60,7 +60,16 @@
     "What does the rented home really cost in a year?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    },
+    {
+      "title": "MyCreditUnion.gov: Payday loans and alternatives (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/payday-alternative-loans"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

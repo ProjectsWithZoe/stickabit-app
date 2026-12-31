@@ -1,7 +1,7 @@
 {
   "slug": "four-cards-no-new-loan",
   "order": 134,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I owe $19,000 on four cards. Can a budget clear it without a loan?",
@@ -54,7 +54,12 @@
     "How long would $19,000 take at that amount?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

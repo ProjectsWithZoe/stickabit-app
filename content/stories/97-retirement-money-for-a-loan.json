@@ -1,7 +1,7 @@
 {
   "slug": "retirement-money-for-a-loan",
   "order": 97,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I took $9,500 from retirement savings to clear a loan. What do I do with the freed money?",
@@ -58,7 +58,16 @@
     "What was the old monthly payment?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "IRS: Early withdrawals from retirement plans (US)",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-tax-on-early-distributions"
+    },
+    {
+      "title": "Investor.gov: Save for a rainy day (US)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/save-rainy-day"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

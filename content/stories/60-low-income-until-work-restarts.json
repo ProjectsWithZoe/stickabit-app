@@ -1,7 +1,7 @@
 {
   "slug": "low-income-until-work-restarts",
   "order": 60,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I have new gambling debts and a very small income until next month. What can I do now?",
@@ -57,7 +57,16 @@
   "support": [
     "gambling"
   ],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "National Council on Problem Gambling: Money guide for families (US)",
+      "url": "https://nyproblemgambling.org/wp-content/uploads/2022/03/loved_ones_guide_ncpg_booklet.pdf"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

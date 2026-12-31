@@ -1,7 +1,7 @@
 {
   "slug": "call-about-an-old-loan",
   "order": 242,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "A caller says a court claim is coming over my old loan. How do I check?",
@@ -54,7 +54,16 @@
     "Has the caller asked for payment straight away?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "New York Attorney General: Your rights when a debt is collected (US, New York)",
+      "url": "https://ag.ny.gov/press-release/2021/consumer-alert-attorney-general-james-urges-consumers-be-aware-rights-when-faced"
+    },
+    {
+      "title": "LawHelp Minnesota: Dealing with debt (US, Minnesota)",
+      "url": "https://www.lawhelpmn.org/self-help-library/booklet/dealing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

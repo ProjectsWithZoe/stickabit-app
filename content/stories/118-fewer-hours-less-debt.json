@@ -1,7 +1,7 @@
 {
   "slug": "fewer-hours-less-debt",
   "order": 118,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "My hours were cut and I still owe $3,000. How do I keep going?",
@@ -54,7 +54,12 @@
     "When might your hours go back up?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

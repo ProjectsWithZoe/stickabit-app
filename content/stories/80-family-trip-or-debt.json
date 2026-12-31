@@ -1,7 +1,7 @@
 {
   "slug": "family-trip-or-debt",
   "order": 80,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I have paid off $8,000 and have $16,000 left. Can a family trip fit?",
@@ -60,7 +60,16 @@
     "How many months would it add?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Guide to budgeting and savings (US)",
+      "url": "https://mycreditunion.gov/brochure-publications/brochure/money-basics-guide-budgeting-and-savings"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

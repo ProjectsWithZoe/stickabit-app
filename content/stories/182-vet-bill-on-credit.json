@@ -1,7 +1,7 @@
 {
   "slug": "vet-bill-on-credit",
   "order": 182,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "A vet quoted $3,400 and I had $140. How do I plan for bills like that?",
@@ -55,7 +55,16 @@
     "How much could you set aside from each payday?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "Minnesota Department of Commerce: Pet insurance (US, Minnesota)",
+      "url": "https://mn.gov/commerce/insurance/other/pet-insurance/"
+    },
+    {
+      "title": "Investor.gov: Save for a rainy day (US)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/save-rainy-day"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

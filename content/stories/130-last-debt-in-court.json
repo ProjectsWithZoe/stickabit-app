@@ -1,7 +1,7 @@
 {
   "slug": "last-debt-in-court",
   "order": 130,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I repaid $50,000 after a divorce, and the last $15,000 is going to court. What now?",
@@ -54,7 +54,16 @@
     "What monthly amount could you show you can pay?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "California Courts: Respond to a debt lawsuit (US, California)",
+      "url": "https://selfhelp.courts.ca.gov/debt-lawsuits/respond"
+    },
+    {
+      "title": "United States Courts: Chapter 7 bankruptcy basics (US)",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

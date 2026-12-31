@@ -1,7 +1,7 @@
 {
   "slug": "student-cards-cleared",
   "order": 83,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I cleared nearly $10,000 of card debt from university. What next for that money?",
@@ -48,7 +48,16 @@
     "How many months of costs would you want saved?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    },
+    {
+      "title": "MyCreditUnion.gov: Savings accounts (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/credit-union-accounts-services/savings-accounts"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

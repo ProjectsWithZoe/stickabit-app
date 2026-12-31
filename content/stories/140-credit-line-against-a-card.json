@@ -1,7 +1,7 @@
 {
   "slug": "credit-line-against-a-card",
   "order": 140,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I owe $15,000 on a card at 20%. Is it worth moving half to a credit line?",
@@ -54,7 +54,12 @@
     "Is there a fee to move the money?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "choosing-a-debt-plan-company",
   "order": 246,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "A debt advice company had court cases years ago. How do I check it before I sign up?",
@@ -54,7 +54,16 @@
     "What happens if you leave the plan early?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    },
+    {
+      "title": "LawHelp Minnesota: Dealing with debt (US, Minnesota)",
+      "url": "https://www.lawhelpmn.org/self-help-library/booklet/dealing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

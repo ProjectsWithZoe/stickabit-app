@@ -1,7 +1,7 @@
 {
   "slug": "one-card-transfer-or-loan",
   "order": 88,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "Most of my $700 card payment is interest. Balance transfer or loan?",
@@ -60,7 +60,16 @@
     "What would the transfer fee be?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "StepChange: Credit card debt (UK)",
+      "url": "https://www.stepchange.org/debt-info/credit-card-debt.aspx"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

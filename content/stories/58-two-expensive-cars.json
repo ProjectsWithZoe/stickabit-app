@@ -1,7 +1,7 @@
 {
   "slug": "two-expensive-cars",
   "order": 58,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "Bills are late and two cars are on finance. What could be sold?",
@@ -62,7 +62,16 @@
     "What does each car cost a month with insurance?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Auto loans (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/auto-loans"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

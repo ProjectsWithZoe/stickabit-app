@@ -1,7 +1,7 @@
 {
   "slug": "inheritance-cleared-the-cards",
   "order": 126,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "An inheritance of $65,000 cleared my cards. What do I do with the rest?",
@@ -48,7 +48,16 @@
     "What would you want this money to do in five years?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "Investor.gov: Save for a rainy day (US)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/save-rainy-day"
+    },
+    {
+      "title": "Investor.gov: Diversify your investments (US)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/diversify-your-investments"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

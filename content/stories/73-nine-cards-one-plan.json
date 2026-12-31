@@ -1,7 +1,7 @@
 {
   "slug": "nine-cards-one-plan",
   "order": 73,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "Gambling left me with nine full cards. What do I check before joining a debt plan?",
@@ -56,7 +56,16 @@
   "support": [
     "gambling"
   ],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "National Council on Problem Gambling: Money guide for families (US)",
+      "url": "https://nyproblemgambling.org/wp-content/uploads/2022/03/loved_ones_guide_ncpg_booklet.pdf"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

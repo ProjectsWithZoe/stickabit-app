@@ -1,7 +1,7 @@
 {
   "slug": "small-debt-due-soon",
   "order": 136,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I owe $310 by the 25th and have no car. What can I try?",
@@ -54,7 +54,12 @@
     "Is any part of it payable now?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Payday loans and alternatives (US)",
+      "url": "https://mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/payday-alternative-loans"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

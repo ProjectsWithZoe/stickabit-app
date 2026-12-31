@@ -1,7 +1,7 @@
 {
   "slug": "rent-arrears-and-no-income",
   "order": 190,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I have no income and an eviction notice. What can I still do about the rent?",
@@ -54,7 +54,16 @@
     "Who could store your things for a week?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "USAGov: Avoid eviction (US)",
+      "url": "https://www.usa.gov/avoid-eviction"
+    },
+    {
+      "title": "USAGov: Emergency housing (US)",
+      "url": "https://www.usa.gov/emergency-housing"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }
