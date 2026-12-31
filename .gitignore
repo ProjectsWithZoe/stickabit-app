@@ -1,0 +1,18 @@
+node_modules/
+.next/
+out/
+coverage/
+test-results/
+playwright-report/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+
+# secrets
+*.env
+.env*
+
+# research only: contains other people's posts and usernames
+r-*-posts-only-*.md
+
+.superpowers/
