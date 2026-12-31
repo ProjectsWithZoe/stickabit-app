@@ -1,7 +1,7 @@
 {
   "slug": "savings-on-a-degree",
   "order": 16,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "My savings went on a course. How do I rebuild them?",
@@ -60,6 +60,6 @@
       "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

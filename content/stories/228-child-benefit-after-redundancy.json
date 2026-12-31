@@ -1,7 +1,7 @@
 {
   "slug": "child-benefit-after-redundancy",
   "order": 228,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "Our main earner was made redundant. Which of us claims Child Benefit payments now?",
@@ -65,6 +65,6 @@
       "url": "https://www.gov.uk/child-benefit/eligibility"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

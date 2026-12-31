@@ -1,7 +1,7 @@
 {
   "slug": "low-rate-ending",
   "order": 24,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "My low mortgage rate ends soon. Do I overpay or save?",
@@ -70,6 +70,6 @@
       "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

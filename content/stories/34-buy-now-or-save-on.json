@@ -1,7 +1,7 @@
 {
   "slug": "buy-now-or-save-on",
   "order": 34,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "I have £55,000 saved. Do I buy a flat now or wait a year?",
@@ -57,6 +57,6 @@
       "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

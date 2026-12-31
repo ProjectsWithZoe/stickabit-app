@@ -1,7 +1,7 @@
 {
   "slug": "clear-the-mortgage",
   "order": 18,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "I could repay my whole mortgage. What would I give up?",
@@ -61,6 +61,6 @@
       "url": "https://www.moneyhelper.org.uk/en/blog/debt-help/pay-off-debt-save-or-invest-first"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

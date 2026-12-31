@@ -1,7 +1,7 @@
 {
   "slug": "settle-for-less",
   "order": 13,
-  "status": "draft",
+  "status": "ready",
   "basis": "made-up",
   "country": "UK",
   "question": "Should I settle for less than I owe?",
@@ -58,6 +58,6 @@
       "url": "https://www.stepchange.org/debt-info/settlement-offers-to-creditors.aspx"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "stop-paying",
   "order": 2,
-  "status": "draft",
+  "status": "ready",
   "basis": "made-up",
   "country": "UK",
   "question": "What if I just stop paying my cards?",
@@ -63,6 +63,6 @@
       "url": "https://www.stepchange.org/persistent-debt.aspx"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

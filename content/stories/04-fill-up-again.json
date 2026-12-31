@@ -1,7 +1,7 @@
 {
   "slug": "fill-up-again",
   "order": 4,
-  "status": "draft",
+  "status": "ready",
   "basis": "made-up",
   "country": "UK",
   "question": "We clear the cards, then fill them up again",
@@ -59,6 +59,6 @@
       "url": "https://www.moneyhelper.org.uk/en/everyday-money/budgeting/beginners-guide-to-managing-your-money"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "moving-a-flexible-isa",
   "order": 233,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "A new ISA pays more. Do I transfer my money or take it out and pay it in?",
@@ -57,6 +57,6 @@
       "url": "https://www.gov.uk/individual-savings-accounts/withdrawing-your-money"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

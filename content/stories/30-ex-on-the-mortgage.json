@@ -1,7 +1,7 @@
 {
   "slug": "ex-on-the-mortgage",
   "order": 30,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "A former partner is still on my mortgage. What are the ways to change that?",
@@ -66,6 +66,6 @@
       "url": "https://www.stepchange.org/debt-info/how-joint-debts-affect-me.aspx"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "how-much-deposit",
   "order": 28,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "How much of my savings do I turn into a deposit?",
@@ -62,6 +62,6 @@
       "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

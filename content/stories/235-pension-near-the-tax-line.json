@@ -1,7 +1,7 @@
 {
   "slug": "pension-near-the-tax-line",
   "order": 235,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "I will earn just over the higher tax line this year. Do I put more in my pension?",
@@ -53,6 +53,6 @@
       "url": "https://www.gov.uk/tax-on-your-private-pension/pension-tax-relief"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

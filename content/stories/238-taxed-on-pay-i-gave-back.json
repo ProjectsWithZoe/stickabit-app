@@ -1,7 +1,7 @@
 {
   "slug": "taxed-on-pay-i-gave-back",
   "order": 238,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "I repaid wages paid by mistake and now owe £2,000 in tax on them. What can I do?",
@@ -60,6 +60,6 @@
       "url": "https://www.gov.uk/tax-overpayments-and-underpayments"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "credit-in-my-name",
   "order": 10,
-  "status": "draft",
+  "status": "ready",
   "basis": "made-up",
   "country": "UK",
   "question": "My mum opened an account in my name. What can I do?",
@@ -62,6 +62,6 @@
       "url": "https://www.stepchange.org/debt-info/coerced-debt.aspx"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

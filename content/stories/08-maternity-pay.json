@@ -1,7 +1,7 @@
 {
   "slug": "maternity-pay",
   "order": 8,
-  "status": "draft",
+  "status": "ready",
   "basis": "made-up",
   "country": "UK",
   "question": "I’m on maternity pay and in debt. Where do I start?",
@@ -63,6 +63,6 @@
       "url": "https://www.moneyhelper.org.uk/en/family-and-care/becoming-a-parent/sorting-out-your-money-when-youre-pregnant"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

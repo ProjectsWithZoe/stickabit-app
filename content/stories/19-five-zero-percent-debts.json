@@ -1,7 +1,7 @@
 {
   "slug": "five-zero-percent-debts",
   "order": 19,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "I have five 0% debts ending at different times. How do I plan for that?",
@@ -88,6 +88,6 @@
       "url": "https://www.moneyhelper.org.uk/en/everyday-money/credit/deciding-whether-to-transfer-your-credit-card-balance"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

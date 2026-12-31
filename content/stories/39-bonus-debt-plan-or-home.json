@@ -1,7 +1,7 @@
 {
   "slug": "bonus-debt-plan-or-home",
   "order": 39,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "I have a £1,500 bonus. Debt plan, mortgage or savings?",
@@ -82,6 +82,6 @@
       "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "childcare-help-after-redundancy",
   "order": 229,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "My partner’s job has ended. Can we keep our help with childcare costs?",
@@ -53,6 +53,6 @@
       "url": "https://www.gov.uk/free-childcare-if-working/check-eligibility"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

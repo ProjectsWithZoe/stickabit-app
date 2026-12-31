@@ -1,7 +1,7 @@
 {
   "slug": "pay-rises-but-still-owing",
   "order": 21,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "My salary went up, so why do I still owe £25,000?",
@@ -107,6 +107,6 @@
       "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

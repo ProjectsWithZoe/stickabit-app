@@ -1,7 +1,7 @@
 {
   "slug": "cheap-car-or-finance",
   "order": 38,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "My old car is finished. Do I buy a cheap one or use finance?",
@@ -53,6 +53,6 @@
       "url": "https://www.moneyhelper.org.uk/en/everyday-money/credit/reduce-borrowing-on-credit"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

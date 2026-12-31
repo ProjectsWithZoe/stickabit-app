@@ -1,7 +1,7 @@
 {
   "slug": "three-debts-on-maternity-pay",
   "order": 32,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "I have an overdraft, a loan and buy now, pay later, on maternity pay. Who do I contact first?",
@@ -77,6 +77,6 @@
       "url": "https://www.stepchange.org/debt-info/credit-card-debt.aspx"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

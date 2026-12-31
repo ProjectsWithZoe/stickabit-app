@@ -1,7 +1,7 @@
 {
   "slug": "paid-a-third",
   "order": 6,
-  "status": "draft",
+  "status": "ready",
   "basis": "made-up",
   "country": "UK",
   "question": "I’ve paid off a third. How long will the rest take?",
@@ -54,6 +54,6 @@
       "url": "https://www.moneyhelper.org.uk/en/everyday-money/budgeting/beginners-guide-to-managing-your-money"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

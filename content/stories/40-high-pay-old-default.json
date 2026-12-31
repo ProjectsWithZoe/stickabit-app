@@ -1,7 +1,7 @@
 {
   "slug": "high-pay-old-default",
   "order": 40,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "I earn £110,000 but can’t get a loan to combine my debts. What else is there?",
@@ -69,6 +69,6 @@
       "url": "https://www.moneyhelper.org.uk/en/everyday-money/credit/reduce-borrowing-on-credit"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

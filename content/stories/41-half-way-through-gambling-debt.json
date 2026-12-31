@@ -1,7 +1,7 @@
 {
   "slug": "half-way-through-gambling-debt",
   "order": 41,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "I owed £47,000 from gambling and have cut it to about £30,000. What next?",
@@ -63,6 +63,6 @@
       "url": "https://www.moneyhelper.org.uk/en/money-troubles/dealing-with-debt/tackling-problem-gambling-and-debt"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

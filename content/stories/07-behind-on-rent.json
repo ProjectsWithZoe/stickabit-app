@@ -1,7 +1,7 @@
 {
   "slug": "behind-on-rent",
   "order": 7,
-  "status": "draft",
+  "status": "ready",
   "basis": "made-up",
   "country": "UK",
   "question": "I’m behind on rent and my cards are full. What comes first?",
@@ -66,6 +66,6 @@
       "url": "https://www.gov.uk/options-for-dealing-with-your-debts/breathing-space"
     }
   ],
-  "lastChecked": null,
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }
