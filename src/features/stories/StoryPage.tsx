@@ -4,11 +4,16 @@ import type { Story } from '@/content/schema';
 import { toDate } from '@/domain/days';
 import { Card, type Tone } from '@/ui/Card';
 import { ScreenHeader } from '@/ui/ScreenHeader';
+import { AtAGlance } from './AtAGlance';
 import { StepPicker } from './StepPicker';
 import styles from './stories.module.css';
 
 const TONES: Tone[] = ['lime', 'sky', 'blush', 'white'];
 const TILTS = [-1, 1, -0.8, 0.8];
+const BASIS = {
+  'made-up': 'Made-up example.',
+  post: 'Based on a post someone shared online, reworded with figures rounded.',
+};
 const SUPPORT = { crisis: CONTACTS.samaritans, gambling: CONTACTS.gamcare };
 
 function Checked({ story }: { story: Story }) {
@@ -35,6 +40,8 @@ export function StoryPage({ story }: { story: Story }) {
         </section>
       )}
       <p className={`section ${styles.situation}`}>{story.situation}</p>
+      <p className={`small quiet ${styles.basis}`}>{BASIS[story.basis]}</p>
+      <AtAGlance story={story} />
       <section aria-labelledby="options" className={styles.options}>
         <h2 id="options" className="visually-hidden">Ways it could go</h2>
         {story.options.map((o, i) => (
@@ -53,11 +60,13 @@ export function StoryPage({ story }: { story: Story }) {
         <StepPicker />
         <p className="small quiet">Want to talk it through? StepChange and National Debtline are free. <Link href="/help">See how to reach them</Link></p>
       </div>
-      <section aria-labelledby="sources" className={styles.sources}>
-        <h2 id="sources">Where the facts come from</h2>
-        <ul>{story.sources.map((s) => <li key={s.url}><a href={s.url} rel="noreferrer">{s.title}</a></li>)}</ul>
-        <Checked story={story} />
-      </section>
+      {story.sources.length > 0 ? (
+        <section aria-labelledby="sources" className={styles.sources}>
+          <h2 id="sources">Where the facts come from</h2>
+          <ul>{story.sources.map((s) => <li key={s.url}><a href={s.url} rel="noreferrer">{s.title}</a></li>)}</ul>
+          <Checked story={story} />
+        </section>
+      ) : <div className={styles.sources}><Checked story={story} /></div>}
     </>
   );
 }

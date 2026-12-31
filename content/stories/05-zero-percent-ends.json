@@ -2,10 +2,35 @@
   "slug": "zero-percent-ends",
   "order": 5,
   "status": "draft",
+  "basis": "made-up",
+  "country": "UK",
   "question": "All my debt is at 0%. What happens when it ends?",
   "topics": [
     "paying-off"
   ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "0% credit card",
+        "amount": 3600,
+        "ratePercent": 0,
+        "monthlyPayment": 200
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear it before the 0% ends",
+        "amount": null,
+        "by": "In nine months"
+      }
+    ],
+    "outgoings": []
+  },
   "situation": "Example: £3,600 on a 0% card with nine months left. £200 a month is going to it now.",
   "options": [
     {

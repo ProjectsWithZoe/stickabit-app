@@ -2,11 +2,36 @@
   "slug": "before-a-baby",
   "order": 14,
   "status": "draft",
+  "basis": "made-up",
+  "country": "UK",
   "question": "How do we cut back before having a baby?",
   "topics": [
     "family",
     "saving"
   ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Expecting a baby",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit card",
+        "amount": 1200,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Be ready for a baby",
+        "amount": null,
+        "by": "In six months"
+      }
+    ],
+    "outgoings": []
+  },
   "situation": "Example: a baby due in six months, £1,200 on a card, and one income about to drop.",
   "options": [
     {
@@ -27,7 +52,7 @@
   ],
   "ask": [
     "Which month will have the least coming in?",
-    "What would you miss most, and could it stay?"
+    "Which costs will stop, and which will start?"
   ],
   "support": [],
   "sources": [

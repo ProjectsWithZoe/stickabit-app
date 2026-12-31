@@ -2,17 +2,40 @@
   "slug": "earn-well",
   "order": 12,
   "status": "draft",
+  "basis": "made-up",
+  "country": "UK",
   "question": "I earn well. Why am I always broke?",
   "topics": [
-    "stuck",
+    "spending",
     "saving"
   ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": {
+      "amount": 3200,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [
+      {
+        "type": "Cards and a car",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": 650
+      }
+    ],
+    "savings": null,
+    "goals": [],
+    "outgoings": []
+  },
   "situation": "Example: £3,200 a month after tax, £650 going on cards and a car, and nothing left by the 20th.",
   "options": [
     {
       "name": "Keep a spending diary",
       "good": "Four weeks of notes shows where it really goes.",
-      "but": "It is a bit of a chore, and the answer may sting."
+      "but": "It takes a few minutes every day."
     },
     {
       "name": "Split it on payday",

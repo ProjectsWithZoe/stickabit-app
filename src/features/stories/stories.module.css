@@ -10,6 +10,13 @@
 .chips li { padding: 4px 11px; border: 2px solid currentColor; border-radius: 16px; font-size: 15px; font-weight: 700; }
 
 .situation { padding-top: 14px; font-size: 18px; }
+.basis { padding: 8px var(--gutter) 0; }
+.glance { margin: 20px var(--gutter) 0; padding: 16px; border: 2px solid var(--ink); border-radius: 18px; background: var(--white); }
+.glance h2 { margin-bottom: 10px; font-size: 20px; }
+.glance dl { margin: 0; }
+.glance dl > div + div { margin-top: 10px; padding-top: 10px; border-top: 2px dashed var(--rule); }
+.glance dt { font-size: 15px; color: var(--muted); font-weight: 700; }
+.glance dd { margin: 2px 0 0; overflow-wrap: anywhere; }
 .support { margin: 18px var(--gutter) 0; padding: 16px; border: 2px solid var(--ink); border-radius: 18px; background: var(--white); }
 .support h2 { font-size: 20px; margin-bottom: 8px; }
 .support li + li { margin-top: 10px; }

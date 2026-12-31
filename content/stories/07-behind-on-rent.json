@@ -2,11 +2,35 @@
   "slug": "behind-on-rent",
   "order": 7,
   "status": "draft",
+  "basis": "made-up",
+  "country": "UK",
   "question": "I’m behind on rent and my cards are full. What comes first?",
   "topics": [
-    "stuck",
-    "paying-off"
+    "behind"
   ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Rent arrears",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Two credit cards",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [],
+    "outgoings": []
+  },
   "situation": "Example: two months behind on rent, two cards at their limit, and £200 spare this month.",
   "options": [
     {

@@ -2,11 +2,30 @@
   "slug": "stop-paying",
   "order": 2,
   "status": "draft",
+  "basis": "made-up",
+  "country": "UK",
   "question": "What if I just stop paying my cards?",
   "topics": [
     "paying-off",
-    "stuck"
+    "behind"
   ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Three credit cards",
+        "amount": 6000,
+        "ratePercent": null,
+        "monthlyPayment": 150
+      }
+    ],
+    "savings": null,
+    "goals": [],
+    "outgoings": []
+  },
   "situation": "Example: £6,000 across three cards. The minimum payments come to £150 a month, and money runs out before payday.",
   "options": [
     {

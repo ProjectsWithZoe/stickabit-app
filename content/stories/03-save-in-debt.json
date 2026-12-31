@@ -2,11 +2,30 @@
   "slug": "save-in-debt",
   "order": 3,
   "status": "draft",
+  "basis": "made-up",
+  "country": "UK",
   "question": "Can I save while I’m in debt?",
   "topics": [
     "saving",
     "paying-off"
   ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit card",
+        "amount": 2000,
+        "ratePercent": 24,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 0,
+    "goals": [],
+    "outgoings": []
+  },
   "situation": "Example: £2,000 on a card at 24%, nothing saved, and about £120 spare each month.",
   "options": [
     {
@@ -27,7 +46,7 @@
   ],
   "ask": [
     "When did you last have a surprise bill, and how did you pay it?",
-    "Would seeing some savings help you keep going?"
+    "How much was your last surprise bill?"
   ],
   "support": [],
   "sources": [

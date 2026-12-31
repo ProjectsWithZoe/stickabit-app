@@ -2,10 +2,35 @@
   "slug": "bonus",
   "order": 1,
   "status": "draft",
+  "basis": "made-up",
+  "country": "UK",
   "question": "I got a bonus. Which debt do I put it on?",
   "topics": [
     "paying-off"
   ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Loan",
+        "amount": 2900,
+        "ratePercent": 19,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Loan",
+        "amount": 3400,
+        "ratePercent": 32,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 500,
+    "goals": [],
+    "outgoings": []
+  },
   "situation": "Example: a £3,000 bonus, £500 in savings and two loans. One is £2,900 at 19%. The other is £3,400 at 32%.",
   "options": [
     {
@@ -25,7 +50,7 @@
     }
   ],
   "ask": [
-    "Which would bother you more: a surprise bill, or two payments every month?",
+    "How would you pay a surprise bill once the bonus is spent?",
     "Does either loan charge a fee for paying early?"
   ],
   "support": [],

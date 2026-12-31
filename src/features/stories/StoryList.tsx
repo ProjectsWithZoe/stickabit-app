@@ -11,7 +11,8 @@ const FILTERS: { id: Topic | 'all'; label: string }[] = [
   { id: 'all', label: 'All' },
   { id: 'paying-off', label: 'Paying off' },
   { id: 'saving', label: 'Saving' },
-  { id: 'stuck', label: 'Feeling stuck' },
+  { id: 'spending', label: 'Income and spending' },
+  { id: 'behind', label: 'Behind on payments' },
   { id: 'family', label: 'Family' },
 ];
 const TONES: Tone[] = ['pink', 'white', 'lime', 'white', 'sky', 'white'];
@@ -23,7 +24,7 @@ export function StoryList({ stories }: { stories: Story[] }) {
   return (
     <>
       <ScreenHeader title="People like me">
-        <p>Questions people ask, each with a few ways it could go. They are made-up examples, not advice.</p>
+        <p>Questions people ask, each with a few ways it could go. Some are made-up examples and some are based on posts people shared online. None of it is advice.</p>
         <div role="group" aria-label="Topic" className={styles.filters}>
           {FILTERS.map((f) => (
             <button key={f.id} type="button" className={styles.filter} aria-pressed={topic === f.id} onClick={() => setTopic(f.id)}>{f.label}</button>

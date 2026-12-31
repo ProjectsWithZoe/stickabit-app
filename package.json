@@ -13,6 +13,7 @@
     "build:drafts": "SHOW_DRAFTS=1 npm run build",
     "start": "node scripts/serve-out.mjs",
     "test": "vitest run",
+    "check:stories": "node scripts/check-stories.mjs",
     "e2e": "playwright test",
     "typecheck": "next typegen && tsc --noEmit",
     "lint": "eslint ."

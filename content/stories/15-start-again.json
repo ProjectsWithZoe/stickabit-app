@@ -2,17 +2,34 @@
   "slug": "start-again",
   "order": 15,
   "status": "draft",
+  "basis": "made-up",
+  "country": "UK",
   "question": "I spent all my savings. How do I start again?",
   "topics": [
-    "saving",
-    "stuck"
+    "saving"
   ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": "Back in work",
+    "income": null,
+    "debts": [],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Rebuild savings",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
   "situation": "Example: £4,500 of savings went on a car repair and three months between jobs. Work has started again.",
   "options": [
     {
       "name": "Start tiny",
       "good": "£10 a week is £520 in a year, and any amount counts.",
-      "but": "It can feel slow next to what you had."
+      "but": "At that pace, £4,500 takes over eight years."
     },
     {
       "name": "Set an amount on payday",
@@ -27,7 +44,7 @@
   ],
   "ask": [
     "Did the savings do the job they were there for?",
-    "What is the first amount that would let you breathe out?"
+    "How much would cover one surprise bill?"
   ],
   "support": [],
   "sources": [

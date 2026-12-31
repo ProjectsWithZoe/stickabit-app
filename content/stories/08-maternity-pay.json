@@ -2,11 +2,30 @@
   "slug": "maternity-pay",
   "order": 8,
   "status": "draft",
+  "basis": "made-up",
+  "country": "UK",
   "question": "I’m on maternity pay and in debt. Where do I start?",
   "topics": [
     "family",
     "paying-off"
   ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": "On maternity pay",
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit cards",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": 210
+      }
+    ],
+    "savings": null,
+    "goals": [],
+    "outgoings": []
+  },
   "situation": "Example: pay has dropped to £194.32 a week after the first six weeks. Card payments are £210 a month.",
   "options": [
     {

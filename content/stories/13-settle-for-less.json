@@ -2,10 +2,29 @@
   "slug": "settle-for-less",
   "order": 13,
   "status": "draft",
+  "basis": "made-up",
+  "country": "UK",
   "question": "Should I settle for less than I owe?",
   "topics": [
     "paying-off"
   ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Defaulted credit card",
+        "amount": 4000,
+        "ratePercent": null,
+        "monthlyPayment": 100
+      }
+    ],
+    "savings": null,
+    "goals": [],
+    "outgoings": []
+  },
   "situation": "Example: £4,000 owed on a defaulted card, and a relative offering £1,600 to help.",
   "options": [
     {

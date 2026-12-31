@@ -2,22 +2,40 @@
   "slug": "paid-a-third",
   "order": 6,
   "status": "draft",
-  "question": "I’ve paid off a third. Why does it feel like nothing?",
+  "basis": "made-up",
+  "country": "UK",
+  "question": "I’ve paid off a third. How long will the rest take?",
   "topics": [
-    "stuck",
     "paying-off"
   ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Debt",
+        "amount": 6000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [],
+    "outgoings": []
+  },
   "situation": "Example: £9,000 at the start, £3,000 paid off over 14 months, and £6,000 to go.",
   "options": [
     {
-      "name": "Look back, not ahead",
-      "good": "£3,000 is about £214 for every month you kept going.",
-      "but": "It does not change how long the rest will take."
+      "name": "Keep the same payments",
+      "good": "At the same pace, about £214 a month, £6,000 takes 28 months.",
+      "but": "Any interest added makes it longer."
     },
     {
-      "name": "Mark a milestone",
-      "good": "The next £500 is much closer than the last £6,000.",
-      "but": "Small targets can start to feel endless too."
+      "name": "Set a nearer target",
+      "good": "The next £500 takes under three months at that pace.",
+      "but": "The total and the end date stay the same."
     },
     {
       "name": "Make room for one treat",
@@ -26,8 +44,8 @@
     }
   ],
   "ask": [
-    "What would the you of 14 months ago say about today?",
-    "Is it the money that is tiring, or doing it alone?"
+    "Has your monthly payment changed over the 14 months?",
+    "How much of each payment is interest?"
   ],
   "support": [],
   "sources": [

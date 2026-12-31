@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 
-const paths = ['/', '/plan', '/stories', '/stories/gambled-it', '/help', '/settings', '/privacy'];
+const paths = ['/', '/plan', '/stories', '/stories/gambled-it', '/stories/uneven-income-ten-debts', '/help', '/settings', '/privacy'];
 const violations = async (page: Page) => (await new AxeBuilder({ page }).analyze()).violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(', ')}`);
 const sample = async (page: Page) => {
   await page.goto('/');

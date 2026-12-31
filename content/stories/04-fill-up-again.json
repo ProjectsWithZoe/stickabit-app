@@ -2,11 +2,30 @@
   "slug": "fill-up-again",
   "order": 4,
   "status": "draft",
+  "basis": "made-up",
+  "country": "UK",
   "question": "We clear the cards, then fill them up again",
   "topics": [
-    "stuck",
+    "spending",
     "family"
   ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Couple",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit cards",
+        "amount": 2300,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [],
+    "outgoings": []
+  },
   "situation": "Example: a couple who have cleared £4,000 of card debt twice in five years. It is back to £2,300.",
   "options": [
     {
@@ -16,7 +35,7 @@
     },
     {
       "name": "Agree fun money",
-      "good": "You both know what is free to spend, with no guilt.",
+      "good": "You both know what is free to spend.",
       "but": "It means a money chat every month, even in tight ones."
     },
     {

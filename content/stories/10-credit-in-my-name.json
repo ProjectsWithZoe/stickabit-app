@@ -2,10 +2,29 @@
   "slug": "credit-in-my-name",
   "order": 10,
   "status": "draft",
-  "question": "My mum took out credit in my name",
+  "basis": "made-up",
+  "country": "UK",
+  "question": "My mum opened an account in my name. What can I do?",
   "topics": [
     "family"
   ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Catalogue account",
+        "amount": 1900,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [],
+    "outgoings": []
+  },
   "situation": "Example: a £1,900 catalogue account you never opened. Your mum says she will pay it, but two payments are late.",
   "options": [
     {
