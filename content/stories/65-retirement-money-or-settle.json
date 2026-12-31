@@ -1,7 +1,7 @@
 {
   "slug": "retirement-money-or-settle",
   "order": 65,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "Three cards cost $3,000 a month. Do I use retirement savings or try to settle?",
@@ -54,7 +54,16 @@
     "What would you do if a lender refused the offer?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "IRS: Early withdrawals from retirement plans",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-tax-on-early-distributions"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

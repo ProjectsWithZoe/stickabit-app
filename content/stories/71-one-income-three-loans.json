@@ -1,7 +1,7 @@
 {
   "slug": "one-income-three-loans",
   "order": 71,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I have student loans and two other loans on one income. How could the payments fit?",
@@ -77,7 +77,12 @@
     "What would one extra shift a week bring in?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "LawHelp Minnesota: Dealing with debt (Minnesota)",
+      "url": "https://www.lawhelpmn.org/self-help-library/booklet/dealing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

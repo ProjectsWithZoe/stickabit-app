@@ -1,7 +1,7 @@
 {
   "slug": "medical-debt-on-credit-file",
   "order": 241,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "A medical debt has gone to collections and my score fell. What can I check?",
@@ -54,7 +54,16 @@
     "Was any of it meant to be covered by insurance?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "USAGov: Dispute errors on your credit report",
+      "url": "https://www.usa.gov/credit-report-errors"
+    },
+    {
+      "title": "New York Attorney General: Your rights when a debt is collected (New York)",
+      "url": "https://ag.ny.gov/press-release/2021/consumer-alert-attorney-general-james-urges-consumers-be-aware-rights-when-faced"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

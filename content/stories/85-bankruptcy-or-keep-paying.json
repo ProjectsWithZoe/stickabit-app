@@ -1,7 +1,7 @@
 {
   "slug": "bankruptcy-or-keep-paying",
   "order": 85,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I owe $25,000 on cards and $120,000 in student loans. Do I ask about bankruptcy?",
@@ -77,7 +77,16 @@
     "What could you pay each month on your current salary?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "United States Courts: Discharge in bankruptcy",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/discharge-bankruptcy-bankruptcy-basics"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

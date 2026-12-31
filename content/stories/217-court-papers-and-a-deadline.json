@@ -1,7 +1,7 @@
 {
   "slug": "court-papers-and-a-deadline",
   "order": 217,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "A lender is suing me and I have days to reply. What do I do?",
@@ -54,7 +54,16 @@
     "How can the reply be sent: online, by post or in person?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "California Courts: Respond to a debt lawsuit (California)",
+      "url": "https://selfhelp.courts.ca.gov/debt-lawsuits/respond"
+    },
+    {
+      "title": "LawHelp Minnesota: Dealing with debt (Minnesota)",
+      "url": "https://www.lawhelpmn.org/self-help-library/booklet/dealing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

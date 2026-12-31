@@ -1,7 +1,7 @@
 {
   "slug": "plan-agreed-by-chat",
   "order": 57,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I asked my card company for help and got a longer plan. What does it change?",
@@ -55,7 +55,12 @@
     "What happens if a payment is missed?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

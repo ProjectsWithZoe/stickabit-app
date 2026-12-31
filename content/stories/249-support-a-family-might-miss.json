@@ -1,7 +1,7 @@
 {
   "slug": "support-a-family-might-miss",
   "order": 249,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "We never checked what help our family could get. Where do we start?",
@@ -48,7 +48,16 @@
     "What would extra money go towards first?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "USAGov: Benefit finder",
+      "url": "https://www.usa.gov/benefit-finder"
+    },
+    {
+      "title": "IRS: Time limits for claiming a refund",
+      "url": "https://www.irs.gov/filing/time-you-can-claim-a-credit-or-refund"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

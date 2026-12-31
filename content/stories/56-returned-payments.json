@@ -1,7 +1,7 @@
 {
   "slug": "returned-payments",
   "order": 56,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "Our bank returned the card payments and the card was closed. What can we do now?",
@@ -55,7 +55,16 @@
     "How much is missing in total?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "LawHelp Minnesota: Dealing with debt (Minnesota)",
+      "url": "https://www.lawhelpmn.org/self-help-library/booklet/dealing-debt"
+    },
+    {
+      "title": "United States Courts: Chapter 7 bankruptcy basics",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

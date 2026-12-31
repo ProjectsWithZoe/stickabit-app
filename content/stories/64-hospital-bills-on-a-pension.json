@@ -1,7 +1,7 @@
 {
   "slug": "hospital-bills-on-a-pension",
   "order": 64,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I live on a state pension and can’t pay $7,000 of medical bills. Who can I ask?",
@@ -58,7 +58,16 @@
     "Is there a date on any of the letters?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "USAGov: Help with medical bills",
+      "url": "https://www.usa.gov/help-with-medical-bills"
+    },
+    {
+      "title": "USAGov: Free and low-cost legal help",
+      "url": "https://www.usa.gov/legal-aid"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

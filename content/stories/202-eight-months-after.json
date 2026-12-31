@@ -1,7 +1,7 @@
 {
   "slug": "eight-months-after",
   "order": 202,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I had $110,000 cleared and am paying my car off early. Is that the right pace?",
@@ -60,7 +60,12 @@
     "What will the $770 do when the loan ends?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Auto loans",
+      "url": "https://mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/auto-loans"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

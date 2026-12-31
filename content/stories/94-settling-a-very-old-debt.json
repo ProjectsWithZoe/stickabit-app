@@ -1,7 +1,7 @@
 {
   "slug": "settling-a-very-old-debt",
   "order": 94,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I want to settle a very old debt for a job check. Could that restart the clock?",
@@ -54,7 +54,12 @@
     "What does the job check ask about old debts?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "New York Attorney General: Your rights when a debt is collected (New York)",
+      "url": "https://ag.ny.gov/press-release/2021/consumer-alert-attorney-general-james-urges-consumers-be-aware-rights-when-faced"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

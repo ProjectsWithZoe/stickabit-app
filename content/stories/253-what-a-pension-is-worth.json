@@ -1,7 +1,7 @@
 {
   "slug": "what-a-pension-is-worth",
   "order": 253,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "My pension could pay $5,000 a month. How do I compare it with a retirement pot?",
@@ -47,7 +47,16 @@
     "What age would it start?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "Investor.gov: Annuities",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/insurance-products/annuities"
+    },
+    {
+      "title": "Pension Benefit Guaranty Corporation: Your guaranteed pension",
+      "url": "https://www.pbgc.gov/workers-retirees/learn/guaranteed-benefits/single-employer-plans/faqs"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

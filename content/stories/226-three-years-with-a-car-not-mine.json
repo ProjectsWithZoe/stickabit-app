@@ -1,7 +1,7 @@
 {
   "slug": "three-years-with-a-car-not-mine",
   "order": 226,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "The lender never collected my car after bankruptcy. How do I get another one?",
@@ -48,7 +48,12 @@
     "How much could you spend on the next car?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "United States Courts: Discharge in bankruptcy",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/discharge-bankruptcy-bankruptcy-basics"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

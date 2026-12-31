@@ -1,7 +1,7 @@
 {
   "slug": "retirement-loan-lost",
   "order": 43,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I invested money borrowed from my retirement savings and lost it. How fast do I repay?",
@@ -58,7 +58,16 @@
     "How much is left each month after the $1,000?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "IRS: Retirement plan loans",
+      "url": "https://www.irs.gov/retirement-plans/retirement-plans-faqs-regarding-loans"
+    },
+    {
+      "title": "Investor.gov: Save for a rainy day",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/save-rainy-day"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

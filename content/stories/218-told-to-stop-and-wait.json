@@ -1,7 +1,7 @@
 {
   "slug": "told-to-stop-and-wait",
   "order": 218,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "A lawyer told us to stop paying our cards and wait to be sued. What do we compare it with?",
@@ -55,7 +55,16 @@
     "What rate would the new loan need to beat?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "LawHelp Minnesota: Dealing with debt (Minnesota)",
+      "url": "https://www.lawhelpmn.org/self-help-library/booklet/dealing-debt"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

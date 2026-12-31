@@ -1,7 +1,7 @@
 {
   "slug": "paying-twice",
   "order": 69,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I kept to a repayment deal, and now money is being taken from my wages. How do I challenge it?",
@@ -55,7 +55,16 @@
     "Can your bank show every payment?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "LawHelp Minnesota: Dealing with debt (Minnesota)",
+      "url": "https://www.lawhelpmn.org/self-help-library/booklet/dealing-debt"
+    },
+    {
+      "title": "USAGov: Free and low-cost legal help",
+      "url": "https://www.usa.gov/legal-aid"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "eight-months-of-job-hunting",
   "order": 206,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "Eight months of job hunting and no offer yet. Do I start bankruptcy now?",
@@ -52,7 +52,16 @@
     "What would the lawyer need to know about the home?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "United States Courts: Chapter 7 bankruptcy basics",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics"
+    },
+    {
+      "title": "USAGov: Unemployment benefits",
+      "url": "https://www.usa.gov/unemployment-benefits"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

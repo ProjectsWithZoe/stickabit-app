@@ -1,7 +1,7 @@
 {
   "slug": "discharge-reversed",
   "order": 214,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "My bankruptcy was finished, then reversed over a missing form. What do I ask for?",
@@ -47,7 +47,16 @@
     "Who pays the cost of reopening?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "United States Courts: Discharge in bankruptcy",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/discharge-bankruptcy-bankruptcy-basics"
+    },
+    {
+      "title": "USAGov: Dispute errors on your credit report",
+      "url": "https://www.usa.gov/credit-report-errors"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

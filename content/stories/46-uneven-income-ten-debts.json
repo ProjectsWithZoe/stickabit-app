@@ -1,7 +1,7 @@
 {
   "slug": "uneven-income-ten-debts",
   "order": 46,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "My income changes every month and I have ten debts. How do I cover the quiet months?",
@@ -129,7 +129,16 @@
   "support": [
     "gambling"
   ],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    },
+    {
+      "title": "MyCreditUnion.gov: Guide to budgeting and savings",
+      "url": "https://mycreditunion.gov/brochure-publications/brochure/money-basics-guide-budgeting-and-savings"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "student-loans-in-five-years",
   "order": 51,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I put half my pay into student loans for nearly five years. Was speed worth it?",
@@ -53,7 +53,16 @@
     "What will the freed-up pay go towards now?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    },
+    {
+      "title": "Investor.gov: Figure out your finances",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/figure-out-your-finances"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

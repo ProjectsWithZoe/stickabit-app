@@ -1,7 +1,7 @@
 {
   "slug": "first-year-of-a-court-plan",
   "order": 208,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I’m a year into a court repayment plan. What helps it last?",
@@ -66,7 +66,12 @@
     "What cost could come up this year?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "United States Courts: Chapter 13 bankruptcy basics",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-13-bankruptcy-basics"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

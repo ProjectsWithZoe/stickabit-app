@@ -1,7 +1,7 @@
 {
   "slug": "plan-leaves-300-a-month",
   "order": 209,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "A court plan would cost up to $2,500 a month and leave me $300. What am I missing?",
@@ -60,7 +60,16 @@
     "How much equity is there in the home?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "United States Courts: Chapter 13 bankruptcy basics",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-13-bankruptcy-basics"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

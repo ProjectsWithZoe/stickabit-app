@@ -1,7 +1,7 @@
 {
   "slug": "five-years-at-zero",
   "order": 45,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "A lender offered five years at 0% after I missed a payment. Is it a fair swap?",
@@ -54,7 +54,12 @@
     "Could you pay $400 in your most expensive month?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

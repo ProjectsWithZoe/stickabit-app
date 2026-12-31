@@ -1,7 +1,7 @@
 {
   "slug": "new-card-the-next-day",
   "order": 204,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "My debts were cleared and a $3,000 card was approved straight away. Do I use it?",
@@ -47,7 +47,12 @@
     "What would you do with a surprise bill today?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "USAGov: Credit scores",
+      "url": "https://www.usa.gov/credit-score"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "income-drop-changed-the-route",
   "order": 223,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "Four card companies sued me, then I lost my job. How did that change things?",
@@ -47,7 +47,16 @@
     "What will you live on in the meantime?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "United States Courts: Chapter 7 bankruptcy basics",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics"
+    },
+    {
+      "title": "California Courts: Respond to a debt lawsuit (California)",
+      "url": "https://selfhelp.courts.ca.gov/debt-lawsuits/respond"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "teen-saving-from-first-job",
   "order": 251,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I’m 17 and starting work. Where can I keep my pay to save for a car?",
@@ -48,7 +48,12 @@
     "What fees would each choice take from your pay?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Savings accounts",
+      "url": "https://mycreditunion.gov/manage-your-money/credit-union-accounts-services/savings-accounts"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

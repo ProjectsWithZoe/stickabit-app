@@ -1,7 +1,7 @@
 {
   "slug": "case-dismissed-for-missed-payments",
   "order": 224,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "My court plan was closed over late payments and papers. Can I get it going again?",
@@ -54,7 +54,12 @@
     "How much would bring the payments up to date?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "United States Courts: Chapter 13 bankruptcy basics",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-13-bankruptcy-basics"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

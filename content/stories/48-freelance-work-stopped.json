@@ -1,7 +1,7 @@
 {
   "slug": "freelance-work-stopped",
   "order": 48,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "Freelance work has stopped and the rent is late. Do I borrow to get through?",
@@ -71,7 +71,16 @@
     "How much rent is owed, and since when?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "USAGov: Avoid eviction",
+      "url": "https://www.usa.gov/avoid-eviction"
+    },
+    {
+      "title": "MyCreditUnion.gov: Payday loans and alternatives",
+      "url": "https://mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/payday-alternative-loans"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

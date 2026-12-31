@@ -1,7 +1,7 @@
 {
   "slug": "cards-cleared-with-retirement-loan",
   "order": 47,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I swapped card debt for a loan from my retirement savings. What has changed?",
@@ -59,7 +59,16 @@
     "What happens to the loan if you leave your job?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "IRS: Retirement plan loans",
+      "url": "https://www.irs.gov/retirement-plans/retirement-plans-faqs-regarding-loans"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

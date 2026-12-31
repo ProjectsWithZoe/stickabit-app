@@ -1,7 +1,7 @@
 {
   "slug": "court-plan-and-a-new-baby",
   "order": 216,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "Our court plan doesn’t fit since the baby came. Change it, pause it or switch?",
@@ -72,7 +72,12 @@
     "How much lower would the payment need to be?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "United States Courts: Chapter 13 bankruptcy basics",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-13-bankruptcy-basics"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

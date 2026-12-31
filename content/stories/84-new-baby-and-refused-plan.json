@@ -1,7 +1,7 @@
 {
   "slug": "new-baby-and-refused-plan",
   "order": 84,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "We owe $45,000 on cards and the lender refused a payment plan. What is left to try?",
@@ -60,7 +60,16 @@
     "What is left after food and childcare?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    },
+    {
+      "title": "United States Courts: Chapter 13 bankruptcy basics",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-13-bankruptcy-basics"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

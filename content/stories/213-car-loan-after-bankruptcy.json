@@ -1,7 +1,7 @@
 {
   "slug": "car-loan-after-bankruptcy",
   "order": 213,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I got a car loan at 13% soon after bankruptcy. How do I know if a rate is fair?",
@@ -55,7 +55,16 @@
     "What does insurance add each month?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Auto loans",
+      "url": "https://mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/auto-loans"
+    },
+    {
+      "title": "USAGov: Credit scores",
+      "url": "https://www.usa.gov/credit-score"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "small-plan-then-switch",
   "order": 203,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "We owe $63,000 and our income fell. Do we start a small repayment plan now or wait?",
@@ -58,7 +58,16 @@
     "What bill could you pay now that you couldn’t before?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "United States Courts: Chapter 7 bankruptcy basics",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics"
+    },
+    {
+      "title": "United States Courts: Chapter 13 bankruptcy basics",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-13-bankruptcy-basics"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

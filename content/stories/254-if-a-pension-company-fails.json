@@ -1,7 +1,7 @@
 {
   "slug": "if-a-pension-company-fails",
   "order": 254,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I live on a pension and an annuity from one company. What if it fails?",
@@ -47,7 +47,16 @@
     "How many months could savings cover?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "Pension Benefit Guaranty Corporation: Your guaranteed pension",
+      "url": "https://www.pbgc.gov/workers-retirees/learn/guaranteed-benefits/single-employer-plans/faqs"
+    },
+    {
+      "title": "Investor.gov: Annuities",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/insurance-products/annuities"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

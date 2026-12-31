@@ -1,7 +1,7 @@
 {
   "slug": "inheritance-soon-after-bankruptcy",
   "order": 201,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I inherited money just after my bankruptcy. Could it be taken?",
@@ -42,7 +42,12 @@
     "How much of your protected allowance is left?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "United States Courts: Chapter 7 bankruptcy basics",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

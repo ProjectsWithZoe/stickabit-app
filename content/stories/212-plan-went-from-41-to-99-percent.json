@@ -1,7 +1,7 @@
 {
   "slug": "plan-went-from-41-to-99-percent",
   "order": 212,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "My court plan went from repaying 41% to 99%. What can I ask for?",
@@ -66,7 +66,12 @@
     "What reason was given for the change?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "United States Courts: Chapter 13 bankruptcy basics",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-13-bankruptcy-basics"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

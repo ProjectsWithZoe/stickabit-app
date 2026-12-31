@@ -1,7 +1,7 @@
 {
   "slug": "one-card-for-fuel-one-for-food",
   "order": 215,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I have two new cards after bankruptcy. Could one for fuel and one for food work?",
@@ -55,7 +55,16 @@
     "Do either of the cards have a yearly fee?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "USAGov: Credit scores",
+      "url": "https://www.usa.gov/credit-score"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

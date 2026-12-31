@@ -1,7 +1,7 @@
 {
   "slug": "tax-debt-in-a-bankruptcy",
   "order": 200,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I owed $28,000 in taxes and $70,000 on cards. Can bankruptcy cover tax?",
@@ -72,7 +72,16 @@
     "Which years is the tax from?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "IRS: Declaring bankruptcy",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/declaring-bankruptcy"
+    },
+    {
+      "title": "United States Courts: Discharge in bankruptcy",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/discharge-bankruptcy-bankruptcy-basics"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

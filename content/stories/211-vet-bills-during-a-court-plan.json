@@ -1,7 +1,7 @@
 {
   "slug": "vet-bills-during-a-court-plan",
   "order": 211,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I spent $16,000 on vet bills while in a court plan. How do I plan for next year?",
@@ -47,7 +47,16 @@
     "What has to be reported, and when?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "United States Courts: Chapter 13 bankruptcy basics",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-13-bankruptcy-basics"
+    },
+    {
+      "title": "Minnesota Department of Commerce: Pet insurance (Minnesota)",
+      "url": "https://mn.gov/commerce/insurance/other/pet-insurance/"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

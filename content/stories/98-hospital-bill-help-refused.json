@@ -1,7 +1,7 @@
 {
   "slug": "hospital-bill-help-refused",
   "order": 98,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I owe a hospital $7,000 and was turned down for help. What else can I ask for?",
@@ -55,7 +55,16 @@
     "What amount would still leave the rent covered?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "USAGov: Help with medical bills",
+      "url": "https://www.usa.gov/help-with-medical-bills"
+    },
+    {
+      "title": "CMS: Medical bill rights",
+      "url": "https://www.cms.gov/medical-bill-rights"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }
