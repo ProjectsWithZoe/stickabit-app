@@ -1,7 +1,7 @@
 {
   "slug": "one-wage-supporting-everyone",
   "order": 100,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": null,
   "question": "I support my family on a teacher’s pay and owe about 5,000. What could help?",
@@ -55,7 +55,12 @@
     "How much is left after food and rent?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "LawHelp Minnesota: Dealing with debt (US, Minnesota)",
+      "url": "https://www.lawhelpmn.org/self-help-library/booklet/dealing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }
