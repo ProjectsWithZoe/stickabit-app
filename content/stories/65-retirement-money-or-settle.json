@@ -1,0 +1,60 @@
+{
+  "slug": "retirement-money-or-settle",
+  "order": 65,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Three cards cost $3,000 a month. Do I use retirement savings or try to settle?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Three credit cards",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": 3000
+      }
+    ],
+    "savings": 160000,
+    "goals": [
+      {
+        "name": "End the minimum payments",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Between $70,000 and $100,000 is owed. There is about $160,000 in retirement savings, and the other idea is to stop paying and offer about half.",
+  "options": [
+    {
+      "name": "Use some retirement savings",
+      "good": "The $3,000 a month could end.",
+      "but": "There is less for later, and tax may be due."
+    },
+    {
+      "name": "Stop paying and offer less",
+      "good": "It could cost less than the full balance.",
+      "but": "Lenders can refuse, and the balance can grow."
+    },
+    {
+      "name": "Ask about a debt management plan",
+      "good": "One payment in place of three.",
+      "but": "It can take years, and there may be a fee."
+    }
+  ],
+  "ask": [
+    "How much would be left after tax if you withdrew it?",
+    "What would you do if a lender refused the offer?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

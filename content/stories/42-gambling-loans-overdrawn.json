@@ -1,0 +1,80 @@
+{
+  "slug": "gambling-loans-overdrawn",
+  "order": 42,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Gambling left me overdrawn with several loans. Where do I start?",
+  "topics": [
+    "behind",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Overdrawn bank account",
+        "amount": 30000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit cards",
+        "amount": 9500,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Personal and retirement loans",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Stop the losses",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Deal with the debts",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A bank account is about $30,000 overdrawn and cards add about $9,500. There are also personal loans and one taken from retirement savings.",
+  "options": [
+    {
+      "name": "Block gambling payments",
+      "good": "Less new money is lost.",
+      "but": "What is already owed does not change."
+    },
+    {
+      "name": "Take the full list to a debt adviser",
+      "good": "All the debts are looked at together.",
+      "but": "Every balance has to be written down first."
+    },
+    {
+      "name": "Contact each lender yourself",
+      "good": "You hear directly what each one offers.",
+      "but": "Several calls, with different answers."
+    }
+  ],
+  "ask": [
+    "Which payments leave the account first each month?",
+    "Who could hold or check your money for a while?"
+  ],
+  "support": [
+    "gambling"
+  ],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

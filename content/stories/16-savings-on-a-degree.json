@@ -1,0 +1,65 @@
+{
+  "slug": "savings-on-a-degree",
+  "order": 16,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "My savings went on a course. How do I rebuild them?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": "Employed, in a new job",
+    "income": null,
+    "debts": [
+      {
+        "type": "Student loan",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": 250
+      }
+    ],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Rebuild savings",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About £25,000 of savings paid for a degree. A new job pays more, and £1,000 to £1,200 can be saved each month.",
+  "options": [
+    {
+      "name": "Build an emergency fund first",
+      "good": "At £1,000 a month, £3,000 is there after three months.",
+      "but": "Longer-term goals wait."
+    },
+    {
+      "name": "Split it between two goals",
+      "good": "Both pots start growing now.",
+      "but": "Each one takes longer to fill."
+    },
+    {
+      "name": "Pay extra off the student loan",
+      "good": "The balance is smaller.",
+      "but": "That money is not there for a surprise bill."
+    }
+  ],
+  "ask": [
+    "How many months of bills would you want saved?",
+    "What is the money for after that?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: How much to save for an emergency",
+      "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

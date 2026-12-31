@@ -1,0 +1,58 @@
+{
+  "slug": "cheap-car-or-finance",
+  "order": 38,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "My old car is finished. Do I buy a cheap one or use finance?",
+  "topics": [
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Replace the car",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A car that cost under £1,000 has lasted for years. Ones at about £2,500 now look likely to need repairs, so monthly finance is on the table.",
+  "options": [
+    {
+      "name": "Buy a cheap car with cash",
+      "good": "No monthly payment.",
+      "but": "Repair costs are hard to predict."
+    },
+    {
+      "name": "Use car finance",
+      "good": "A newer car, often with a warranty.",
+      "but": "A fixed payment every month, with interest."
+    },
+    {
+      "name": "Take a loan and buy it outright",
+      "good": "The car is yours from the start.",
+      "but": "The loan carries on even if the car does not."
+    }
+  ],
+  "ask": [
+    "What did repairs cost over the last two years?",
+    "What would each choice cost over three years?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: How to reduce your borrowing",
+      "url": "https://www.moneyhelper.org.uk/en/everyday-money/credit/reduce-borrowing-on-credit"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

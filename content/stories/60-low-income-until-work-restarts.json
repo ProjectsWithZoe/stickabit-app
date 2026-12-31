@@ -1,0 +1,63 @@
+{
+  "slug": "low-income-until-work-restarts",
+  "order": 60,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "I have new gambling debts and a very small income until next month. What can I do now?",
+  "topics": [
+    "behind",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": "Caring for a relative",
+    "work": "On unpaid leave",
+    "income": null,
+    "debts": [
+      {
+        "type": "Debts from gambling",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Return to work",
+        "amount": null,
+        "by": "Next month"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "An earlier bankruptcy had just finished. Work is on hold while caring for a relative, and gambling accounts have been blocked for five years.",
+  "options": [
+    {
+      "name": "Write a budget for this month only",
+      "good": "You can see what is covered until pay restarts.",
+      "but": "It may show a gap."
+    },
+    {
+      "name": "Tell lenders the date pay returns",
+      "good": "They may wait until then.",
+      "but": "They can say no."
+    },
+    {
+      "name": "Ask someone to look after your money",
+      "good": "There is a second check on spending.",
+      "but": "You give up some control."
+    }
+  ],
+  "ask": [
+    "What has to be paid before the next pay day?",
+    "How much will come in once work restarts?"
+  ],
+  "support": [
+    "gambling"
+  ],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

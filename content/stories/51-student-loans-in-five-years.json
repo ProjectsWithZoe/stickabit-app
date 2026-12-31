@@ -1,0 +1,59 @@
+{
+  "slug": "student-loans-in-five-years",
+  "order": 51,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I put half my pay into student loans for nearly five years. Was speed worth it?",
+  "topics": [
+    "paying-off",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Married",
+    "work": "Full-time, healthcare",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Buy a home",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Start a family",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "$140,000 was cleared by living on much less than came in. Family paid about 14% of it at the start.",
+  "options": [
+    {
+      "name": "Repay as fast as possible",
+      "good": "The payments end years earlier.",
+      "but": "Half of each pay packet is spoken for."
+    },
+    {
+      "name": "Pay the set amount",
+      "good": "More money is free each month.",
+      "but": "Interest is charged for longer."
+    },
+    {
+      "name": "Do something in between",
+      "good": "Some goes to savings at the same time.",
+      "but": "The end date sits in the middle."
+    }
+  ],
+  "ask": [
+    "What else did that money need to do?",
+    "What will the freed-up pay go towards now?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

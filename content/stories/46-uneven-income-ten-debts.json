@@ -1,0 +1,135 @@
+{
+  "slug": "uneven-income-ten-debts",
+  "order": 46,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My income changes every month and I have ten debts. How do I cover the quiet months?",
+  "topics": [
+    "paying-off",
+    "behind",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Supports a parent",
+    "work": "Self-employed contractor",
+    "income": {
+      "amount": 6000,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [
+      {
+        "type": "Student loans",
+        "amount": 78000,
+        "ratePercent": null,
+        "monthlyPayment": 220
+      },
+      {
+        "type": "Car loan",
+        "amount": 23000,
+        "ratePercent": 6,
+        "monthlyPayment": 440
+      },
+      {
+        "type": "Credit card",
+        "amount": 13000,
+        "ratePercent": 28,
+        "monthlyPayment": 430
+      },
+      {
+        "type": "Personal loan",
+        "amount": 12000,
+        "ratePercent": 20,
+        "monthlyPayment": 370
+      },
+      {
+        "type": "Personal loan",
+        "amount": 6800,
+        "ratePercent": 31,
+        "monthlyPayment": 310
+      },
+      {
+        "type": "Personal loan",
+        "amount": 2500,
+        "ratePercent": null,
+        "monthlyPayment": 490
+      },
+      {
+        "type": "Credit card",
+        "amount": 2100,
+        "ratePercent": 0,
+        "monthlyPayment": 44
+      },
+      {
+        "type": "Credit card",
+        "amount": 1500,
+        "ratePercent": 20,
+        "monthlyPayment": 130
+      },
+      {
+        "type": "Loan secured on a vehicle",
+        "amount": 1200,
+        "ratePercent": null,
+        "monthlyPayment": 290
+      },
+      {
+        "type": "Credit card",
+        "amount": 900,
+        "ratePercent": 10,
+        "monthlyPayment": 22
+      }
+    ],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Get the debts under control",
+        "amount": null,
+        "by": "Within a year"
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Rent",
+        "monthly": 1100
+      },
+      {
+        "name": "Debt management plan",
+        "monthly": 580
+      },
+      {
+        "name": "Phone",
+        "monthly": 130
+      }
+    ]
+  },
+  "situation": "Contract work brings in about $6,000 a month on average, with some very quiet months. Savings were lost to gambling, and a parent’s care added more borrowing.",
+  "options": [
+    {
+      "name": "Set money aside in busy months",
+      "good": "It can cover rent and the car later.",
+      "but": "Less goes on the debts in those months."
+    },
+    {
+      "name": "Carry on with the debt plan and minimums",
+      "good": "The plan has time to be agreed.",
+      "but": "In a quiet month there may not be enough for both."
+    },
+    {
+      "name": "Pay housing and transport and let some debts wait",
+      "good": "Home and work are covered.",
+      "but": "Those debts can grow with interest and fees."
+    }
+  ],
+  "ask": [
+    "What is the least you earn in a quiet month?",
+    "Which payments could be moved to a busier time of year?"
+  ],
+  "support": [
+    "gambling"
+  ],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

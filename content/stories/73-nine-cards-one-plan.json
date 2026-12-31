@@ -1,0 +1,62 @@
+{
+  "slug": "nine-cards-one-plan",
+  "order": 73,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Gambling left me with nine full cards. What do I check before joining a debt plan?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Nine credit cards",
+        "amount": 85000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the cards",
+        "amount": 85000,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About $85,000 is owed and no payment has been missed. Loans to combine the cards were refused, and gambling accounts are blocked.",
+  "options": [
+    {
+      "name": "Join a debt management plan",
+      "good": "One payment in place of nine.",
+      "but": "Check the fees, the length and what happens to the cards."
+    },
+    {
+      "name": "Keep paying each card",
+      "good": "Nothing to sign.",
+      "but": "Nine dates and nine rates to follow."
+    },
+    {
+      "name": "Compare a second adviser",
+      "good": "You can check the terms against another offer.",
+      "but": "Interest is added while you decide."
+    }
+  ],
+  "ask": [
+    "What happens if you miss a plan payment?",
+    "How long would the plan last?"
+  ],
+  "support": [
+    "gambling"
+  ],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

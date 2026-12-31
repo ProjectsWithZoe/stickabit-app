@@ -1,0 +1,68 @@
+{
+  "slug": "pay-goes-on-gambling",
+  "order": 77,
+  "status": "draft",
+  "basis": "post",
+  "country": "other",
+  "question": "I owe about 22,000 and my pay goes on gambling. How can the next pay be protected?",
+  "topics": [
+    "behind",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": null,
+    "work": "Part-time, few hours",
+    "income": null,
+    "debts": [
+      {
+        "type": "Friends, family and credit cards",
+        "amount": 22000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Repay friends and family",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Go back to college",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Two cards are full, and friends and family are waiting to be repaid. Part-time work pays about 150 at a time. College fees are due soon.",
+  "options": [
+    {
+      "name": "Block gambling sites and payments",
+      "good": "The next pay is harder to gamble.",
+      "but": "Blocks do not cover everything."
+    },
+    {
+      "name": "Have pay go to someone you trust",
+      "good": "It is kept for bills and repayments.",
+      "but": "You give up some control."
+    },
+    {
+      "name": "Give friends a real date and amount",
+      "good": "They know what to expect.",
+      "but": "It has to be small enough to keep to."
+    }
+  ],
+  "ask": [
+    "Who is owed what, and by when?",
+    "Which accounts does the gambling money come from?"
+  ],
+  "support": [
+    "gambling"
+  ],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

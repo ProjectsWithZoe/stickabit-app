@@ -1,0 +1,53 @@
+{
+  "slug": "five-funds",
+  "order": 27,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "My retirement savings are in five funds. Is one enough?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": 4200,
+    "goals": [
+      {
+        "name": "Save for retirement",
+        "amount": null,
+        "by": "In 30 years"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "£400 a month now goes into a single global fund, but four older holdings are still there. The money is for retirement in 30 years.",
+  "options": [
+    {
+      "name": "Leave the older funds and add to one",
+      "good": "Nothing to sell, and new money is simple to follow.",
+      "but": "There are still five things to check."
+    },
+    {
+      "name": "Move it all into one fund",
+      "good": "One thing to follow.",
+      "but": "Less choice over what the money is in."
+    },
+    {
+      "name": "Keep paying into several",
+      "good": "You choose the mix.",
+      "but": "Some funds may hold the same companies."
+    }
+  ],
+  "ask": [
+    "Could you say what each fund is for?",
+    "What fee does each one charge?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

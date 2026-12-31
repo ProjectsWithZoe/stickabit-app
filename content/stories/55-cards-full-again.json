@@ -1,0 +1,67 @@
+{
+  "slug": "cards-full-again",
+  "order": 55,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Our cards go back up every year after we clear them. What breaks the pattern?",
+  "topics": [
+    "family",
+    "spending",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple with children",
+    "work": "One full-time earner",
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit cards",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Keep the cards clear",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Build short-term savings",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A family on one income clears $10,000 to $20,000, then owes it again about twelve months later. One buys a few large things, the other many small ones.",
+  "options": [
+    {
+      "name": "Give each person a set amount",
+      "good": "Both know what is free to spend.",
+      "but": "It has to be agreed and kept to."
+    },
+    {
+      "name": "Save the old card payment",
+      "good": "Cash is ready for the next big cost.",
+      "but": "It needs a month without new card spending."
+    },
+    {
+      "name": "Stop using the cards for a while",
+      "good": "The balance cannot go up.",
+      "but": "Surprise costs need cash."
+    }
+  ],
+  "ask": [
+    "Which month do the cards usually start to climb?",
+    "Is it mostly large buys or small ones?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "four-years-of-trading-loans",
+  "order": 67,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "Loans taken out for trading have grown for four years. What are the choices?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Loans for trading",
+        "amount": 300000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Stop the debt growing",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About $300,000 is owed after borrowing to trade in crypto.",
+  "options": [
+    {
+      "name": "Stop trading and list every loan",
+      "good": "The total stops growing through new losses.",
+      "but": "$300,000 is still owed."
+    },
+    {
+      "name": "Take the list to a free debt adviser",
+      "good": "They can go through every option with you.",
+      "but": "It takes some preparation."
+    },
+    {
+      "name": "Ask lenders for a pause",
+      "good": "There may be time to make a plan.",
+      "but": "Interest may still be added."
+    }
+  ],
+  "ask": [
+    "How many separate loans are there?",
+    "Which payments are due this month?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

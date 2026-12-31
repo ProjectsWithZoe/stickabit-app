@@ -1,0 +1,93 @@
+{
+  "slug": "five-zero-percent-debts",
+  "order": 19,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "I have five 0% debts ending at different times. How do I plan for that?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Lives with parents",
+    "work": null,
+    "income": {
+      "amount": 3100,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [
+      {
+        "type": "0% balance",
+        "amount": 3000,
+        "ratePercent": 0,
+        "monthlyPayment": null
+      },
+      {
+        "type": "0% balance",
+        "amount": 12000,
+        "ratePercent": 0,
+        "monthlyPayment": null
+      },
+      {
+        "type": "0% balance",
+        "amount": 4000,
+        "ratePercent": 0,
+        "monthlyPayment": null
+      },
+      {
+        "type": "0% balance",
+        "amount": 5300,
+        "ratePercent": 0,
+        "monthlyPayment": null
+      },
+      {
+        "type": "0% balance",
+        "amount": 11000,
+        "ratePercent": 0,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Clear each debt before its 0% ends",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About £36,000 sits in five 0% balances. The first two deals end in under a year. Around £2,300 a month is left after bills.",
+  "options": [
+    {
+      "name": "Work through them by end date",
+      "good": "Each balance can be gone before interest starts.",
+      "but": "Five dates and five minimum payments to track."
+    },
+    {
+      "name": "Save up and clear each one near its date",
+      "good": "The cash is there if something breaks.",
+      "but": "Anything not cleared in time is charged at the card’s standard rate."
+    },
+    {
+      "name": "Move a balance that will not clear in time",
+      "good": "It could stay at 0% for longer.",
+      "but": "There is usually a fee, and you might not be accepted."
+    }
+  ],
+  "ask": [
+    "What rate does each debt move to?",
+    "How much a month would clear the first two in time?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: Transferring your credit card balance",
+      "url": "https://www.moneyhelper.org.uk/en/everyday-money/credit/deciding-whether-to-transfer-your-credit-card-balance"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

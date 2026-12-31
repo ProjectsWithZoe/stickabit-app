@@ -1,0 +1,61 @@
+{
+  "slug": "one-year-goal",
+  "order": 49,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I aimed to clear $25,000 in a year and nearly did. How do I finish?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Cards and personal loans",
+        "amount": 1300,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 1200,
+    "goals": [
+      {
+        "name": "Be debt free",
+        "amount": null,
+        "by": "By the end of the year"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A job loss and lower pay slowed things down, but about $22,000 was paid off in twelve months. About $1,300 is left, with $1,200 in savings.",
+  "options": [
+    {
+      "name": "Clear it from the next pay",
+      "good": "The debt is finished on time.",
+      "but": "That month’s budget is tight."
+    },
+    {
+      "name": "Spread it over a few months",
+      "good": "Each month is easier.",
+      "but": "Any interest runs for longer."
+    },
+    {
+      "name": "Use the emergency savings",
+      "good": "It is nearly all gone today.",
+      "but": "Savings drop to nothing."
+    }
+  ],
+  "ask": [
+    "What will the monthly payment go towards afterwards?",
+    "How much would you want in savings by next year?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "after-the-business-closed",
+  "order": 81,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My business closed and I owe four cards, a vehicle loan and a court judgment. Is bankruptcy one route?",
+  "topics": [
+    "behind",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Divorced",
+    "work": "Business closed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Court judgment",
+        "amount": 150000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Vehicle already taken back",
+        "amount": 65000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 38000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 22000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 18000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 15000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Decide about bankruptcy",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The judgment is for $150,000. The vehicle has already been taken back, and about $65,000 is still owed on it.",
+  "options": [
+    {
+      "name": "Ask a bankruptcy adviser",
+      "good": "You learn which debts it covers and what it costs.",
+      "but": "It may affect things you own."
+    },
+    {
+      "name": "Try to agree something with each lender",
+      "good": "You might pay less or over longer.",
+      "but": "Six separate debts to agree."
+    },
+    {
+      "name": "Wait for now",
+      "good": "There is time to gather papers.",
+      "but": "The amounts may grow."
+    }
+  ],
+  "ask": [
+    "What do you own, and what is it worth?",
+    "Which of these debts are in your own name?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

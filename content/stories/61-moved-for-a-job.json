@@ -1,0 +1,131 @@
+{
+  "slug": "moved-for-a-job",
+  "order": 61,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I moved for a job that ended. My new pay only just covers the bills. What are my options?",
+  "topics": [
+    "spending",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Renting",
+    "work": "Full-time, paid hourly",
+    "income": {
+      "amount": 4200,
+      "period": "month",
+      "tax": "before"
+    },
+    "debts": [
+      {
+        "type": "Credit card",
+        "amount": 9000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Personal loan",
+        "amount": 7000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 1300,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 1000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 500,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Keep up with payments",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Bring the debt down",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Rent",
+        "monthly": 1800
+      },
+      {
+        "name": "Car insurance",
+        "monthly": 200
+      },
+      {
+        "name": "Phone and internet",
+        "monthly": 200
+      },
+      {
+        "name": "Groceries",
+        "monthly": 150
+      },
+      {
+        "name": "Storage",
+        "monthly": 120
+      },
+      {
+        "name": "Water",
+        "monthly": 100
+      },
+      {
+        "name": "Fuel",
+        "monthly": 75
+      },
+      {
+        "name": "Electricity",
+        "monthly": 50
+      },
+      {
+        "name": "Renters insurance",
+        "monthly": 18
+      }
+    ]
+  },
+  "situation": "About $19,000 is owed on a loan and four cards, all paid on time. Debt payments come to about $580 a month and little is left over.",
+  "options": [
+    {
+      "name": "Ask about a debt management plan",
+      "good": "One payment for several debts.",
+      "but": "Check the fees and what happens to the cards."
+    },
+    {
+      "name": "Look at a single loan",
+      "good": "One rate and one end date.",
+      "but": "The rate may be no lower than now."
+    },
+    {
+      "name": "Look at the biggest bill, the rent",
+      "good": "Even a small change saves money every month.",
+      "but": "Moving again costs money, and the lease has an end date."
+    }
+  ],
+  "ask": [
+    "When does the lease end?",
+    "Which costs are left over from the move?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

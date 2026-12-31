@@ -1,0 +1,61 @@
+{
+  "slug": "plan-agreed-by-chat",
+  "order": 57,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I asked my card company for help and got a longer plan. What does it change?",
+  "topics": [
+    "paying-off",
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit card",
+        "amount": 7300,
+        "ratePercent": 7,
+        "monthlyPayment": 140
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the card",
+        "amount": 7300,
+        "by": "Within five years"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The minimum was about $260 a month at 25%. The new plan is about $140 a month for five years at about 7%.",
+  "options": [
+    {
+      "name": "Take the plan",
+      "good": "About $120 less to find each month.",
+      "but": "Five years of payments."
+    },
+    {
+      "name": "Ask for a shorter one",
+      "good": "It would end sooner.",
+      "but": "Each payment would be higher."
+    },
+    {
+      "name": "Pay extra on the plan when you can",
+      "good": "The balance falls faster.",
+      "but": "Check first that extra payments are allowed."
+    }
+  ],
+  "ask": [
+    "Would $140 still fit in a bad month?",
+    "What happens if a payment is missed?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "partner-living-rent-free",
+  "order": 53,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My partner pays no bills so they can clear their debt. It has barely dropped. What now?",
+  "topics": [
+    "family",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple living together",
+    "work": "Partner employed",
+    "income": {
+      "amount": 70000,
+      "period": "year",
+      "tax": "unknown"
+    },
+    "debts": [
+      {
+        "type": "Partner’s credit cards",
+        "amount": 12000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Partner’s car loan",
+        "amount": 10000,
+        "ratePercent": 27,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear a partner’s debt",
+        "amount": null,
+        "by": "Within a year"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The plan was to clear about $22,000 in a year. After about eight months, $4,000 has gone.",
+  "options": [
+    {
+      "name": "Go through the numbers together",
+      "good": "You both see where the pay is going.",
+      "but": "They have to agree to share it."
+    },
+    {
+      "name": "Agree a share of the bills",
+      "good": "Household costs are split.",
+      "but": "Less is left for the debt."
+    },
+    {
+      "name": "Set a monthly amount for the debt",
+      "good": "Progress is easy to check.",
+      "but": "It needs to fit their real budget."
+    }
+  ],
+  "ask": [
+    "Did you both agree the same amount and date?",
+    "What does their pay go on each month?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

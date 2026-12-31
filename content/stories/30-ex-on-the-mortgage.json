@@ -1,0 +1,71 @@
+{
+  "slug": "ex-on-the-mortgage",
+  "order": 30,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "A former partner is still on my mortgage. What are the ways to change that?",
+  "topics": [
+    "family",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Separated, homeowner",
+    "work": "Self-employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Mortgage",
+        "amount": 79000,
+        "ratePercent": 4,
+        "monthlyPayment": 800
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Move the mortgage into one name",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Lower the monthly payment",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "£79,000 is left at about 4%, with over four years of the deal to run. Payments are £800 a month on a short term.",
+  "options": [
+    {
+      "name": "Ask the lender what it needs",
+      "good": "You find out whether your income is enough alone.",
+      "but": "The answer may be no."
+    },
+    {
+      "name": "See a solicitor first",
+      "good": "You learn the legal steps and the cost.",
+      "but": "There is a fee."
+    },
+    {
+      "name": "Leave it until the deal ends",
+      "good": "Nothing changes for now.",
+      "but": "Both names stay on the loan for over four years."
+    }
+  ],
+  "ask": [
+    "What proof of income could you show?",
+    "What would payments be over a longer term?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "StepChange: How joint debts affect you",
+      "url": "https://www.stepchange.org/debt-info/how-joint-debts-affect-me.aspx"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,129 @@
+{
+  "slug": "budget-before-children",
+  "order": 23,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "Where can our budget give before we have children?",
+  "topics": [
+    "family",
+    "saving",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Couple, no children yet",
+    "work": "One full-time, one part-time",
+    "income": {
+      "amount": 5000,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [
+      {
+        "type": "Mortgage",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": 800
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Finish home repairs",
+        "amount": null,
+        "by": "In six months"
+      },
+      {
+        "name": "Be ready for childcare costs",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Groceries and toiletries",
+        "monthly": 550
+      },
+      {
+        "name": "Fuel",
+        "monthly": 380
+      },
+      {
+        "name": "Pets",
+        "monthly": 360
+      },
+      {
+        "name": "Utilities",
+        "monthly": 270
+      },
+      {
+        "name": "Other spending",
+        "monthly": 220
+      },
+      {
+        "name": "Council tax",
+        "monthly": 180
+      },
+      {
+        "name": "Hobbies",
+        "monthly": 150
+      },
+      {
+        "name": "Work costs",
+        "monthly": 130
+      },
+      {
+        "name": "Car insurance",
+        "monthly": 120
+      },
+      {
+        "name": "Insurance",
+        "monthly": 90
+      },
+      {
+        "name": "Phones",
+        "monthly": 90
+      },
+      {
+        "name": "Subscriptions",
+        "monthly": 70
+      }
+    ]
+  },
+  "situation": "A couple have about £1,000 a month left over, which has gone on home repairs for years. Childcare could cost £500 or more a month.",
+  "options": [
+    {
+      "name": "Set aside the childcare cost now",
+      "good": "£500 a month for six months is £3,000 saved, and tests the budget.",
+      "but": "The home repairs would slow down."
+    },
+    {
+      "name": "Trim several small costs",
+      "good": "They think £200 to £300 a month could go.",
+      "but": "Rising bills could use it up."
+    },
+    {
+      "name": "Finish the repairs first",
+      "good": "The full £1,000 a month is free afterwards.",
+      "but": "Savings do not grow for about six months."
+    }
+  ],
+  "ask": [
+    "Which costs would change once a child arrives?",
+    "Which contracts end this year?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: Budgeting when you’re pregnant",
+      "url": "https://www.moneyhelper.org.uk/en/family-and-care/becoming-a-parent/sorting-out-your-money-when-youre-pregnant"
+    },
+    {
+      "title": "MoneyHelper: Managing your money",
+      "url": "https://www.moneyhelper.org.uk/en/everyday-money/budgeting/beginners-guide-to-managing-your-money"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

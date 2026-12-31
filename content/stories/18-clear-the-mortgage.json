@@ -1,0 +1,66 @@
+{
+  "slug": "clear-the-mortgage",
+  "order": 18,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "I could repay my whole mortgage. What would I give up?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Homeowner",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Mortgage",
+        "amount": 390000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Decide what to do with an inheritance",
+        "amount": null,
+        "by": "In five months"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "An inheritance would cover a £390,000 mortgage when the current deal ends in five months. There are no other debts, and some money is already invested.",
+  "options": [
+    {
+      "name": "Repay all of it",
+      "good": "There is no monthly mortgage payment.",
+      "but": "£390,000 of cash becomes part of the house."
+    },
+    {
+      "name": "Repay most of it",
+      "good": "A smaller payment, and some cash in reach.",
+      "but": "Interest is still charged on what is left."
+    },
+    {
+      "name": "Take a new deal and keep the cash",
+      "good": "The money stays available.",
+      "but": "Interest is charged on the whole loan, and investments can fall."
+    }
+  ],
+  "ask": [
+    "How much cash would be left after repaying?",
+    "Is there a fee for repaying before the deal ends?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: Pay off debt, save or invest first?",
+      "url": "https://www.moneyhelper.org.uk/en/blog/debt-help/pay-off-debt-save-or-invest-first"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

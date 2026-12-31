@@ -1,0 +1,60 @@
+{
+  "slug": "sold-unused-things",
+  "order": 70,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Selling things I didn’t use raised $1,100. Loan or savings?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Personal loan",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Pay off a loan sooner",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Two weekends of selling second-hand items covered about three months of loan payments. Most sold for $20 to $80.",
+  "options": [
+    {
+      "name": "Put it all on the loan",
+      "good": "About three months of payments.",
+      "but": "Nothing is kept back."
+    },
+    {
+      "name": "Split it in half",
+      "good": "$550 each way.",
+      "but": "The loan falls by less."
+    },
+    {
+      "name": "Keep it as savings",
+      "good": "There is cash for a surprise bill.",
+      "but": "The loan stays the same."
+    }
+  ],
+  "ask": [
+    "Does the loan count extra as future payments, or take it off the balance?",
+    "What else is not being used?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

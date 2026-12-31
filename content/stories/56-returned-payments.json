@@ -1,0 +1,61 @@
+{
+  "slug": "returned-payments",
+  "order": 56,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Our bank returned the card payments and the card was closed. What can we do now?",
+  "topics": [
+    "behind",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit card",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Sort out the closed card",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Several payments did not go through, and there is not enough to catch up. The balance is large. Saving for a settlement and bankruptcy are both being considered.",
+  "options": [
+    {
+      "name": "Call the card company",
+      "good": "You hear what it would accept.",
+      "but": "It may ask for more than you have."
+    },
+    {
+      "name": "Save for a lower offer",
+      "good": "It could cost less than the full balance.",
+      "but": "It may be refused, and interest may be added meanwhile."
+    },
+    {
+      "name": "See a bankruptcy adviser",
+      "good": "You learn whether it covers your debts.",
+      "but": "There may be a fee."
+    }
+  ],
+  "ask": [
+    "Why did the bank return the payments?",
+    "How much is missing in total?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

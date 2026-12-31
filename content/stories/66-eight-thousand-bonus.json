@@ -1,0 +1,72 @@
+{
+  "slug": "eight-thousand-bonus",
+  "order": 66,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "An $8,000 bonus could nearly clear one of two loans. Which way could it go?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Personal loan",
+        "amount": 9800,
+        "ratePercent": 32,
+        "monthlyPayment": 380
+      },
+      {
+        "type": "Personal loan",
+        "amount": 8700,
+        "ratePercent": 19,
+        "monthlyPayment": 580
+      }
+    ],
+    "savings": 1500,
+    "goals": [
+      {
+        "name": "Free up monthly pay",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Keep some savings",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "One loan is $9,800 at 32% and costs about $380 a month. The other is $8,700 at 19% and costs about $580 a month. Savings are $1,500.",
+  "options": [
+    {
+      "name": "Clear the 19% loan",
+      "good": "About $580 a month is free, using $700 of savings as well.",
+      "but": "The 32% loan still costs about $260 a month in interest."
+    },
+    {
+      "name": "Put it on the 32% loan",
+      "good": "About $213 a month less interest.",
+      "but": "Both payments carry on for now."
+    },
+    {
+      "name": "Keep $1,500 of it back",
+      "good": "Savings double to $3,000.",
+      "but": "$6,500 does not clear either loan."
+    }
+  ],
+  "ask": [
+    "Is there a fee for repaying either loan early?",
+    "How would you pay a $1,000 surprise bill?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

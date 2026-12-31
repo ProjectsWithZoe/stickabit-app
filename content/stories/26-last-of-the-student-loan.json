@@ -1,0 +1,60 @@
+{
+  "slug": "last-of-the-student-loan",
+  "order": 26,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "I owe the last £800 of a student loan. Pay it now or let my wages finish it?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Student loan",
+        "amount": 800,
+        "ratePercent": null,
+        "monthlyPayment": 270
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Finish the student loan",
+        "amount": 800,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About £270 a month comes out of pay for the loan, and there is enough cash to clear the rest today.",
+  "options": [
+    {
+      "name": "Pay the rest now",
+      "good": "The balance is gone.",
+      "but": "A deduction already in the payroll could still go out and need refunding."
+    },
+    {
+      "name": "Let the deductions finish it",
+      "good": "The cash stays in the bank, and £800 takes about three payslips.",
+      "but": "Pay stays lower for those months."
+    },
+    {
+      "name": "Ask the loan company first",
+      "good": "You find out when deductions would stop.",
+      "but": "It takes a call or message before anything changes."
+    }
+  ],
+  "ask": [
+    "Could you manage one extra deduction while waiting for a refund?",
+    "Has the balance been updated since your last payslip?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

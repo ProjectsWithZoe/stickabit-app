@@ -1,0 +1,70 @@
+{
+  "slug": "sell-something-valuable",
+  "order": 76,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Loan payments take nearly $4,000 of my $7,000. Do I sell something valuable?",
+  "topics": [
+    "paying-off",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed",
+    "income": {
+      "amount": 7000,
+      "period": "month",
+      "tax": "unknown"
+    },
+    "debts": [
+      {
+        "type": "Loans and buy now, pay later",
+        "amount": 60000,
+        "ratePercent": null,
+        "monthlyPayment": 4000
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Bring down loan payments",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Change spending",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About $60,000 is owed on loans and buy now, pay later. A lump sum is due in a few months, and one valuable item was a gift.",
+  "options": [
+    {
+      "name": "Sell it and add the lump sum",
+      "good": "More than half the debt could be cleared.",
+      "but": "The item is gone."
+    },
+    {
+      "name": "Use only the lump sum",
+      "good": "The debt drops and the item stays.",
+      "but": "More is left to repay each month."
+    },
+    {
+      "name": "Invest the lump sum",
+      "good": "It could grow.",
+      "but": "It could fall, while loan interest is still charged."
+    }
+  ],
+  "ask": [
+    "Which loan has the highest monthly payment?",
+    "What would the item really sell for?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "large-payment-due",
+  "order": 68,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "A large part of what I owe is due within days. How can that be handled?",
+  "topics": [
+    "behind",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Business, personal and gambling debts",
+        "amount": 700000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Meet or move the deadline",
+        "amount": 200000,
+        "by": "Within days"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About $700,000 is owed after business losses, loans and gambling. Around $200,000 of it is due to people the person knows.",
+  "options": [
+    {
+      "name": "Tell them before the date",
+      "good": "They may agree to more time.",
+      "but": "They can say no."
+    },
+    {
+      "name": "Get legal and debt advice first",
+      "good": "You learn what could happen next.",
+      "but": "It may not move the date."
+    },
+    {
+      "name": "Borrow again to pay it",
+      "good": "This date is met.",
+      "but": "The new loan has its own cost and date."
+    }
+  ],
+  "ask": [
+    "What was agreed in writing?",
+    "How much could be paid on the day?"
+  ],
+  "support": [
+    "gambling"
+  ],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

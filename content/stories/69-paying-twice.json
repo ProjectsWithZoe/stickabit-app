@@ -1,0 +1,61 @@
+{
+  "slug": "paying-twice",
+  "order": 69,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I kept to a repayment deal, and now money is being taken from my wages. How do I challenge it?",
+  "topics": [
+    "behind",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Debt with a collector",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Stop paying twice",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Monthly payments to a debt collector have been on time since early in the year. The new order is for $1,200 more than the amount agreed.",
+  "options": [
+    {
+      "name": "Contact the court on the order",
+      "good": "You find out how to object.",
+      "but": "There may be a deadline."
+    },
+    {
+      "name": "Send the collector proof of payment",
+      "good": "A mistake might be corrected.",
+      "but": "Wage deductions may carry on while they check."
+    },
+    {
+      "name": "Ask a free legal service",
+      "good": "Someone reads both documents.",
+      "but": "There may be a wait."
+    }
+  ],
+  "ask": [
+    "Do you have the agreement in writing?",
+    "Can your bank show every payment?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "good-savings-year",
+  "order": 29,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "I have £25,000 in cash savings. Do I start investing?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": "Employed",
+    "income": null,
+    "debts": [],
+    "savings": 25000,
+    "goals": [
+      {
+        "name": "Pay into home savings",
+        "amount": 4000,
+        "by": "Within a year"
+      },
+      {
+        "name": "Stay debt free",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A payout from a bank helped savings grow this year. There is no debt, a workplace pension, and about £3,000 more set aside for a home.",
+  "options": [
+    {
+      "name": "Stay in cash",
+      "good": "The balance does not go down.",
+      "but": "Prices may rise faster than the interest."
+    },
+    {
+      "name": "Invest a small part",
+      "good": "You try it with little at stake.",
+      "but": "Its value can fall."
+    },
+    {
+      "name": "Fill the home savings first",
+      "good": "The £4,000 yearly goal gets closer.",
+      "but": "Less is added elsewhere."
+    }
+  ],
+  "ask": [
+    "When might you need this money?",
+    "How far could it fall before you would sell?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: How much to save for an emergency",
+      "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

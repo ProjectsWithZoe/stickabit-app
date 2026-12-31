@@ -1,0 +1,61 @@
+{
+  "slug": "business-lost-then-trading",
+  "order": 62,
+  "status": "draft",
+  "basis": "post",
+  "country": "other",
+  "question": "My business failed, then trading losses grew. How do I repay friends and family?",
+  "topics": [
+    "paying-off",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": null,
+    "work": "Looking for work",
+    "income": null,
+    "debts": [
+      {
+        "type": "Loans from friends and family",
+        "amount": 450000,
+        "ratePercent": 0,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Repay friends and family",
+        "amount": 450000,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About 450,000 is owed to people the person knows, with no interest. Savings of 100,000 are gone, and more trading is being considered.",
+  "options": [
+    {
+      "name": "Offer everyone a small regular amount",
+      "good": "People know what to expect.",
+      "but": "450,000 at 1,000 a month is 37 and a half years."
+    },
+    {
+      "name": "Look for steady paid work first",
+      "good": "Repayments have a reliable source.",
+      "but": "They start later."
+    },
+    {
+      "name": "Trade to win the money back",
+      "good": "A gain could repay some of it.",
+      "but": "A loss would add to what is owed."
+    }
+  ],
+  "ask": [
+    "Who needs their money back soonest?",
+    "Is each loan written down?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

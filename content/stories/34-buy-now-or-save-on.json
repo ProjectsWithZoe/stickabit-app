@@ -1,0 +1,62 @@
+{
+  "slug": "buy-now-or-save-on",
+  "order": 34,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "I have £55,000 saved. Do I buy a flat now or wait a year?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Lives at home",
+    "work": "Employed",
+    "income": {
+      "amount": 42000,
+      "period": "year",
+      "tax": "unknown"
+    },
+    "debts": [],
+    "savings": 55000,
+    "goals": [
+      {
+        "name": "Buy a two-bedroom flat",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "£1,500 to £2,000 can be saved each month while living at home. A friend might rent the second bedroom for a year.",
+  "options": [
+    {
+      "name": "Buy now",
+      "good": "You own a home sooner.",
+      "but": "A larger loan, and the friend’s rent may not last."
+    },
+    {
+      "name": "Save for 6 to 12 more months",
+      "good": "Between £9,000 and £24,000 more for the deposit.",
+      "but": "Prices and rates could change."
+    },
+    {
+      "name": "Get a figure from a lender first",
+      "good": "You know your price range.",
+      "but": "The choice is still yours to make."
+    }
+  ],
+  "ask": [
+    "Could you pay for it with the second room empty?",
+    "How much would you keep back after buying?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: How much to save for an emergency",
+      "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

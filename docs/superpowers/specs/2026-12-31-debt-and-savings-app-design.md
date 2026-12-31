@@ -80,11 +80,13 @@ This tab is optional, and Today works fully without it. People can enter what th
 
 ### People like me
 
-A list of example stories, titled with the questions people ask. Everyone sees the same stories in the same order and can filter by topic.
+A list of stories, some made up and some based on posts, titled with the questions people ask. Everyone sees the same stories in the same order and can filter by topic.
 
 ```
  "Should I use my savings to clear my card?"
- Example story · Last checked [date]
+ Made-up example, or based on a post · Last checked [date]
+
+ At a glance: income, debts, savings, goals, monthly costs
 
  What's going on
  Options, each with pros and cons
@@ -148,10 +150,14 @@ This is a reading of the guidance, not legal advice. Confirm it with the FCA or 
 
 ### Stories
 
-- The questions come from the posts Zoe collected, reworded so no title is copied. The situations, numbers and options are original and labelled as examples. No usernames or post text are used.
+- The questions come from the posts Zoe collected, reworded so no title is copied. In the first 15, the situations, numbers and options are original and labelled as examples. No usernames or post text are used.
 - AI may help draft them. Nothing appears in the app until it has been read, checked against UK sources and marked ready.
 - Each story shows when it was last checked. “Checked by an adviser” appears only if that really happened.
 - A story involving gambling or crisis shows specialist support at the top.
+
+- From 31 December 2026, at Zoe's request, stories after the first 15 are reworded, rounded summaries of single posts. Each one is labelled, and `npm run check:stories` looks for copied wording and usernames.
+- Every story has the same sections: country, household, work, income, debts, savings, goals, monthly costs, situation, options and questions.
+- Stories hold money facts and decisions only, with no feelings or health details. Topics are Paying off, Saving, Income and spending, Behind on payments, and Family.
 
 **The first 15**
 
@@ -160,12 +166,12 @@ This is a reading of the guidance, not legal advice. Confirm it with the FCA or 
 3. Can I save while I’m in debt?
 4. We clear the cards, then fill them up again
 5. All my debt is at 0%. What happens when it ends?
-6. I’ve paid off a third. Why does it feel like nothing?
+6. I’ve paid off a third. How long will the rest take?
 7. I’m behind on rent and my cards are full. What comes first?
 8. I’m on maternity pay and in debt. Where do I start?
 9. My partner isn’t paying off their debt
-10. My mum took out credit in my name
-11. I gambled it, and now I owe it. Can I come back from this?
+10. My mum opened an account in my name. What can I do?
+11. I gambled it, and now I owe it. What are my options?
 12. I earn well. Why am I always broke?
 13. Should I settle for less than I owe?
 14. How do we cut back before having a baby?

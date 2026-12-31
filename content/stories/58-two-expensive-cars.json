@@ -1,0 +1,68 @@
+{
+  "slug": "two-expensive-cars",
+  "order": 58,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Bills are late and two cars are on finance. What could be sold?",
+  "topics": [
+    "behind",
+    "paying-off",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit cards",
+        "amount": 140000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Two car loans",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Catch up on bills",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About $140,000 is owed on credit cards, on top of two large car payments. Some smaller vehicles are fully paid for.",
+  "options": [
+    {
+      "name": "Sell a car that is on finance",
+      "good": "Its monthly payment could end.",
+      "but": "The sale may not cover the loan."
+    },
+    {
+      "name": "Sell the smaller things first",
+      "good": "Quick cash, with no loan to clear.",
+      "but": "The two big payments stay."
+    },
+    {
+      "name": "Stop using cards for food and fuel",
+      "good": "Those costs no longer add to the balance.",
+      "but": "The cash has to come from this month’s pay."
+    }
+  ],
+  "ask": [
+    "What is owed on each car, and what is it worth?",
+    "What does each car cost a month with insurance?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

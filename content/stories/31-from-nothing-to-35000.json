@@ -1,0 +1,67 @@
+{
+  "slug": "from-nothing-to-35000",
+  "order": 31,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "I built £35,000 from nothing. Does some of it go into investments now?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": "Employed",
+    "income": {
+      "amount": 37000,
+      "period": "year",
+      "tax": "unknown"
+    },
+    "debts": [],
+    "savings": 35000,
+    "goals": [
+      {
+        "name": "House deposit",
+        "amount": null,
+        "by": "In a few years"
+      },
+      {
+        "name": "Emergency fund",
+        "amount": 5000,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About £330 a month goes into home savings and £1,000 into a cash account, which also holds a £5,000 emergency fund. There is no date set for buying a home.",
+  "options": [
+    {
+      "name": "Keep everything in cash",
+      "good": "The deposit does not lose value in a market fall.",
+      "but": "Growth depends on the savings rate."
+    },
+    {
+      "name": "Invest part of the £1,000",
+      "good": "It could grow more over many years.",
+      "but": "It could be worth less on the day you want to buy."
+    },
+    {
+      "name": "Set a target date first",
+      "good": "It is clearer how long the money can stay put.",
+      "but": "The choice waits until there is a date."
+    }
+  ],
+  "ask": [
+    "What is the earliest you might buy?",
+    "How much would you need for a deposit?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: How much to save for an emergency",
+      "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

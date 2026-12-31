@@ -1,0 +1,57 @@
+{
+  "slug": "first-home-on-one-income",
+  "order": 20,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "Can I buy a first home on my pay alone?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Renting, with a partner",
+    "work": "Employed, promotion due",
+    "income": {
+      "amount": 35000,
+      "period": "year",
+      "tax": "unknown"
+    },
+    "debts": [],
+    "savings": 13000,
+    "goals": [
+      {
+        "name": "Buy a first home",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Someone renting has about £13,000 saved for a first home and expects a £10,000 pay rise within seven months. Their partner is a student and cannot add to the deposit yet.",
+  "options": [
+    {
+      "name": "Wait for the pay rise",
+      "good": "The application would show the higher salary.",
+      "but": "Several more months of rent."
+    },
+    {
+      "name": "Ask a lender for a figure now",
+      "good": "You know what you could borrow today.",
+      "but": "It may be less than local homes cost."
+    },
+    {
+      "name": "Wait and buy as a couple",
+      "good": "Two incomes could count.",
+      "but": "It depends on when the second income starts."
+    }
+  ],
+  "ask": [
+    "What would the monthly payment be on your pay alone?",
+    "How much is left after rent to add to the deposit?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

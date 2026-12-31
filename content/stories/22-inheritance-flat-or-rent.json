@@ -1,0 +1,58 @@
+{
+  "slug": "inheritance-flat-or-rent",
+  "order": 22,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "Do I buy a cheaper flat with an inheritance, or rent for now?",
+  "topics": [
+    "saving",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Married, living in the family home",
+    "work": "Full-time, manual work",
+    "income": {
+      "amount": 1900,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Buy a secure home",
+        "amount": 80000,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "An expected inheritance of £100,000 to £130,000 could buy a flat for about £80,000 with no mortgage. Current pay makes local rent a stretch.",
+  "options": [
+    {
+      "name": "Buy outright",
+      "good": "No rent or mortgage to pay.",
+      "but": "£80,000 is tied up in one place, and there are buying costs."
+    },
+    {
+      "name": "Rent for a year or two",
+      "good": "There is time to choose a place.",
+      "but": "£1,200 a month in rent and bills would take well over half of £1,900."
+    },
+    {
+      "name": "Buy with a mortgage",
+      "good": "More of the inheritance stays as cash.",
+      "but": "A monthly payment on a modest wage."
+    }
+  ],
+  "ask": [
+    "What work is there near the cheaper flat?",
+    "How much would be left after buying costs?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

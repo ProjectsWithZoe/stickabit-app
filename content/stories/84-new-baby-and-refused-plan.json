@@ -1,0 +1,66 @@
+{
+  "slug": "new-baby-and-refused-plan",
+  "order": 84,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "We owe $45,000 on cards and the lender refused a payment plan. What is left to try?",
+  "topics": [
+    "family",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple with two children",
+    "work": "Two full-time earners",
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit cards",
+        "amount": 45000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Pay less interest",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Cover family bills first",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A family with a new baby pays $350 to $400 a month on each of several cards, mostly interest. A second full-time income started this year.",
+  "options": [
+    {
+      "name": "Ask a non-profit debt adviser",
+      "good": "They can contact several lenders at once.",
+      "but": "There may be a fee, and rules on using cards."
+    },
+    {
+      "name": "Ask the lender again",
+      "good": "A new budget with two incomes might change the answer.",
+      "but": "It could still be no."
+    },
+    {
+      "name": "Ask about a repayment plan through the court",
+      "good": "You learn what it would cost each month.",
+      "but": "It could last for years."
+    }
+  ],
+  "ask": [
+    "What reason did the lender give?",
+    "What is left after food and childcare?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "bonus-debt-plan-or-home",
+  "order": 39,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "I have a £1,500 bonus. Debt plan, mortgage or savings?",
+  "topics": [
+    "paying-off",
+    "saving",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Lives alone, part-owns a flat",
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Debt management plan",
+        "amount": 15000,
+        "ratePercent": null,
+        "monthlyPayment": 150
+      },
+      {
+        "type": "Mortgage on a part share",
+        "amount": 34000,
+        "ratePercent": 4.6,
+        "monthlyPayment": 340
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Lower housing costs before retirement",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Finish the debt plan",
+        "amount": null,
+        "by": "In nine years"
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Rent and service charge",
+        "monthly": 540
+      }
+    ]
+  },
+  "situation": "£15,000 is left on a debt plan with nine years to go. Half the home is on a mortgage and the other half is rented, a cost that will continue in retirement.",
+  "options": [
+    {
+      "name": "Put it on the debt plan",
+      "good": "At £150 a month, £1,500 is about ten payments.",
+      "but": "Housing costs stay the same."
+    },
+    {
+      "name": "Put it on the mortgage",
+      "good": "Less is owed, so less interest is charged.",
+      "but": "£1,500 is a small part of £34,000."
+    },
+    {
+      "name": "Keep it as savings",
+      "good": "There is something for a surprise bill.",
+      "but": "Neither debt gets smaller."
+    }
+  ],
+  "ask": [
+    "Is there any money set aside for a surprise bill now?",
+    "What will the rent be when you retire?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: Pay off debt, save or invest first?",
+      "url": "https://www.moneyhelper.org.uk/en/blog/debt-help/pay-off-debt-save-or-invest-first"
+    },
+    {
+      "title": "MoneyHelper: How much to save for an emergency",
+      "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

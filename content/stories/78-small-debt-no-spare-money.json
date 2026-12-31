@@ -1,0 +1,72 @@
+{
+  "slug": "small-debt-no-spare-money",
+  "order": 78,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I owe under $1,000 but nothing is left each month. What could free some up?",
+  "topics": [
+    "behind",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Lives with a partner’s family",
+    "work": "On benefits",
+    "income": null,
+    "debts": [
+      {
+        "type": "Bank",
+        "amount": 400,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Money app",
+        "amount": 200,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Stop borrowing for bills",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Save for tax",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Benefits stopped for two months after a spell of work. The bank is owed about $400 and a money app about $200, with a fine and a tax bill still to come.",
+  "options": [
+    {
+      "name": "Ask for a month off rent",
+      "good": "This month’s gap could close.",
+      "but": "The rent may need paying later."
+    },
+    {
+      "name": "Move in with family for a while",
+      "good": "Rent might stop.",
+      "but": "Moving has its own costs."
+    },
+    {
+      "name": "Ask to pay the fine in parts",
+      "good": "Smaller amounts each month.",
+      "but": "They may say no."
+    }
+  ],
+  "ask": [
+    "What date is the fine due?",
+    "How much tax might be owed?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

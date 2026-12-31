@@ -1,0 +1,61 @@
+{
+  "slug": "car-damaged-loan-left",
+  "order": 72,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My car can’t be driven and I still owe $7,500 on it. Repair, sell or hand it back?",
+  "topics": [
+    "behind",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed, low pay",
+    "income": null,
+    "debts": [
+      {
+        "type": "Car loan",
+        "amount": 7500,
+        "ratePercent": 21,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Deal with the car loan",
+        "amount": 7500,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Repairs would cost about $4,000 and the insurance does not cover them. The loan charges 21%.",
+  "options": [
+    {
+      "name": "Repair it",
+      "good": "You have a car, and the loan carries on as before.",
+      "but": "$4,000 has to come from somewhere."
+    },
+    {
+      "name": "Sell it as it is",
+      "good": "You choose the buyer.",
+      "but": "If it sells for less than $7,500, the rest is still owed."
+    },
+    {
+      "name": "Hand it back to the lender",
+      "good": "There is no repair bill.",
+      "but": "You can still owe what its sale does not cover."
+    }
+  ],
+  "ask": [
+    "What would a buyer pay for it today?",
+    "How would you get to work without it?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

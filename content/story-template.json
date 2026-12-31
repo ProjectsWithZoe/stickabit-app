@@ -1,0 +1,69 @@
+{
+  "slug": "short-name",
+  "order": 0,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": {
+      "amount": 0,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [
+      {
+        "type": "",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "",
+        "monthly": 0
+      }
+    ]
+  },
+  "situation": "",
+  "options": [
+    {
+      "name": "",
+      "good": "",
+      "but": ""
+    },
+    {
+      "name": "",
+      "good": "",
+      "but": ""
+    },
+    {
+      "name": "",
+      "good": "",
+      "but": ""
+    }
+  ],
+  "ask": [
+    "",
+    ""
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

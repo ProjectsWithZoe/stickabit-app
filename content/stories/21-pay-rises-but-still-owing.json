@@ -1,0 +1,112 @@
+{
+  "slug": "pay-rises-but-still-owing",
+  "order": 21,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "My salary went up, so why do I still owe £25,000?",
+  "topics": [
+    "paying-off",
+    "saving",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": {
+      "amount": 3400,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [
+      {
+        "type": "Credit cards, mostly 0%",
+        "amount": 13000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Personal loan",
+        "amount": 13000,
+        "ratePercent": 5.5,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 5000,
+    "goals": [
+      {
+        "name": "Emergency fund",
+        "amount": 10000,
+        "by": null
+      },
+      {
+        "name": "Reduce the debt",
+        "amount": null,
+        "by": "Within a year"
+      },
+      {
+        "name": "Buy a home",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Housing and bills",
+        "monthly": 600
+      },
+      {
+        "name": "Food, drink and shopping",
+        "monthly": 500
+      },
+      {
+        "name": "Transport",
+        "monthly": 200
+      },
+      {
+        "name": "Other regular costs",
+        "monthly": 150
+      },
+      {
+        "name": "Planned one-off costs",
+        "monthly": 400
+      }
+    ]
+  },
+  "situation": "Most of the card debt is at 0%, but about £1,300 has started charging interest. £500 a month goes into savings, and this person is also guarantor on a family mortgage.",
+  "options": [
+    {
+      "name": "Clear the part that charges interest",
+      "good": "£1,300 stops costing interest.",
+      "but": "Savings or other payments slow down for a while."
+    },
+    {
+      "name": "Fill the emergency fund first",
+      "good": "£5,000 grows to the £10,000 goal in about ten months at £500 a month.",
+      "but": "The debts fall more slowly in that time."
+    },
+    {
+      "name": "Keep splitting the money",
+      "good": "Debts and savings both move every month.",
+      "but": "Each one takes longer to finish."
+    }
+  ],
+  "ask": [
+    "When does each 0% deal end?",
+    "What would you have to pay if the family mortgage was missed?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: Pay off debt, save or invest first?",
+      "url": "https://www.moneyhelper.org.uk/en/blog/debt-help/pay-off-debt-save-or-invest-first"
+    },
+    {
+      "title": "MoneyHelper: How much to save for an emergency",
+      "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

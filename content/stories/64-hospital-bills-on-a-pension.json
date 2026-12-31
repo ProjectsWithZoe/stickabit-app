@@ -1,0 +1,64 @@
+{
+  "slug": "hospital-bills-on-a-pension",
+  "order": 64,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I live on a state pension and can’t pay $7,000 of medical bills. Who can I ask?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Retired",
+    "income": {
+      "amount": 1800,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [
+      {
+        "type": "Medical bills",
+        "amount": 7000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Deal with medical bills",
+        "amount": 7000,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Income is about $1,800 a month, with nothing left over. All other bills are up to date.",
+  "options": [
+    {
+      "name": "Ask the hospital about help with costs",
+      "good": "Part of the bill might be reduced.",
+      "but": "There may be forms and income limits."
+    },
+    {
+      "name": "Offer a small monthly amount",
+      "good": "$25 a month is $300 a year.",
+      "but": "They may ask for more, and $7,000 would take over 23 years."
+    },
+    {
+      "name": "Get free legal advice",
+      "good": "You learn what can and can’t be collected.",
+      "but": "There may be a wait."
+    }
+  ],
+  "ask": [
+    "Have you had a full list of every charge?",
+    "Is there a date on any of the letters?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

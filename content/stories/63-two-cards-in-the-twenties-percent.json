@@ -1,0 +1,71 @@
+{
+  "slug": "two-cards-in-the-twenties-percent",
+  "order": 63,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I earn $75,000 after tax but only $7,000 is left for my cards. What could change?",
+  "topics": [
+    "paying-off",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Renting in a city",
+    "work": "Full-time, in a new job",
+    "income": {
+      "amount": 75000,
+      "period": "year",
+      "tax": "after"
+    },
+    "debts": [
+      {
+        "type": "Credit card",
+        "amount": 11000,
+        "ratePercent": 27,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 7000,
+        "ratePercent": 27,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear two credit cards",
+        "amount": 18000,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Two cards at 27% take $7,000 to $8,000 a year in minimum payments. Rent is about $28,000 a year, with other bills on top.",
+  "options": [
+    {
+      "name": "Put the spare $7,000 on the cards",
+      "good": "That is on top of the minimums.",
+      "but": "Nothing is left over for savings."
+    },
+    {
+      "name": "Look at the larger bills",
+      "good": "A change to rent or insurance repeats every month.",
+      "but": "Contracts can take time to end."
+    },
+    {
+      "name": "Ask about a lower rate",
+      "good": "More of each payment comes off the balance.",
+      "but": "There may be a fee, or a no."
+    }
+  ],
+  "ask": [
+    "Which bills could change within three months?",
+    "How much of each minimum payment is interest?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

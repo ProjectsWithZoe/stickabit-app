@@ -1,0 +1,69 @@
+{
+  "slug": "account-i-never-opened",
+  "order": 17,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "There is a debt on my credit file that a parent ran up. What can I do?",
+  "topics": [
+    "family"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Shopping account",
+        "amount": 3000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Correct the credit file",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A parent used about £3,000 of shopping credit held in their adult child’s name. They agreed to clear it, then two payments were missed.",
+  "options": [
+    {
+      "name": "Tell the lender it was not you",
+      "good": "You are usually not liable for credit taken out through identity fraud.",
+      "but": "They will ask what happened, and your parent may be named."
+    },
+    {
+      "name": "Pay it off yourself",
+      "good": "No more payments are missed on the account.",
+      "but": "£3,000 of your money goes on a debt you did not run up."
+    },
+    {
+      "name": "Give them longer to pay",
+      "good": "There is no report to make.",
+      "but": "Any more missed payments are in your name."
+    }
+  ],
+  "ask": [
+    "Is there any other account on your file you did not open?",
+    "Could they show you proof of each payment?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "National Debtline: Dealing with fraud",
+      "url": "https://nationaldebtline.org/get-information/guides/dealing-with-fraud-ew/"
+    },
+    {
+      "title": "StepChange: Debts not in my name",
+      "url": "https://www.stepchange.org/debt-info/your-rights/debts-not-in-my-name.aspx"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

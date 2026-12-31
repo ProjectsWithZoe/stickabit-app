@@ -1,0 +1,60 @@
+{
+  "slug": "broker-or-direct",
+  "order": 35,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "I have a mortgage offer at just over 5%. Do I try for a lower one myself?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Couple, homeowners",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Mortgage",
+        "amount": 170000,
+        "ratePercent": 1.5,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Agree a new five-year mortgage",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About £170,000 needs a new five-year deal. A rate of about 5.2% is already held through a broker, and 4.8% has been seen from a lender directly.",
+  "options": [
+    {
+      "name": "Apply directly for the lower rate",
+      "good": "About £680 less interest in the first year on £170,000.",
+      "but": "You handle the forms, and there may be a fee."
+    },
+    {
+      "name": "Ask the broker about it",
+      "good": "They may find something similar.",
+      "but": "They might not cover every lender."
+    },
+    {
+      "name": "Keep the held offer",
+      "good": "The rate is already agreed.",
+      "but": "It costs more if the lower one would have been approved."
+    }
+  ],
+  "ask": [
+    "What are the fees on each deal?",
+    "What is the last day you can switch?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

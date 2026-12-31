@@ -1,0 +1,75 @@
+{
+  "slug": "low-rate-ending",
+  "order": 24,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "My low mortgage rate ends soon. Do I overpay or save?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Lives alone",
+    "work": "Employed, with a small side business",
+    "income": {
+      "amount": 3400,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [
+      {
+        "type": "Mortgage",
+        "amount": 280000,
+        "ratePercent": 1.8,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 10000,
+    "goals": [
+      {
+        "name": "Be ready for the new mortgage deal",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "All bills, including mortgage",
+        "monthly": 2200
+      }
+    ]
+  },
+  "situation": "A £280,000 mortgage at 1.8% is due for a new deal, at a much higher rate. About £1,000 a month is left after bills, and £200 of it already goes on overpayments.",
+  "options": [
+    {
+      "name": "Put more into the mortgage",
+      "good": "A smaller loan when the new rate starts.",
+      "but": "Money paid in is hard to get back."
+    },
+    {
+      "name": "Build up savings",
+      "good": "There is cash ready for higher payments.",
+      "but": "The loan stays larger."
+    },
+    {
+      "name": "Do some of each",
+      "good": "Both numbers move.",
+      "but": "Each moves more slowly."
+    }
+  ],
+  "ask": [
+    "What would the monthly payment be at the new rate?",
+    "How much can you overpay without a charge?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: How much to save for an emergency",
+      "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

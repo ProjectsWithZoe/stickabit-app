@@ -1,0 +1,67 @@
+{
+  "slug": "how-much-deposit",
+  "order": 28,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "How much of my savings do I turn into a deposit?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Lives with family",
+    "work": "Temporary office job",
+    "income": {
+      "amount": 40000,
+      "period": "year",
+      "tax": "unknown"
+    },
+    "debts": [],
+    "savings": 150000,
+    "goals": [
+      {
+        "name": "Buy a home",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Keep money invested",
+        "amount": 100000,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "£150,000 is saved. Pay is about £40,000 but the job is temporary, and the next one may pay nearer £30,000.",
+  "options": [
+    {
+      "name": "Use a larger deposit",
+      "good": "A smaller loan and lower payments.",
+      "but": "Less cash is left over."
+    },
+    {
+      "name": "Use a smaller deposit",
+      "good": "More stays saved or invested.",
+      "but": "Higher payments on what may be lower pay."
+    },
+    {
+      "name": "Wait for the next job",
+      "good": "The budget is based on real pay.",
+      "but": "Buying is put off, and prices may move."
+    }
+  ],
+  "ask": [
+    "What payment would work on £30,000?",
+    "How much would you keep back for repairs and surprises?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: How much to save for an emergency",
+      "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

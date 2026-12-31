@@ -1,0 +1,81 @@
+{
+  "slug": "large-debts-paid-on-time",
+  "order": 50,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I pay $2,000 or more a month and interest takes most of it. What could change that?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Renting",
+    "work": null,
+    "income": {
+      "amount": 6000,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [
+      {
+        "type": "Personal loans",
+        "amount": 85000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit cards",
+        "amount": 75000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Car loan",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": 500
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Pay less interest",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Rent",
+        "monthly": 2000
+      }
+    ]
+  },
+  "situation": "About $160,000 is owed on loans and cards, and every payment has been on time. Between $2,000 and $3,000 a month is available for it.",
+  "options": [
+    {
+      "name": "Ask lenders for a lower rate",
+      "good": "More of each payment comes off the balance.",
+      "but": "They can say no."
+    },
+    {
+      "name": "Ask about a debt management plan",
+      "good": "One payment and a set end date.",
+      "but": "You need to check the fees and the rules on using cards."
+    },
+    {
+      "name": "Keep going as now",
+      "good": "Nothing to apply for.",
+      "but": "Interest keeps taking a large share."
+    }
+  ],
+  "ask": [
+    "How much of last month’s payment was interest?",
+    "Which rate is the highest?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

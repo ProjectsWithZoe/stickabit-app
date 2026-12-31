@@ -1,0 +1,64 @@
+{
+  "slug": "retirement-loan-lost",
+  "order": 43,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I invested money borrowed from my retirement savings and lost it. How fast do I repay?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed",
+    "income": {
+      "amount": 120000,
+      "period": "year",
+      "tax": "unknown"
+    },
+    "debts": [
+      {
+        "type": "Loan from retirement savings",
+        "amount": 40000,
+        "ratePercent": null,
+        "monthlyPayment": 1000
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Repay the retirement loan sooner",
+        "amount": 40000,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "$40,000 was borrowed and lost through trading. Repayments are $1,000 a month and have about three and a half years left.",
+  "options": [
+    {
+      "name": "Pay extra each month",
+      "good": "It ends sooner.",
+      "but": "Less is left for other costs."
+    },
+    {
+      "name": "Keep the set payment",
+      "good": "The budget stays the same.",
+      "but": "About three and a half more years."
+    },
+    {
+      "name": "Save the extra instead",
+      "good": "Cash is there for a surprise.",
+      "but": "The loan ends no sooner."
+    }
+  ],
+  "ask": [
+    "What happens to the loan if you change jobs?",
+    "How much is left each month after the $1,000?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

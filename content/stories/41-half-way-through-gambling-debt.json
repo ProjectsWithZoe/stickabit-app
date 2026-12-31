@@ -1,0 +1,68 @@
+{
+  "slug": "half-way-through-gambling-debt",
+  "order": 41,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "I owed £47,000 from gambling and have cut it to about £30,000. What next?",
+  "topics": [
+    "paying-off",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Debts from gambling",
+        "amount": 30000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the remaining debt",
+        "amount": 30000,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Online gambling has been blocked for well over a year. Payments used to be more than monthly income, and are now under control.",
+  "options": [
+    {
+      "name": "Keep the gambling blocks on",
+      "good": "GAMSTOP covers all online gambling companies licensed in the UK.",
+      "but": "A block does not reduce the debt."
+    },
+    {
+      "name": "Keep to the current payments",
+      "good": "The debt has already fallen by about £17,000.",
+      "but": "£30,000 still takes time."
+    },
+    {
+      "name": "Go through it with a debt adviser",
+      "good": "Someone looks at the whole £30,000.",
+      "but": "You need to gather the details first."
+    }
+  ],
+  "ask": [
+    "When do the blocks run out?",
+    "What rate is each remaining debt charging?"
+  ],
+  "support": [
+    "gambling"
+  ],
+  "sources": [
+    {
+      "title": "MoneyHelper: Tackling problem gambling and debt",
+      "url": "https://www.moneyhelper.org.uk/en/money-troubles/dealing-with-debt/tackling-problem-gambling-and-debt"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

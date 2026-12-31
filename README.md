@@ -15,7 +15,7 @@ npm run dev:drafts     # http://localhost:3000, with the draft stories showing
 
 ## Stories
 
-Each story is a file in `content/stories`. All 15 start as drafts. When one has been read and checked, set `"status": "ready"` and `"lastChecked"` to that day. Set `"adviserChecked": true` only if an adviser really read it.
+Each story is a file in `content/stories`, all with the same sections. The first 15 are made-up examples. The rest are reworded, rounded summaries of posts people shared online. [How to add more](content/stories/README.md). All start as drafts. When one has been read and checked, set `"status": "ready"` and `"lastChecked"` to that day. Set `"adviserChecked": true` only if an adviser really read it.
 
 `npm run build` includes ready stories only, and stops if there are none. `npm run build:drafts` includes them all, for reading.
 
@@ -25,6 +25,7 @@ Each story is a file in `content/stories`. All 15 start as drafts. When one has 
 npm run typecheck
 npm run lint
 npm test
+npm run check:stories
 npm run build:drafts && npm run e2e
 ```
 

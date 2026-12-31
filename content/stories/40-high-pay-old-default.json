@@ -1,0 +1,74 @@
+{
+  "slug": "high-pay-old-default",
+  "order": 40,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "I earn £110,000 but can’t get a loan to combine my debts. What else is there?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Owns two homes",
+    "work": "Employed",
+    "income": {
+      "amount": 110000,
+      "period": "year",
+      "tax": "unknown"
+    },
+    "debts": [
+      {
+        "type": "Debts to combine",
+        "amount": 25000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Combine debts in one loan",
+        "amount": 25000,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "All spending",
+        "monthly": 2000
+      }
+    ]
+  },
+  "situation": "An old default, now settled, is still on the credit file. About £25,000 is needed, and two homes are owned with no mortgage.",
+  "options": [
+    {
+      "name": "Look for an unsecured loan through a broker",
+      "good": "The homes are not used as security.",
+      "but": "The rate may be higher than a bank’s."
+    },
+    {
+      "name": "Borrow against a home",
+      "good": "The rate may be lower.",
+      "but": "The home is at risk if payments are missed."
+    },
+    {
+      "name": "Repay from income",
+      "good": "No new loan or fee.",
+      "but": "It takes longer than one payment."
+    }
+  ],
+  "ask": [
+    "What rates are the debts charging now?",
+    "How much could you repay each month without a loan?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: How to reduce your borrowing",
+      "url": "https://www.moneyhelper.org.uk/en/everyday-money/credit/reduce-borrowing-on-credit"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

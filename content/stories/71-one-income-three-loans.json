@@ -1,0 +1,83 @@
+{
+  "slug": "one-income-three-loans",
+  "order": 71,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I have student loans and two other loans on one income. How could the payments fit?",
+  "topics": [
+    "paying-off",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Lives alone",
+    "work": "Full-time",
+    "income": {
+      "amount": 78000,
+      "period": "year",
+      "tax": "before"
+    },
+    "debts": [
+      {
+        "type": "Student loans",
+        "amount": 82000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Consolidation loan",
+        "amount": 31000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Consolidation loan",
+        "amount": 22000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit cards",
+        "amount": 880,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Pay down the loans",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About $140,000 is owed in total. Extra jobs are one way to pay it, and could go on for years.",
+  "options": [
+    {
+      "name": "Ask about student loan plans based on income",
+      "good": "The monthly amount might be lower.",
+      "but": "The loan may last longer."
+    },
+    {
+      "name": "Keep the payments as they are",
+      "good": "The two smaller loans have an end.",
+      "but": "There is little room in the budget."
+    },
+    {
+      "name": "Take extra work for a set time",
+      "good": "More goes on the loans.",
+      "but": "It uses hours that are free now."
+    }
+  ],
+  "ask": [
+    "When does each smaller loan end?",
+    "What would one extra shift a week bring in?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

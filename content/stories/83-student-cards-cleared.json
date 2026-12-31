@@ -1,0 +1,54 @@
+{
+  "slug": "student-cards-cleared",
+  "order": 83,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I cleared nearly $10,000 of card debt from university. What next for that money?",
+  "topics": [
+    "saving",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Full-time, first job",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Stay debt free",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Card spending built up during a degree. A first full-time job paid it all off.",
+  "options": [
+    {
+      "name": "Save the old payment",
+      "good": "The habit is already there.",
+      "but": "Less to spend each month."
+    },
+    {
+      "name": "Keep one card and clear it monthly",
+      "good": "There is a card for emergencies.",
+      "but": "A missed month brings interest."
+    },
+    {
+      "name": "Set a new goal",
+      "good": "The money has a job.",
+      "but": "It may take time to choose one."
+    }
+  ],
+  "ask": [
+    "How much was going to the cards each month?",
+    "How many months of costs would you want saved?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "cards-cleared-with-retirement-loan",
+  "order": 47,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I swapped card debt for a loan from my retirement savings. What has changed?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Loan from retirement savings",
+        "amount": 18000,
+        "ratePercent": 8,
+        "monthlyPayment": 400
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Stay out of card debt",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Rebuild savings",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About $18,000 of card debt was charging 17% to 36%. The replacement loan charges 8% and costs $400 a month. The cards had been cleared and refilled twice before.",
+  "options": [
+    {
+      "name": "Keep the new loan",
+      "good": "$400 a month instead of about $490.",
+      "but": "That money is out of the retirement pot until it is repaid."
+    },
+    {
+      "name": "Pay the $90 difference in as well",
+      "good": "The loan ends sooner.",
+      "but": "The monthly saving disappears."
+    },
+    {
+      "name": "Lower the card limits",
+      "good": "There is less room to refill them.",
+      "but": "There is less to fall back on."
+    }
+  ],
+  "ask": [
+    "What filled the cards up the last two times?",
+    "What happens to the loan if you leave your job?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "savings-rate-dropping",
+  "order": 37,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "My savings rate is dropping from 4.5% to 2.5%. Is it worth moving?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Keep a good savings rate",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "One easy-access account feeds several regular savers automatically. A new account may pay more but might not move money out by itself.",
+  "options": [
+    {
+      "name": "Move to a higher rate",
+      "good": "On £1,000, 2% more is £20 a year.",
+      "but": "The automatic transfers may need setting up by hand."
+    },
+    {
+      "name": "Stay with the current account",
+      "good": "Everything keeps running.",
+      "but": "On £1,000, that is £20 a year less."
+    },
+    {
+      "name": "Use one account for each job",
+      "good": "One pays more, the other handles transfers.",
+      "but": "There is another account to look after."
+    }
+  ],
+  "ask": [
+    "How much do you keep in the account?",
+    "How long would the monthly transfers take by hand?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -13,7 +13,8 @@ A static Next.js site (`output: 'export'`, no server) for people in the UK payin
 - No streaks, no mention of missed days, no blame, no red warnings.
 - A Help link is on every screen, closing screens included.
 - Amounts are whole pence. Interest is never calculated.
-- The research files (`r-*-posts-only-*.md`) contain other people's posts and usernames. Never commit, quote or copy from them.
+- The research files (`r-*-posts-only-*`, Markdown or JSON) contain other people's posts and usernames. Never commit, quote or copy from them. Stories may be reworded, rounded summaries of them only, at Zoe's request on 31 Dec 2026.
+- Stories hold money facts and decisions only. No feelings, mood or health in any section. The support block, the Help page and "Just a hard day" are safety features and stay.
 - Contrast at least 4.5:1, targets at least 44px, text at least 13px, full keyboard use.
 
 ## Layout
@@ -22,13 +23,13 @@ A static Next.js site (`output: 'export'`, no server) for people in the UK payin
 - `src/data`: saving on the device.
 - `src/ui`: shared pieces in the sticker look, each with a CSS module. Colours come from the tokens in `src/app/globals.css`.
 - `src/features`: one folder per screen. `src/app` holds thin routes.
-- `content/stories`: story files. Only `"status": "ready"` ones are built, and a build with none stops. Never mark one ready, or set `adviserChecked`, unless a person says it has been checked. `lastChecked` is the day they checked it.
+- `content/stories`: story files, one per story, all with the same sections. `README.md` there explains each one, and `content/story-template.json` is a blank to copy. `scripts/story-rules.mjs` holds the checks. Only `"status": "ready"` ones are built, and a build with none stops. Never mark one ready, or set `adviserChecked`, unless a person says it has been checked. `lastChecked` is the day they checked it.
 - `scripts/make-sw.mjs`: runs after each build and writes `out/sw.js` from `sw.template.js`, so the site opens offline. A new version takes over once the old one is closed.
 - `src/config.ts`: app name and help contacts, with the date the numbers were read.
 
 ## Commands
 
-`npm run dev:drafts`, `npm test`, `npm run typecheck`, `npm run lint`, `npm run build:drafts && npm run e2e`
+`npm run dev:drafts`, `npm test`, `npm run typecheck`, `npm run lint`, `npm run check:stories`, `npm run build:drafts && npm run e2e`
 
 The `:drafts` versions show draft stories. Use plain `npm run build` for the public site.
 

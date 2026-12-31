@@ -1,0 +1,66 @@
+{
+  "slug": "family-trip-or-debt",
+  "order": 80,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I have paid off $8,000 and have $16,000 left. Can a family trip fit?",
+  "topics": [
+    "paying-off",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Mixed debts",
+        "amount": 16000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the debt",
+        "amount": 16000,
+        "by": null
+      },
+      {
+        "name": "Pay for a family trip",
+        "amount": null,
+        "by": "Next summer"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The debt went from about $24,000 to $16,000 in 17 months. A family event next summer would cost money that could go on the debt.",
+  "options": [
+    {
+      "name": "Save a set amount for the trip",
+      "good": "The cost is covered before you go.",
+      "but": "The debt takes a little longer."
+    },
+    {
+      "name": "Skip the trip",
+      "good": "The payoff date stays the same.",
+      "but": "You miss the event."
+    },
+    {
+      "name": "Find a cheaper way to go",
+      "good": "Less money leaves the plan.",
+      "but": "It takes earlier booking or sharing costs."
+    }
+  ],
+  "ask": [
+    "What would the trip cost in total?",
+    "How many months would it add?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

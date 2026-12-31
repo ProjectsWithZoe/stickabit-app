@@ -1,0 +1,85 @@
+{
+  "slug": "after-the-last-debt",
+  "order": 25,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "My last debt is nearly gone. Where does the spare money go next?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Lives alone",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Mortgage",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Student loan",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 1000,
+    "goals": [
+      {
+        "name": "Emergency fund",
+        "amount": 8300,
+        "by": null
+      },
+      {
+        "name": "Start long-term saving",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "All monthly costs",
+        "monthly": 2800
+      }
+    ]
+  },
+  "situation": "From next month about £2,400 is free each month. There is £1,000 in an emergency fund and monthly costs are about £2,800.",
+  "options": [
+    {
+      "name": "Emergency fund first",
+      "good": "The £8,300 goal is about £7,300 away, so roughly three months.",
+      "but": "Investing starts later."
+    },
+    {
+      "name": "Send 20% to investments",
+      "good": "About £480 a month starts going in now.",
+      "but": "The emergency fund takes nearly four months."
+    },
+    {
+      "name": "Mostly invest",
+      "good": "More money is invested for longer.",
+      "but": "Investments can fall just when the cash is needed."
+    }
+  ],
+  "ask": [
+    "What would three months without pay cost you?",
+    "When might you need the invested money?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: How much to save for an emergency",
+      "url": "https://www.moneyhelper.org.uk/en/savings/types-of-savings/emergency-savings-how-much-is-enough"
+    },
+    {
+      "title": "MoneyHelper: Pay off debt, save or invest first?",
+      "url": "https://www.moneyhelper.org.uk/en/blog/debt-help/pay-off-debt-save-or-invest-first"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

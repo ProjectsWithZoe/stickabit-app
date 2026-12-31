@@ -1,0 +1,60 @@
+{
+  "slug": "five-years-at-zero",
+  "order": 45,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "A lender offered five years at 0% after I missed a payment. Is it a fair swap?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit card",
+        "amount": 24000,
+        "ratePercent": 0,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the card",
+        "amount": 24000,
+        "by": "Within five years"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The $24,000 card had been costing more than $450 a month in interest. The plan only became available after a payment was missed.",
+  "options": [
+    {
+      "name": "Take the plan",
+      "good": "$24,000 over 60 months is $400 a month, with no interest.",
+      "but": "There is a missed payment on record."
+    },
+    {
+      "name": "Stay on the old terms",
+      "good": "No new agreement to keep to.",
+      "but": "More than $450 a month goes on interest alone."
+    },
+    {
+      "name": "Read the full terms first",
+      "good": "You know what would end the 0%.",
+      "but": "The offer may have a time limit."
+    }
+  ],
+  "ask": [
+    "What happens if one payment is late?",
+    "Could you pay $400 in your most expensive month?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

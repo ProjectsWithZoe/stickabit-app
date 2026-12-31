@@ -1,0 +1,72 @@
+{
+  "slug": "loan-then-cards-again",
+  "order": 59,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I used a loan to clear my cards, then ran them up again. How do I deal with both?",
+  "topics": [
+    "paying-off",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Delivery work, between jobs",
+    "income": null,
+    "debts": [
+      {
+        "type": "Personal loan",
+        "amount": 32000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit cards",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Start a new job",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Stop the balances growing",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The loan was $32,000, and total debt is now about $60,000. Savings and delivery work cover costs until a new career starts.",
+  "options": [
+    {
+      "name": "Ask lenders for lower payments until work starts",
+      "good": "The savings last longer.",
+      "but": "They can refuse, and interest may be added."
+    },
+    {
+      "name": "Use savings for the minimums",
+      "good": "Every account stays up to date.",
+      "but": "The savings run out sooner."
+    },
+    {
+      "name": "Do more paid work now",
+      "good": "More money comes in each week.",
+      "but": "It depends on how much work there is."
+    }
+  ],
+  "ask": [
+    "How many months of payments would the savings cover?",
+    "Which cards are still being used?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

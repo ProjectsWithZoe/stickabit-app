@@ -1,0 +1,77 @@
+{
+  "slug": "freelance-work-stopped",
+  "order": 48,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Freelance work has stopped and the rent is late. Do I borrow to get through?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Lives alone",
+    "work": "Freelance",
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit cards",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Late rent",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Car lease",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Catch up on rent",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Find new work",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Less than $1,000 is left and the cards are close to their limits. A loan of $3,000 to $5,000 is one idea. No card payment has been missed so far.",
+  "options": [
+    {
+      "name": "Talk to the landlord",
+      "good": "A plan for the late rent may be possible.",
+      "but": "They can say no."
+    },
+    {
+      "name": "Ask the card companies for lower payments",
+      "good": "Some cash is freed for rent.",
+      "but": "Interest may still be added."
+    },
+    {
+      "name": "Take a short-term loan",
+      "good": "The rent can be paid now.",
+      "but": "A new payment starts before work is back."
+    }
+  ],
+  "ask": [
+    "When is the next invoice due to be paid?",
+    "How much rent is owed, and since when?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "everyone-repaid",
+  "order": 54,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "I have repaid about 8,000 of gambling debt. How do I start saving again?",
+  "topics": [
+    "saving",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Rebuild savings",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A year of gambling and overspending used up all the savings. Every lender has now been repaid.",
+  "options": [
+    {
+      "name": "Save the old debt payment",
+      "good": "The amount is already missing from the budget.",
+      "but": "There is less to spend now."
+    },
+    {
+      "name": "Start with a small amount",
+      "good": "It is easy to keep up.",
+      "but": "The pot takes longer to build."
+    },
+    {
+      "name": "Keep gambling blocks in place",
+      "good": "Savings are better protected.",
+      "but": "Blocks do not cover everything."
+    }
+  ],
+  "ask": [
+    "How much was the monthly debt payment?",
+    "What is the first thing the savings are for?"
+  ],
+  "support": [
+    "gambling"
+  ],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

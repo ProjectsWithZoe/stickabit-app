@@ -1,0 +1,72 @@
+{
+  "slug": "court-plan-and-family",
+  "order": 52,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I am in a court repayment plan and also owe family. How do both get paid?",
+  "topics": [
+    "behind",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Debts in a court plan",
+        "amount": 100000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Money owed to family",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Complete the repayment plan",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Repay family",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About $100,000 is being handled through bankruptcy with a repayment plan. Several relatives are also owed money.",
+  "options": [
+    {
+      "name": "Ask the person running the plan what is allowed",
+      "good": "You know where family debts fit.",
+      "but": "The answer may limit what you can pay them."
+    },
+    {
+      "name": "Agree a later start date with family",
+      "good": "The plan payment comes first in the budget.",
+      "but": "They wait longer for their money."
+    },
+    {
+      "name": "List every amount owed",
+      "good": "The whole picture is in one place.",
+      "but": "The list does not lower the total."
+    }
+  ],
+  "ask": [
+    "When does the plan end?",
+    "Is each family debt written down?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

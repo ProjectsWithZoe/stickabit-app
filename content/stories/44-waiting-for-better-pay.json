@@ -1,0 +1,68 @@
+{
+  "slug": "waiting-for-better-pay",
+  "order": 44,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Minimum payments take all my spare pay. Can it wait until I earn more?",
+  "topics": [
+    "paying-off",
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Five credit cards",
+        "amount": 25000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Find better-paid work",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Reduce the card debt",
+        "amount": 25000,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About $25,000 from gambling is spread over five card companies. The idea is to stop paying until a better job comes along.",
+  "options": [
+    {
+      "name": "Ask for lower payments",
+      "good": "They may agree to an amount that fits.",
+      "but": "Each company can say no."
+    },
+    {
+      "name": "Keep paying the minimums",
+      "good": "The accounts stay up to date.",
+      "but": "There is nothing spare for anything else."
+    },
+    {
+      "name": "Stop paying for now",
+      "good": "There is more cash each month.",
+      "but": "Interest and fees can make $25,000 larger."
+    }
+  ],
+  "ask": [
+    "What date could a better job realistically start?",
+    "What do the five minimums add up to?"
+  ],
+  "support": [
+    "gambling"
+  ],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

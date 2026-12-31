@@ -1,0 +1,66 @@
+{
+  "slug": "overtime-and-still-owing",
+  "order": 79,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I work about 60 hours a week and still owe $10,000 on cards. What else could move it?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Full-time, with overtime",
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit cards",
+        "amount": 10000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the cards",
+        "amount": 10000,
+        "by": null
+      },
+      {
+        "name": "Save for a baby and a home",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A year of unexpected bills went on credit cards. There is no more overtime to take, and the next goals are a baby, a home and a newer car.",
+  "options": [
+    {
+      "name": "Ask for a lower rate",
+      "good": "More of each payment comes off the balance.",
+      "but": "They can say no."
+    },
+    {
+      "name": "Sell things or cut a regular bill",
+      "good": "It adds money without more hours.",
+      "but": "There is a limit to what can go."
+    },
+    {
+      "name": "Save a little while repaying",
+      "good": "The next surprise is less likely to go on a card.",
+      "but": "The debt falls more slowly."
+    }
+  ],
+  "ask": [
+    "Which unexpected bills could come up again?",
+    "What rate are the cards charging?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

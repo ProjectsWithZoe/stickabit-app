@@ -1,0 +1,76 @@
+{
+  "slug": "settle-before-a-mortgage",
+  "order": 36,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "I could repay my £24,000 debt plan or offer less. Which leaves me ready to buy?",
+  "topics": [
+    "paying-off",
+    "saving",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Renting, with a partner",
+    "work": "Employed in a school",
+    "income": null,
+    "debts": [
+      {
+        "type": "Debt management plan",
+        "amount": 24000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the debt plan",
+        "amount": 24000,
+        "by": null
+      },
+      {
+        "name": "Buy a home",
+        "amount": null,
+        "by": "In about a year"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A £50,000 payout from a shared home is on its way. The debts are in a management plan with several defaults, and the hope is to buy with a new partner in about a year.",
+  "options": [
+    {
+      "name": "Repay it all",
+      "good": "Your credit file can show the debts as repaid in full.",
+      "but": "About £26,000 is left from the payout."
+    },
+    {
+      "name": "Offer less than you owe",
+      "good": "More is left for the deposit.",
+      "but": "Lenders can refuse, and your file can show the debts as partially settled."
+    },
+    {
+      "name": "Ask a mortgage broker first",
+      "good": "You hear how each choice might look to a lender.",
+      "but": "The debts stay open while you ask."
+    }
+  ],
+  "ask": [
+    "Would each lender confirm an offer in writing?",
+    "How much deposit would you need?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "National Debtline: Full and final settlement offers",
+      "url": "https://nationaldebtline.org/get-information/guides/full-and-final-settlement-offers-ew/"
+    },
+    {
+      "title": "StepChange: Settlement offers",
+      "url": "https://www.stepchange.org/debt-info/settlement-offers-to-creditors.aspx"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

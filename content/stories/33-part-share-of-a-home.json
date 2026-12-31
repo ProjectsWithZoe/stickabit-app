@@ -1,0 +1,70 @@
+{
+  "slug": "part-share-of-a-home",
+  "order": 33,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "Could I buy a share of a home on £19,000 a year?",
+  "topics": [
+    "saving",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Single parent with one child",
+    "work": "Part-time, starting a new job",
+    "income": {
+      "amount": 19000,
+      "period": "year",
+      "tax": "before"
+    },
+    "debts": [
+      {
+        "type": "Credit card",
+        "amount": 400,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 3000,
+    "goals": [
+      {
+        "name": "Buy a share of a home",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Childcare",
+        "monthly": 230
+      }
+    ]
+  },
+  "situation": "A parent wants a 10% to 25% share of a home priced at about £230,000. Online calculators show no loan, partly because benefits are not counted.",
+  "options": [
+    {
+      "name": "Ask a mortgage broker",
+      "good": "Someone checks which lenders might count all the income.",
+      "but": "The answer may still be no."
+    },
+    {
+      "name": "Save for longer",
+      "good": "A larger deposit than £3,000.",
+      "but": "These homes may be sold by then."
+    },
+    {
+      "name": "Work out the full monthly cost first",
+      "good": "Rent, service charge and mortgage are seen together.",
+      "but": "It may show the budget is too tight."
+    }
+  ],
+  "ask": [
+    "What would the rent on the other share be?",
+    "How much does moving cost on top of the deposit?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

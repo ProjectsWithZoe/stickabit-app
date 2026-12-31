@@ -1,0 +1,82 @@
+{
+  "slug": "three-debts-on-maternity-pay",
+  "order": 32,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "I have an overdraft, a loan and buy now, pay later, on maternity pay. Who do I contact first?",
+  "topics": [
+    "family",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Single parent with a baby",
+    "work": "On maternity pay",
+    "income": null,
+    "debts": [
+      {
+        "type": "Overdraft",
+        "amount": 850,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Loan",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Buy now, pay later",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear three debts",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A single parent has an £850 overdraft, a loan and money owed to a buy now, pay later company. One-off help with household items has already been used.",
+  "options": [
+    {
+      "name": "Speak to a free debt adviser",
+      "good": "They can go through all three debts together.",
+      "but": "You need the balances and letters to hand."
+    },
+    {
+      "name": "Check what you can claim",
+      "good": "Universal Credit or Child Benefit might add to what comes in.",
+      "but": "It depends on your household, and a claim takes time."
+    },
+    {
+      "name": "Ask each company for a break",
+      "good": "Some agree lower payments or a short pause.",
+      "but": "Interest may still be added, and it can show on your credit file."
+    }
+  ],
+  "ask": [
+    "Which payment is due next?",
+    "What date does your pay change?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: Maternity leave and pay",
+      "url": "https://www.moneyhelper.org.uk/en/family-and-care/becoming-a-parent/maternity-pay-and-leave"
+    },
+    {
+      "title": "StepChange: Credit card debt",
+      "url": "https://www.stepchange.org/debt-info/credit-card-debt.aspx"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

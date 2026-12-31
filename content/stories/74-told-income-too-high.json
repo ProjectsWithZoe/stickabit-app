@@ -1,0 +1,67 @@
+{
+  "slug": "told-income-too-high",
+  "order": 74,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I stopped paying my cards to go bankrupt, then was told I earn too much. What next?",
+  "topics": [
+    "behind",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Homeowner",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit cards",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Mortgage",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Find a plan that fits the income",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A lawyer first said yes, then no. By then the savings were spent and card payments had stopped. Card minimums and the mortgage take all the income.",
+  "options": [
+    {
+      "name": "Ask another lawyer to check",
+      "good": "You find out if the answer is right.",
+      "but": "There may be another fee."
+    },
+    {
+      "name": "Ask about a repayment plan through the court",
+      "good": "You learn what it would cost each month.",
+      "but": "It could last for years."
+    },
+    {
+      "name": "Offer lenders a lower amount",
+      "good": "It could cost less than the full balance.",
+      "but": "They can refuse, and there are no savings to offer now."
+    }
+  ],
+  "ask": [
+    "Is the first advice in writing?",
+    "What is left after the mortgage and food?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

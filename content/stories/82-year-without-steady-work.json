@@ -1,0 +1,67 @@
+{
+  "slug": "year-without-steady-work",
+  "order": 82,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I lost my job a year ago and owe $65,000 on cards. Do I wait for work or act now?",
+  "topics": [
+    "behind",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "A parent is moving in",
+    "work": "Freelance",
+    "income": null,
+    "debts": [
+      {
+        "type": "Student loans",
+        "amount": 120000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit cards",
+        "amount": 65000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Get full-time work",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Freelance work might turn into a full-time job soon. Retirement savings have been used up, and a parent is moving in.",
+  "options": [
+    {
+      "name": "Ask card companies for a pause",
+      "good": "There may be time until the job is settled.",
+      "but": "Interest may still be added."
+    },
+    {
+      "name": "Get bankruptcy advice now",
+      "good": "You know the facts before deciding.",
+      "but": "There may be a fee."
+    },
+    {
+      "name": "Wait for the job decision",
+      "good": "The real income is known.",
+      "but": "The debt may grow while you wait."
+    }
+  ],
+  "ask": [
+    "When will you hear about the job?",
+    "What would the payments be on the new pay?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}
