@@ -1,7 +1,7 @@
 {
   "slug": "five-funds",
   "order": 27,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "My retirement savings are in five funds. Is one enough?",
@@ -47,7 +47,16 @@
     "What fee does each one charge?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "FCA: Diversification",
+      "url": "https://www.fca.org.uk/investsmart/diversification"
+    },
+    {
+      "title": "FCA: 5 questions to ask before you invest",
+      "url": "https://www.fca.org.uk/investsmart/5-questions-ask-you-invest"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

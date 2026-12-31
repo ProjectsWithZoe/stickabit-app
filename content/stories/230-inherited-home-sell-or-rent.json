@@ -1,7 +1,7 @@
 {
   "slug": "inherited-home-sell-or-rent",
   "order": 230,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "I inherited a home worth £290,000. Do I sell it or rent it out?",
@@ -48,7 +48,16 @@
     "What do you want this money to do, and by when?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "GOV.UK: Renting out your property, tax",
+      "url": "https://www.gov.uk/renting-out-a-property/paying-tax"
+    },
+    {
+      "title": "GOV.UK: Capital Gains Tax",
+      "url": "https://www.gov.uk/capital-gains-tax"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

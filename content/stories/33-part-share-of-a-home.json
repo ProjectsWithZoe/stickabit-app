@@ -1,7 +1,7 @@
 {
   "slug": "part-share-of-a-home",
   "order": 33,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "Could I buy a share of a home on £19,000 a year?",
@@ -64,7 +64,12 @@
     "How much does moving cost on top of the deposit?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "GOV.UK: How shared ownership works",
+      "url": "https://www.gov.uk/shared-ownership-scheme"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "first-home-on-one-income",
   "order": 20,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "Can I buy a first home on my pay alone?",
@@ -51,7 +51,16 @@
     "How much is left after rent to add to the deposit?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "Which?: Buying a home on your own",
+      "url": "https://www.which.co.uk/news/article/is-it-possible-to-buy-a-home-on-your-own-a9Oqa2k18E9v"
+    },
+    {
+      "title": "Citizens Advice: How lenders decide",
+      "url": "https://www.citizensadvice.org.uk/debt-and-money/borrowing-money/how-lenders-decide-whether-to-give-you-credit/"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

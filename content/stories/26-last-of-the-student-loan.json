@@ -1,7 +1,7 @@
 {
   "slug": "last-of-the-student-loan",
   "order": 26,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "I owe the last £800 of a student loan. Pay it now or let my wages finish it?",
@@ -54,7 +54,12 @@
     "Has the balance been updated since your last payslip?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "GOV.UK: Extra student loan repayments",
+      "url": "https://www.gov.uk/repaying-your-student-loan/make-extra-repayments"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

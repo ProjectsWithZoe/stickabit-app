@@ -1,7 +1,7 @@
 {
   "slug": "one-bank-for-the-household",
   "order": 234,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "Our money is spread over seven providers. Is one bank simpler?",
@@ -56,7 +56,12 @@
     "Which accounts have not been used in three months?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "Current Account Switch Service",
+      "url": "https://www.currentaccountswitch.co.uk/"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

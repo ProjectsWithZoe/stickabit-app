@@ -1,7 +1,7 @@
 {
   "slug": "first-credit-to-build-a-score",
   "order": 236,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "I have no debts and a low credit score. Do I start using credit to build it?",
@@ -47,7 +47,12 @@
     "Could a full payment be set up to run by itself?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "Citizens Advice: How lenders decide",
+      "url": "https://www.citizensadvice.org.uk/debt-and-money/borrowing-money/how-lenders-decide-whether-to-give-you-credit/"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

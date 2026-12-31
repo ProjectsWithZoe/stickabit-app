@@ -1,7 +1,7 @@
 {
   "slug": "wills-and-nephews",
   "order": 231,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "We are writing our wills. Does everything go to each other first?",
@@ -47,7 +47,12 @@
     "Is the money in savings, or tied up in a home?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "GOV.UK: Making a will",
+      "url": "https://www.gov.uk/make-will"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

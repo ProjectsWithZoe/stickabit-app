@@ -1,7 +1,7 @@
 {
   "slug": "inheritance-flat-or-rent",
   "order": 22,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "UK",
   "question": "Do I buy a cheaper flat with an inheritance, or rent for now?",
@@ -52,7 +52,16 @@
     "How much would be left after buying costs?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "Which?: Buying a home on your own",
+      "url": "https://www.which.co.uk/news/article/is-it-possible-to-buy-a-home-on-your-own-a9Oqa2k18E9v"
+    },
+    {
+      "title": "GOV.UK: Stamp Duty Land Tax",
+      "url": "https://www.gov.uk/stamp-duty-land-tax"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }
