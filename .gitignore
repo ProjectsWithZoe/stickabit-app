@@ -16,3 +16,9 @@ next-env.d.ts
 r-*-posts-only-*
 
 .superpowers/
+
+# a draft to copy from, not part of the project
+commit-message.txt
+
+AGENTS.md 
+CLAUDE.md

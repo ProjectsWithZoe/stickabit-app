@@ -2,8 +2,6 @@
 
 A free UK web app for people paying off debt and building savings. Log one small thing a day and it earns a sticker. Everything stays on your device, with no account and no tracking.
 
-The name is a placeholder. It lives in `src/config.ts`.
-
 ## Run it
 
 Needs Node 22.22.2 or newer.
