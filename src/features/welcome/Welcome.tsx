@@ -17,7 +17,11 @@ export function Welcome() {
   return (
     <>
       <div className={styles.top}>
-        <p className={styles.name}>{APP_NAME}</p>
+        <p className={styles.name}>
+          {/* eslint-disable-next-line @next/next/no-img-element -- a small vector file, nothing to optimise */}
+          <img src="/logo.svg" alt="" width={56} height={56} />
+          {APP_NAME}
+        </p>
         <HelpLink />
       </div>
       <div className={styles.stickers}>

@@ -18,6 +18,7 @@ export class SaveError extends Error {
 /** Another tab left sample data and cleared it. It must not be mistaken for a new visitor's empty data. */
 export class SampleGoneError extends Error {}
 
+// Keeps the app's first name. A new name here would hide everything people have already saved.
 const open = () => openDB<Schema>('sticker-sheet', 1, { upgrade: (db) => { db.createObjectStore('records'); } });
 
 function read(space: Space, stored: unknown): AppData {

@@ -18,7 +18,7 @@ function download(data: AppData, today: DayKey) {
   const url = URL.createObjectURL(makeBackup(data));
   const link = document.createElement('a');
   link.href = url;
-  link.download = `sticker-sheet-backup-${today}.json`;
+  link.download = `stickabit-backup-${today}.json`;
   link.click();
   setTimeout(() => URL.revokeObjectURL(url), 10_000);
 }

@@ -1,3 +1,4 @@
+import { openDB } from 'idb';
 import { addLog, addDebt } from '@/domain/actions';
 import { emptyData } from '@/domain/types';
 import { changeData, clearData, loadData, replaceData, SampleGoneError, SaveError } from './store';
@@ -42,4 +43,11 @@ test('replacing swaps everything', async () => {
 test('sample data that has been cleared is gone, not empty', async () => {
   await expect(loadData('sample')).rejects.toBeInstanceOf(SampleGoneError);
   await expect(changeData('sample', hardDay('a'))).rejects.toMatchObject({ cause: expect.any(SampleGoneError) });
+});
+
+test('data saved under the first app name still loads', async () => {
+  const db = await openDB('sticker-sheet', 1);
+  await db.put('records', hardDay('old')(emptyData()), 'real');
+  db.close();
+  expect((await loadData('real')).logs.map((l) => l.id)).toEqual(['old']);
 });

@@ -1,5 +1,5 @@
 .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px var(--gutter) 0; }
-.name { font-weight: 800; font-size: 18px; }
+.name { display: flex; align-items: center; gap: 10px; font-family: var(--font-display); font-size: 20px; line-height: 1; }
 .stickers { display: flex; justify-content: space-between; padding: 44px 26px 0; }
 .words { padding: 44px var(--gutter) 0; }
 .words h1 { font-size: clamp(33px, 10.5vw, 42px); line-height: 1.05; }

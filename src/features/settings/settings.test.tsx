@@ -10,18 +10,19 @@ import { Home } from '../welcome/Home';
 import { Settings } from './Settings';
 
 let downloaded: Blob | undefined;
+let fileName = '';
 beforeEach(() => {
   setToday(2026, 12, 24);
   localStorage.clear();
   downloaded = undefined;
   URL.createObjectURL = vi.fn((b: Blob) => { downloaded = b; return 'blob:x'; }) as typeof URL.createObjectURL;
   URL.revokeObjectURL = vi.fn();
-  vi.spyOn(HTMLAnchorElement.prototype, 'click').mockImplementation(() => undefined);
+  vi.spyOn(HTMLAnchorElement.prototype, 'click').mockImplementation(function (this: HTMLAnchorElement) { fileName = this.download; });
 });
 afterEach(() => { vi.useRealTimers(); vi.restoreAllMocks(); });
 
 const tap = (name: string | RegExp) => userEvent.click(screen.getByRole('button', { name }));
-const upload = async (text: string | Blob) => userEvent.upload(await screen.findByLabelText('Choose a backup file'), new File([text], 'backup.json', { type: 'application/json' }));
+const upload = async (text: string | Blob, name = 'backup.json') => userEvent.upload(await screen.findByLabelText('Choose a backup file'), new File([text], name, { type: 'application/json' }));
 
 test('saving a backup first says who can read it', async () => {
   await renderWith(<Settings />, twoDebts());
@@ -30,6 +31,7 @@ test('saving a backup first says who can read it', async () => {
   expect(downloaded).toBeUndefined();
   await tap('Save the file');
   await waitFor(() => expect(downloaded).toBeDefined());
+  expect(fileName).toBe('stickabit-backup-2026-12-24.json');
   expect(JSON.parse(await downloaded!.text())).toMatchObject({ version: 1, debts: [{ name: 'Credit card' }, { name: 'Loan' }] });
   expect((await loadData('real')).lastBackupOn).toBe('2026-12-24');
 });
@@ -42,6 +44,13 @@ test('restoring asks first, then replaces everything', async () => {
   await tap('Yes, replace it');
   await waitFor(async () => expect((await loadData('real')).debts).toHaveLength(1));
   expect(await screen.findByRole('status')).toHaveTextContent('Your backup is restored.');
+});
+
+test('a backup file saved under the first app name still restores', async () => {
+  await renderWith(<Settings />, twoDebts());
+  await upload(makeBackup(oneDebt(5000, 4000)), 'sticker-sheet-backup-2026-12-20.json');
+  await userEvent.click(await screen.findByRole('button', { name: 'Yes, replace it' }));
+  await waitFor(async () => expect((await loadData('real')).debts).toHaveLength(1));
 });
 
 test('a damaged file changes nothing', async () => {

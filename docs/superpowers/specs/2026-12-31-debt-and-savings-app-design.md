@@ -203,10 +203,9 @@ Zoe chose the web app that saves on the phone.
 
 ## Still open
 
-Neither of these stops the build from starting.
+This does not stop the build from starting. The name was open too, until Zoe chose Stickabit with the sticker sheet logo on 31 December 2026.
 
 - **Will a debt adviser check the stories?** Recommended before public launch, because a wrong story could hurt someone. No rule requiring it for neutral information has been found.
-- **What will it be called?** The build uses a placeholder name kept in one place, so it is easy to change.
 
 ## Claude’s calls to check
 

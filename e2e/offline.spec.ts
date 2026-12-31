@@ -119,7 +119,7 @@ test('the app can be installed', async ({ page, request }) => {
   await page.goto('/');
   const href = await page.locator('link[rel=manifest]').getAttribute('href');
   const manifest = await (await request.get(href!)).json();
-  expect(manifest).toMatchObject({ name: 'Sticker Sheet', display: 'standalone', start_url: '/' });
+  expect(manifest).toMatchObject({ name: 'Stickabit', display: 'standalone', start_url: '/' });
   for (const icon of manifest.icons) expect((await request.get(icon.src)).ok()).toBe(true);
   expect(readdirSync('out')).toContain('sw.js');
 });
