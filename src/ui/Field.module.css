@@ -1,0 +1,17 @@
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field label { font-weight: 700; }
+.box { position: relative; display: flex; align-items: center; }
+.pound { position: absolute; left: 15px; font-weight: 700; pointer-events: none; }
+.input {
+  width: 100%;
+  min-height: 52px;
+  padding: 10px 14px;
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  background: var(--white);
+  font-size: 18px;
+}
+.money { padding-left: 32px; }
+.hint { font-size: 15px; color: var(--muted); }
+.error { font-size: 15px; font-weight: 700; }
+.problem { padding: 12px 14px; border: 2px solid var(--ink); border-radius: 14px; background: var(--white); font-weight: 700; }

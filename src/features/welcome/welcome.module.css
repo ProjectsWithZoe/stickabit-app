@@ -1,0 +1,8 @@
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px var(--gutter) 0; }
+.name { font-weight: 800; font-size: 18px; }
+.stickers { display: flex; justify-content: space-between; padding: 44px 26px 0; }
+.words { padding: 44px var(--gutter) 0; }
+.words h1 { font-size: clamp(33px, 10.5vw, 42px); line-height: 1.05; }
+.words p { margin-top: 16px; font-size: 19px; }
+.actions { display: flex; flex-direction: column; gap: 18px; padding: 34px 25px 0; }
+.banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px; padding: 8px 12px 8px var(--gutter); background: var(--sky); font-weight: 700; }

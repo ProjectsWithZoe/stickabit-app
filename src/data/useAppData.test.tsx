@@ -1,18 +1,19 @@
+import { useEffect } from 'react';
 import { act, render, screen, waitFor } from '@testing-library/react';
 import { addLog } from '@/domain/actions';
 import { emptyData } from '@/domain/types';
 import { changeData, clearData, replaceData } from './store';
 import { AppDataProvider, useAppData, type AppDataValue } from './useAppData';
 
-let latest: Record<string, AppDataValue> = {};
+const latest: Record<string, AppDataValue> = {};
 function Probe({ name }: { name: string }) {
   const value = useAppData();
-  latest[name] = value;
+  useEffect(() => { latest[name] = value; });
   return <p>{name} {value.status} {value.data.logs.length} {value.today} {value.space}</p>;
 }
 const open = (name = 'one') => render(<AppDataProvider><Probe name={name} /></AppDataProvider>);
 
-beforeEach(async () => { latest = {}; sessionStorage.clear(); await clearData('real'); await clearData('sample'); });
+beforeEach(async () => { sessionStorage.clear(); await clearData('real'); await clearData('sample'); });
 afterEach(() => { vi.useRealTimers(); vi.restoreAllMocks(); });
 
 test('a change shows on screen and reports success', async () => {

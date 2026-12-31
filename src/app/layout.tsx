@@ -4,6 +4,7 @@ import '@fontsource-variable/sofia-sans/wght.css';
 import './globals.css';
 import { APP_DESCRIPTION, APP_NAME } from '@/config';
 import { AppDataProvider } from '@/data/useAppData';
+import { SampleBanner } from '@/features/welcome/SampleBanner';
 import { Nav } from '@/ui/Nav';
 
 export const metadata: Metadata = {
@@ -21,6 +22,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a href="#main" className="skip">Skip to content</a>
         <div className="shell">
           <AppDataProvider>
+            <SampleBanner />
             <main id="main">{children}</main>
           </AppDataProvider>
           <Nav />

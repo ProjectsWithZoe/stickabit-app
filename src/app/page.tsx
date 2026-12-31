@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
-import { ScreenHeader } from '@/ui/ScreenHeader';
+import { Home } from '@/features/welcome/Home';
 
 export const metadata: Metadata = { title: 'Today' };
 
 export default function Page() {
-  return <ScreenHeader title="Today" />;
+  return <Home />;
 }
