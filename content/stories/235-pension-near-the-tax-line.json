@@ -1,0 +1,58 @@
+{
+  "slug": "pension-near-the-tax-line",
+  "order": 235,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "I will earn just over the higher tax line this year. Do I put more in my pension?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": "Employed",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Pay less higher rate tax",
+        "amount": null,
+        "by": "End of the tax year"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About £42,000 has been earned so far, and it could reach £53,000 by the end of March. An extra £200 from each pay already goes into the workplace pension.",
+  "options": [
+    {
+      "name": "Raise it to £600 or £700 for the last few pays",
+      "good": "More goes in, with tax relief.",
+      "but": "Take-home pay drops and the money is locked away."
+    },
+    {
+      "name": "Leave it at £200",
+      "good": "Take-home pay stays the same.",
+      "but": "The part over the line is taxed at the higher rate."
+    },
+    {
+      "name": "Ask payroll to work out both",
+      "good": "You see the real difference in your pay.",
+      "but": "They may need notice before a change."
+    }
+  ],
+  "ask": [
+    "How much would you be over the line by?",
+    "Could you manage on less pay for a few months?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "Tax on your private pension contributions: Tax relief",
+      "url": "https://www.gov.uk/tax-on-your-private-pension/pension-tax-relief"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

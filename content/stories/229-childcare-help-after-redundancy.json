@@ -1,0 +1,58 @@
+{
+  "slug": "childcare-help-after-redundancy",
+  "order": 229,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "My partner’s job has ended. Can we keep our help with childcare costs?",
+  "topics": [
+    "family"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Couple with a child",
+    "work": "One made redundant",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Keep the childcare top-up and free hours",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Redundancy pay and three months of notice pay arrive at the end of January. The next check that both parents still qualify falls around the same time.",
+  "options": [
+    {
+      "name": "Ask the childcare service how notice pay counts",
+      "good": "You get an answer for your own dates.",
+      "but": "It may take time to reach someone."
+    },
+    {
+      "name": "Confirm details at the start of the window",
+      "good": "It is done early.",
+      "but": "The answers have to be true on that day."
+    },
+    {
+      "name": "Plan a budget without the help",
+      "good": "There is a figure ready if it stops.",
+      "but": "It may show a gap to fill."
+    }
+  ],
+  "ask": [
+    "What would childcare cost each month without help?",
+    "When does each payment arrive?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "Free Childcare for Working Parents: Overview",
+      "url": "https://www.gov.uk/free-childcare-if-working/check-eligibility"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

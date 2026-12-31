@@ -1,0 +1,53 @@
+{
+  "slug": "if-a-pension-company-fails",
+  "order": 254,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I live on a pension and an annuity from one company. What if it fails?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Retired",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Keep income safe",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Part of a retirement account was used to buy the annuity. Both payments come from the same place.",
+  "options": [
+    {
+      "name": "Ask who protects each payment",
+      "good": "You learn the limits for both.",
+      "but": "The answers may differ for each one."
+    },
+    {
+      "name": "Build savings outside the company",
+      "good": "There is cover if a payment is late.",
+      "but": "It takes time on a fixed income."
+    },
+    {
+      "name": "Ask a fee-only adviser to review it",
+      "good": "Someone looks at both together.",
+      "but": "There is a cost."
+    }
+  ],
+  "ask": [
+    "How much of your monthly income comes from this company?",
+    "How many months could savings cover?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

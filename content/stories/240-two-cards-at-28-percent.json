@@ -1,0 +1,66 @@
+{
+  "slug": "two-cards-at-28-percent",
+  "order": 240,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "I owe $19,000 on two cards at 28% and have a better job. How do I clear it?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed, new job",
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit card",
+        "amount": 13000,
+        "ratePercent": 28,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 6000,
+        "ratePercent": 28,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear both cards",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "One card has about $13,000 on it and the other $6,000. The new pay is steady, and one-off ways to earn extra are being looked at.",
+  "options": [
+    {
+      "name": "Set a fixed amount from each payday",
+      "good": "You can see an end date.",
+      "but": "It leaves less for other things."
+    },
+    {
+      "name": "Ask about a lower rate or a loan",
+      "good": "More of each payment clears the balance.",
+      "but": "There may be fees, and you can be refused."
+    },
+    {
+      "name": "Add one-off earnings",
+      "good": "It comes on top of normal pay.",
+      "but": "It is hard to plan around."
+    }
+  ],
+  "ask": [
+    "How much more do you bring home than before?",
+    "How much interest was added last month?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

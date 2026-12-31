@@ -1,0 +1,70 @@
+{
+  "slug": "child-benefit-after-redundancy",
+  "order": 228,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "Our main earner was made redundant. Which of us claims Child Benefit payments now?",
+  "topics": [
+    "family",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Couple with a child, homeowners",
+    "work": "One made redundant, one looking for work",
+    "income": null,
+    "debts": [
+      {
+        "type": "Mortgage",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Use as little of the savings as possible",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The main earner had been paid about £60,000 this tax year, with up to £12,000 more expected. The other parent is claiming without taking the money, and plans a minimum wage job for a few months.",
+  "options": [
+    {
+      "name": "Restart payments on the claim you have",
+      "good": "The claim is already set up.",
+      "but": "Some may be paid back if either income is over £60,000."
+    },
+    {
+      "name": "Switch the claim to the other parent",
+      "good": "It can suit a change in who works.",
+      "but": "Only one person can get it for a child, so the first claim has to end."
+    },
+    {
+      "name": "Wait until the new tax year",
+      "good": "This year’s income will be known.",
+      "but": "Months without payments go by first."
+    }
+  ],
+  "ask": [
+    "What will each income be by 5 April?",
+    "How many months of bills do savings cover?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "High Income Child Benefit Charge: Overview",
+      "url": "https://www.gov.uk/child-benefit-tax-charge"
+    },
+    {
+      "title": "Child Benefit: Who can get Child Benefit",
+      "url": "https://www.gov.uk/child-benefit/eligibility"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

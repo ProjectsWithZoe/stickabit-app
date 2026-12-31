@@ -1,0 +1,53 @@
+{
+  "slug": "old-workplace-pension-taken-back",
+  "order": 250,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "An old employer took back money in my retirement account. Can I question it?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Left the employer",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Find out what is owed",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The letter gave 30 days to object, but it was opened after that. The account began in 2009 and was only partly the worker’s to keep.",
+  "options": [
+    {
+      "name": "Ask the old employer for the plan rules",
+      "good": "You see what was yours to keep.",
+      "but": "They may take weeks to reply."
+    },
+    {
+      "name": "Object in writing even though it is late",
+      "good": "There is a record of your side.",
+      "but": "They can refuse because of the date."
+    },
+    {
+      "name": "Contact the office that oversees work pensions",
+      "good": "They can explain your rights.",
+      "but": "They may not act for one person."
+    }
+  ],
+  "ask": [
+    "What did your last few statements say was yours?",
+    "Which payments came from your own wages?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

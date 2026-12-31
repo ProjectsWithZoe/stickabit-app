@@ -1,0 +1,60 @@
+{
+  "slug": "choosing-a-debt-plan-company",
+  "order": 246,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "A debt advice company had court cases years ago. How do I check it before I sign up?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Debts",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Find help that can be trusted",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The company paid to settle claims about its charges more than ten years ago. Recent reviews are good.",
+  "options": [
+    {
+      "name": "Ask for every fee in writing",
+      "good": "You can compare the real cost.",
+      "but": "It takes a few calls."
+    },
+    {
+      "name": "Check its licence and recent complaints",
+      "good": "You see how it acts now.",
+      "but": "Records may not show everything."
+    },
+    {
+      "name": "Speak to your lenders yourself",
+      "good": "There is no company to pay.",
+      "but": "You make each call on your own."
+    }
+  ],
+  "ask": [
+    "What would you pay each month, fees included?",
+    "What happens if you leave the plan early?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

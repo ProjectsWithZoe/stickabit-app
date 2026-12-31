@@ -1,0 +1,54 @@
+{
+  "slug": "bank-froze-our-account",
+  "order": 257,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "Our main account was frozen just before the rent was due. How do we cover the bills?",
+  "topics": [
+    "behind",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple, renting",
+    "work": "At least one employed",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Get the money back",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Pay had gone in two days earlier. The bank said its review could take 30 days or more, then closed the account without yet returning the money.",
+  "options": [
+    {
+      "name": "Tell the landlord and lenders now",
+      "good": "They may allow more time.",
+      "but": "Some may still charge for late payment."
+    },
+    {
+      "name": "Send new pay to another bank",
+      "good": "The next payday is safe to use.",
+      "but": "It does not free the money already held."
+    },
+    {
+      "name": "Complain to the regulator",
+      "good": "There is an official record.",
+      "but": "It may not be quick."
+    }
+  ],
+  "ask": [
+    "Which bills fall due in the next 30 days?",
+    "Could a second account hold one month of bills?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

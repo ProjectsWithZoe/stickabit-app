@@ -1,0 +1,54 @@
+{
+  "slug": "support-a-family-might-miss",
+  "order": 249,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "We never checked what help our family could get. Where do we start?",
+  "topics": [
+    "family",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Family with four children",
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Find support not yet claimed",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "With four children, it was assumed that nothing would apply. There turned out to be tax credits, scholarships and other schemes to look into.",
+  "options": [
+    {
+      "name": "Use an official benefits checker",
+      "good": "One form covers many schemes.",
+      "but": "It may miss local ones."
+    },
+    {
+      "name": "Ask at school and work",
+      "good": "They know what families near you use.",
+      "but": "You may need to ask several people."
+    },
+    {
+      "name": "Go over past tax returns",
+      "good": "You could find something missed.",
+      "but": "Time limits can apply."
+    }
+  ],
+  "ask": [
+    "What has changed at home in the last year?",
+    "What would extra money go towards first?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

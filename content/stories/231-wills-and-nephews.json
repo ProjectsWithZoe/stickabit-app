@@ -1,0 +1,53 @@
+{
+  "slug": "wills-and-nephews",
+  "order": 231,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "We are writing our wills. Does everything go to each other first?",
+  "topics": [
+    "family"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Couple getting married",
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Leave money to three nephews",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "One partner wants it all to pass to the other, then be shared between three nephews. The other wants each nephew to get £10,000 at the first death.",
+  "options": [
+    {
+      "name": "Leave it all to each other first",
+      "good": "The one left has the most to live on.",
+      "but": "The nephews wait, and a will can be changed later."
+    },
+    {
+      "name": "Give a fixed sum at the first death",
+      "good": "The nephews get something for certain.",
+      "but": "There is less for the one left."
+    },
+    {
+      "name": "Ask a solicitor to compare both",
+      "good": "You see what each wording does.",
+      "but": "There is a fee."
+    }
+  ],
+  "ask": [
+    "Could either of you cover the bills alone?",
+    "Is the money in savings, or tied up in a home?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "call-about-an-old-loan",
+  "order": 242,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "A caller says a court claim is coming over my old loan. How do I check?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Loan sold to another company",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Find out if the call is real",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The loan went unpaid after a job loss, and the lender says it was sold. No letters have come, and the credit report shows nothing in collections.",
+  "options": [
+    {
+      "name": "Ask for proof by post",
+      "good": "You see who owns the debt and how much.",
+      "but": "A real collector may take a while to send it."
+    },
+    {
+      "name": "Call the first lender on a number you look up",
+      "good": "They can say who bought it.",
+      "but": "They may not deal with it any more."
+    },
+    {
+      "name": "Check with the local court",
+      "good": "You learn if a claim exists.",
+      "but": "You may need to ask more than one court."
+    }
+  ],
+  "ask": [
+    "What did the first lender tell you, and when?",
+    "Has the caller asked for payment straight away?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

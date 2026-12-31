@@ -1,0 +1,54 @@
+{
+  "slug": "inherited-home-sell-or-rent",
+  "order": 230,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "I inherited a home worth £290,000. Do I sell it or rent it out?",
+  "topics": [
+    "saving",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Choose what to do with the home",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The last tenants have left and the home has been cleaned up. Rent would be about £1,200 a month. An adviser quoted 1% to start and 1% a year to invest the money from a sale.",
+  "options": [
+    {
+      "name": "Rent it out",
+      "good": "Rent comes in and you still own the home.",
+      "but": "Repairs, empty months and tax come out of it."
+    },
+    {
+      "name": "Sell and invest",
+      "good": "No tenants or repairs to handle.",
+      "but": "Fees are charged each year and values can fall."
+    },
+    {
+      "name": "Sell and keep some in savings",
+      "good": "Part of it is easy to reach.",
+      "but": "Rates on savings can change."
+    }
+  ],
+  "ask": [
+    "What would be left of the rent after costs and tax?",
+    "What do you want this money to do, and by when?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

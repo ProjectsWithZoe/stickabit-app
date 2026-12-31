@@ -1,0 +1,54 @@
+{
+  "slug": "health-money-with-a-deadline",
+  "order": 255,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I have $1,900 in a health spending account and the deadline is close. How do I plan it?",
+  "topics": [
+    "spending",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple",
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Use the money before the deadline",
+        "amount": 1400,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About $1,400 has to be used soon. Part of it could go on everyday medicines for the household.",
+  "options": [
+    {
+      "name": "Buy things you will use this year",
+      "good": "The money is not lost.",
+      "but": "Buying a lot at once may be questioned."
+    },
+    {
+      "name": "Book care you have put off",
+      "good": "It can use a larger sum.",
+      "but": "Appointments may not come in time."
+    },
+    {
+      "name": "Ask the plan what counts",
+      "good": "You avoid a refused claim.",
+      "but": "It uses up some of the time left."
+    }
+  ],
+  "ask": [
+    "What did your household spend on this last year?",
+    "How much will you put in next year?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

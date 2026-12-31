@@ -1,0 +1,62 @@
+{
+  "slug": "moving-a-flexible-isa",
+  "order": 233,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "A new ISA pays more. Do I transfer my money or take it out and pay it in?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Get a better savings rate",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The money went into a flexible cash ISA this tax year, up to £20,000. The new provider pays a lower rate on transfers than on new money.",
+  "options": [
+    {
+      "name": "Use the transfer form",
+      "good": "This year’s tax-free allowance stays as it was.",
+      "but": "The rate on offer is lower."
+    },
+    {
+      "name": "Take it out and pay it into the new one",
+      "good": "It could get the higher rate.",
+      "but": "GOV.UK says that part of the allowance cannot be used again."
+    },
+    {
+      "name": "Stay put for now",
+      "good": "Nothing to fill in.",
+      "but": "You keep the current rate, which can change."
+    }
+  ],
+  "ask": [
+    "How many pounds a year is the rate difference worth?",
+    "How much of this year’s allowance have you used?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "Individual Savings Accounts (ISAs): Transferring your ISA",
+      "url": "https://www.gov.uk/individual-savings-accounts/transferring-your-isa"
+    },
+    {
+      "title": "Individual Savings Accounts (ISAs): Withdrawing your money",
+      "url": "https://www.gov.uk/individual-savings-accounts/withdrawing-your-money"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

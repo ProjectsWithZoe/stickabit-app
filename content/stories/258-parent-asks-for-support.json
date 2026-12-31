@@ -1,0 +1,54 @@
+{
+  "slug": "parent-asks-for-support",
+  "order": 258,
+  "status": "draft",
+  "basis": "post",
+  "country": "other",
+  "question": "My father may take me to court for money. How do I plan around that?",
+  "topics": [
+    "family",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Protect savings",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Local law can make adult children support a parent who cannot cover basic needs. He gets a small pension and says it is not enough.",
+  "options": [
+    {
+      "name": "Get legal advice on the limits",
+      "good": "You learn what a court could ask for.",
+      "but": "It costs money."
+    },
+    {
+      "name": "Offer a fixed monthly amount",
+      "good": "You choose a figure that fits.",
+      "but": "It could be hard to stop later."
+    },
+    {
+      "name": "Offer to pay for certain things",
+      "good": "You know where the money goes.",
+      "but": "He may want cash instead."
+    }
+  ],
+  "ask": [
+    "What could you pay each month without using savings?",
+    "What does he receive now, and what does he spend?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

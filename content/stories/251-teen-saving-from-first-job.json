@@ -1,0 +1,54 @@
+{
+  "slug": "teen-saving-from-first-job",
+  "order": 251,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I’m 17 and starting work. Where can I keep my pay to save for a car?",
+  "topics": [
+    "saving",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Starting a first job",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Buy a used car",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The first job is lined up, and the aim is an account that parents cannot open. Turning 18 is about a year away.",
+  "options": [
+    {
+      "name": "Ask banks what they offer at 17",
+      "good": "Some may have an account in one name.",
+      "but": "Many ask for an adult to sign too."
+    },
+    {
+      "name": "Ask about a different trusted adult",
+      "good": "It could open more accounts.",
+      "but": "That adult may be able to see the money."
+    },
+    {
+      "name": "Compare a prepaid card",
+      "good": "It keeps pay off paper and out of cash.",
+      "but": "Fees can eat into small amounts."
+    }
+  ],
+  "ask": [
+    "How much does the car you have in mind cost?",
+    "What fees would each choice take from your pay?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

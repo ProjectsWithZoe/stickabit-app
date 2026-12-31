@@ -1,0 +1,54 @@
+{
+  "slug": "cut-fixed-bills-once",
+  "order": 248,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "Which one-time changes keep my monthly costs down?",
+  "topics": [
+    "spending",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Lower monthly costs for good",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Dropping a subscription saves about $15 a month. The question is whether insurance, loans and regular services could save more.",
+  "options": [
+    {
+      "name": "Compare insurance at renewal",
+      "good": "One change can last all year.",
+      "but": "Cheaper cover may leave things out."
+    },
+    {
+      "name": "Ask about a lower loan rate",
+      "good": "Every payment could shrink.",
+      "but": "Fees or a longer term can add cost."
+    },
+    {
+      "name": "Switch regular services",
+      "good": "The saving repeats by itself.",
+      "but": "Starter prices can end."
+    }
+  ],
+  "ask": [
+    "What are your three largest fixed bills?",
+    "When does each contract end?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

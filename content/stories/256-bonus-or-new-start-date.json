@@ -1,0 +1,53 @@
+{
+  "slug": "bonus-or-new-start-date",
+  "order": 256,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "A $10,000 bonus is due in late January. Do I ask my new job to wait?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Changing jobs",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Keep the bonus",
+        "amount": 10000,
+        "by": "Late January"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The new employer wants a quick start. The current one says nothing is written down about who gets the bonus.",
+  "options": [
+    {
+      "name": "Ask to start in February",
+      "good": "You are still there on the day it is paid.",
+      "but": "The new employer may say no."
+    },
+    {
+      "name": "Ask the new job to make up the bonus",
+      "good": "You can start sooner.",
+      "but": "It may be less, or paid later."
+    },
+    {
+      "name": "Start when they want",
+      "good": "The new pay begins earlier.",
+      "but": "The bonus may be lost."
+    }
+  ],
+  "ask": [
+    "How does the new pay compare over the first year?",
+    "What has been said about the bonus by email?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

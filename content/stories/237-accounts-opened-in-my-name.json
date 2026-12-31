@@ -1,0 +1,58 @@
+{
+  "slug": "accounts-opened-in-my-name",
+  "order": 237,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "Someone keeps opening accounts in my name. What else can I put in place?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Buy a first home",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Cards, loans, phone contracts and shopping accounts have been opened over several years. Passwords and a lock on credit files have not stopped it, and a first home is the goal.",
+  "options": [
+    {
+      "name": "Tell each lender the debt is not yours",
+      "good": "They can look into it.",
+      "but": "It has to be done for each account."
+    },
+    {
+      "name": "Look at a fraud warning marker",
+      "good": "It is meant to prompt extra checks.",
+      "but": "Your own applications may take longer."
+    },
+    {
+      "name": "Tell a mortgage adviser early",
+      "good": "They can say how lenders may see it.",
+      "but": "Some charge a fee."
+    }
+  ],
+  "ask": [
+    "Which accounts on your file are not yours?",
+    "What have you got in writing from each lender?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "StepChange: Debts not in my name",
+      "url": "https://www.stepchange.org/debt-info/your-rights/debts-not-in-my-name.aspx"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

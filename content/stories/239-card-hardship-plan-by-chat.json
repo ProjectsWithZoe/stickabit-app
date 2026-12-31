@@ -1,0 +1,61 @@
+{
+  "slug": "card-hardship-plan-by-chat",
+  "order": 239,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "My card lender offered 60 months at 7.4%. What does saying yes change?",
+  "topics": [
+    "paying-off",
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit card",
+        "amount": 7300,
+        "ratePercent": 25,
+        "monthlyPayment": 260
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "A payment that fits",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Two payments were late and the card was over its limit. After an online chat, the rate went from 25% to 7.4% and the payment from $260 to $140.",
+  "options": [
+    {
+      "name": "Take the plan",
+      "good": "The payment and the rate both drop.",
+      "but": "It runs for five years."
+    },
+    {
+      "name": "Take it and pay extra when you can",
+      "good": "It could end sooner.",
+      "but": "It helps to check first that extra is allowed."
+    },
+    {
+      "name": "Ask what else they offer",
+      "good": "There may be a shorter plan.",
+      "but": "This offer may not stay open."
+    }
+  ],
+  "ask": [
+    "Can you make the new payment every month?",
+    "What happens to the plan if one payment is late?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

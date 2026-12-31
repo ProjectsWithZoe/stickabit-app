@@ -1,0 +1,53 @@
+{
+  "slug": "first-credit-to-build-a-score",
+  "order": 236,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "I have no debts and a low credit score. Do I start using credit to build it?",
+  "topics": [
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": "Stable income",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Improve credit score",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A pay-later account with a £1,300 limit has been offered. The plan is to put subscriptions on it and pay them off the next day.",
+  "options": [
+    {
+      "name": "Use it for subscriptions only",
+      "good": "The amounts are small and known.",
+      "but": "A missed payment could lower the score."
+    },
+    {
+      "name": "Look for a card made for building credit",
+      "good": "You can compare rates and limits.",
+      "but": "Rates are often high if it is not cleared."
+    },
+    {
+      "name": "Carry on with a debit card",
+      "good": "No risk of owing anything.",
+      "but": "It may do little for the score."
+    }
+  ],
+  "ask": [
+    "What do you need a better score for, and when?",
+    "Could a full payment be set up to run by itself?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

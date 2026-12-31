@@ -1,0 +1,53 @@
+{
+  "slug": "earlier-case-left-off-papers",
+  "order": 247,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My bankruptcy papers left out an earlier case. Do I change lawyer?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Get the plan approved",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The first meeting about the case has been held and the plan is not approved yet. Calls and emails to the law firm take days to be answered.",
+  "options": [
+    {
+      "name": "Ask the firm in writing to correct it",
+      "good": "They already have your papers.",
+      "but": "It may be slow."
+    },
+    {
+      "name": "Get a second lawyer to look",
+      "good": "You learn how much the gap matters.",
+      "but": "It may cost more."
+    },
+    {
+      "name": "Tell the person handling the case",
+      "good": "The missing fact is on record.",
+      "but": "It helps to get legal advice on how to do it."
+    }
+  ],
+  "ask": [
+    "What have you paid the firm so far?",
+    "What dates are coming up in the case?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

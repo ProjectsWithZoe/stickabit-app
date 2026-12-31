@@ -1,0 +1,53 @@
+{
+  "slug": "years-of-cash-savings",
+  "order": 252,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "I’m 18 with about $35,000 in cash. How do I get it into a bank?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": 35000,
+    "goals": [
+      {
+        "name": "Move cash into a bank",
+        "amount": 35000,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "It built up over seven years from gifts and saving. The bank may ask where it came from.",
+  "options": [
+    {
+      "name": "Call the branch before you go",
+      "good": "You learn what to bring.",
+      "but": "It may mean an appointment."
+    },
+    {
+      "name": "Pay it all in at one visit",
+      "good": "It is one clear record.",
+      "but": "There may be forms and questions."
+    },
+    {
+      "name": "Bring notes on where it came from",
+      "good": "Questions are easier to answer.",
+      "but": "Old gifts may have no paperwork."
+    }
+  ],
+  "ask": [
+    "Who could confirm the larger gifts?",
+    "How much do you want to be able to reach quickly?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

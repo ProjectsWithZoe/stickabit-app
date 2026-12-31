@@ -1,0 +1,53 @@
+{
+  "slug": "late-rent-after-moving-out",
+  "order": 244,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "I moved out, but three months of unpaid rent is on my credit file. How do I fix it?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Moved out of a shared rental",
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Correct the credit file",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Notice of the change went in by email and a new tenant moved in. The rent was later paid in full, but the late payments still show against the person who left.",
+  "options": [
+    {
+      "name": "Dispute it with the credit agencies",
+      "good": "They look at your proof.",
+      "but": "They may side with the landlord’s record."
+    },
+    {
+      "name": "Write to the rental company’s head office",
+      "good": "They can correct what they reported.",
+      "but": "They may not reply quickly."
+    },
+    {
+      "name": "Ask a tenant advice service",
+      "good": "They know the local rules.",
+      "but": "There may be a wait."
+    }
+  ],
+  "ask": [
+    "When did your name come off the lease?",
+    "Which emails show the notice you gave?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

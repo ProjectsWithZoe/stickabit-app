@@ -1,0 +1,65 @@
+{
+  "slug": "taxed-on-pay-i-gave-back",
+  "order": 238,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "I repaid wages paid by mistake and now owe £2,000 in tax on them. What can I do?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Tax",
+        "amount": 2000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Get the pay records corrected",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "An old employer paid about £10,000 too much. It offered 35% off the repayment if the tax was sorted out separately, and has not corrected its records for five months.",
+  "options": [
+    {
+      "name": "Send a formal complaint to the employer",
+      "good": "There is a dated record.",
+      "but": "They can still be slow to act."
+    },
+    {
+      "name": "Send HMRC the proof of repayment",
+      "good": "They can see what was paid back.",
+      "but": "They may still need the employer to correct it."
+    },
+    {
+      "name": "Get legal help on the deal you agreed",
+      "good": "You learn if it can still be put right.",
+      "but": "It may cost money."
+    }
+  ],
+  "ask": [
+    "What did you agree to in writing?",
+    "Could the tax be paid in parts while this is sorted?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "Tax overpayments and underpayments: If you’ve not paid the right amount of tax",
+      "url": "https://www.gov.uk/tax-overpayments-and-underpayments"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

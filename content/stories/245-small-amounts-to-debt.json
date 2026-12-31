@@ -1,0 +1,61 @@
+{
+  "slug": "small-amounts-to-debt",
+  "order": 245,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "Is it worth putting every spare $5 or $20 towards my debt?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Debts",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Make small sums count",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Small sums turn up in most months, from refunds, cashback and things sold. The total owed is in the thousands.",
+  "options": [
+    {
+      "name": "Send each one to the debt as it comes",
+      "good": "It is gone before it is spent.",
+      "but": "Lots of tiny payments take effort."
+    },
+    {
+      "name": "Collect them and pay once a month",
+      "good": "One payment is easier to track.",
+      "but": "It is there to spend in the meantime."
+    },
+    {
+      "name": "Keep them as a small buffer",
+      "good": "A surprise bill has some cover.",
+      "but": "The debt falls more slowly."
+    }
+  ],
+  "ask": [
+    "How much came in this way last month?",
+    "Does your lender take small extra payments?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

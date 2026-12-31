@@ -1,0 +1,60 @@
+{
+  "slug": "repay-7000-quickly",
+  "order": 243,
+  "status": "draft",
+  "basis": "post",
+  "country": "other",
+  "question": "I have 7,000 of credit to repay. How can I do it quickly?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit",
+        "amount": 7000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear it quickly",
+        "amount": 7000,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The aim is to be clear of it as soon as possible. No rate or monthly payment was given.",
+  "options": [
+    {
+      "name": "Pay a set amount above the minimum",
+      "good": "The end date moves closer.",
+      "but": "It has to fit every month."
+    },
+    {
+      "name": "Ask the lender if you can repay early",
+      "good": "You learn about any charge.",
+      "but": "A charge could cancel some of the saving."
+    },
+    {
+      "name": "Ask a free debt adviser to look at it",
+      "good": "Someone checks the whole picture.",
+      "but": "You need your papers ready."
+    }
+  ],
+  "ask": [
+    "What is the interest rate?",
+    "What is left after bills each month?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

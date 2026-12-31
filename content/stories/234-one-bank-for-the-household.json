@@ -1,0 +1,62 @@
+{
+  "slug": "one-bank-for-the-household",
+  "order": 234,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "Our money is spread over seven providers. Is one bank simpler?",
+  "topics": [
+    "spending",
+    "saving",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": "Couple with childcare costs, homeowners",
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Mortgage",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "A set-up that runs itself",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Pay, bills, childcare, spending and savings sit in different apps. There is a detailed budget, but payday means a lot of moving money around.",
+  "options": [
+    {
+      "name": "Move everyday money to one bank",
+      "good": "There are fewer transfers and one app.",
+      "but": "You could lose pots or perks you use now."
+    },
+    {
+      "name": "Keep the banks and automate payday",
+      "good": "Nothing has to be closed.",
+      "but": "There are still several apps to check."
+    },
+    {
+      "name": "Move one part first, such as bills",
+      "good": "You can test it before moving the rest.",
+      "but": "You run two set-ups for a while."
+    }
+  ],
+  "ask": [
+    "Which transfers do you make every payday?",
+    "Which accounts have not been used in three months?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

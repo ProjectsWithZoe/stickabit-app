@@ -1,0 +1,58 @@
+{
+  "slug": "paid-too-much-into-isas",
+  "order": 232,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "I paid more than the yearly limit into my ISAs. What can I do?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Put the extra payment right",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "One cash ISA was already full for the year. Money from an inheritance then went into a second one.",
+  "options": [
+    {
+      "name": "Contact HMRC before moving anything",
+      "good": "You find out how they want it put right.",
+      "but": "It can take time to get an answer."
+    },
+    {
+      "name": "Ask the second provider what they can do",
+      "good": "They can see the dates and amounts.",
+      "but": "They may send you to HMRC."
+    },
+    {
+      "name": "Take the extra out yourself",
+      "good": "It is quick.",
+      "but": "It may not undo the extra payment, so it helps to ask first."
+    }
+  ],
+  "ask": [
+    "How much went into each ISA since 6 April?",
+    "Where else could the extra money sit?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "Individual Savings Accounts (ISAs): How ISAs work",
+      "url": "https://www.gov.uk/individual-savings-accounts/how-isas-work"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

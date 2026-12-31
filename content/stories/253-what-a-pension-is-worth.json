@@ -1,0 +1,53 @@
+{
+  "slug": "what-a-pension-is-worth",
+  "order": 253,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My pension could pay $5,000 a month. How do I compare it with a retirement pot?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Compare a pension with a savings pot",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The question is how large a savings pot would be needed to pay the same amount. Extras, such as passing it on, are left aside.",
+  "options": [
+    {
+      "name": "Price an income for life",
+      "good": "It shows what the same income costs to buy.",
+      "but": "Prices change with age and rates."
+    },
+    {
+      "name": "Work out a yearly withdrawal",
+      "good": "You can try different amounts.",
+      "but": "A pot can run out, and returns vary."
+    },
+    {
+      "name": "Ask the pension for its cash value",
+      "good": "It is their own figure.",
+      "but": "Not every pension gives one."
+    }
+  ],
+  "ask": [
+    "Does the pension rise with prices?",
+    "What age would it start?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}
