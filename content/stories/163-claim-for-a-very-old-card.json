@@ -1,7 +1,7 @@
 {
   "slug": "claim-for-a-very-old-card",
   "order": 163,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "Someone says I owe $2,200 on a card from decades ago. How do I check?",
@@ -54,7 +54,16 @@
     "How old can a debt be in your state before a court won’t hear it?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "New York Attorney General: Your rights when a debt is collected (New York)",
+      "url": "https://ag.ny.gov/press-release/2021/consumer-alert-attorney-general-james-urges-consumers-be-aware-rights-when-faced"
+    },
+    {
+      "title": "LawHelp Minnesota: Dealing with debt (Minnesota)",
+      "url": "https://www.lawhelpmn.org/self-help-library/booklet/dealing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

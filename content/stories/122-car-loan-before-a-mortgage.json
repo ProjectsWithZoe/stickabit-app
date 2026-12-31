@@ -1,7 +1,7 @@
 {
   "slug": "car-loan-before-a-mortgage",
   "order": 122,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I have $10,000 spare before buying a home. Clear the 3% car loan or add to the deposit?",
@@ -55,7 +55,16 @@
     "Would a lender look at the car payment?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Auto loans",
+      "url": "https://mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/auto-loans"
+    },
+    {
+      "title": "MyCreditUnion.gov: Guide to budgeting and savings",
+      "url": "https://mycreditunion.gov/brochure-publications/brochure/money-basics-guide-budgeting-and-savings"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

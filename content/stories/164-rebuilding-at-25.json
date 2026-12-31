@@ -1,7 +1,7 @@
 {
   "slug": "rebuilding-at-25",
   "order": 164,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I spent $65,000 of savings and now earn $100,000. How do I rebuild?",
@@ -61,7 +61,16 @@
     "Who could you ask to look over big money decisions?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "Investor.gov: Save for a rainy day",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/save-rainy-day"
+    },
+    {
+      "title": "IRS: Retirement plan contributions",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-contributions"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

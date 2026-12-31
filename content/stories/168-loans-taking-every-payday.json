@@ -1,7 +1,7 @@
 {
   "slug": "loans-taking-every-payday",
   "order": 168,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I earn $22 an hour and loans take most of each payday. How do I break the cycle?",
@@ -72,7 +72,16 @@
     "What is left after rent on a weekly wage?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Payday loans and alternatives",
+      "url": "https://mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/payday-alternative-loans"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

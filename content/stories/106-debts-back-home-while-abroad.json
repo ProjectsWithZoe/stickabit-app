@@ -1,7 +1,7 @@
 {
   "slug": "debts-back-home-while-abroad",
   "order": 106,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I live abroad on about $300 a month and owe $30,000 back home. What can I ask for?",
@@ -58,7 +58,16 @@
     "What letters have come about legal action?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    },
+    {
+      "title": "United States Courts: Chapter 7 bankruptcy basics",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

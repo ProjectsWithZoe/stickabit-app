@@ -1,7 +1,7 @@
 {
   "slug": "medical-bills-and-good-credit",
   "order": 103,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I owe $200,000 in medical bills and have good credit. What do I weigh up before bankruptcy?",
@@ -60,7 +60,16 @@
     "What does the car cost each month?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "USAGov: Help with medical bills",
+      "url": "https://www.usa.gov/help-with-medical-bills"
+    },
+    {
+      "title": "United States Courts: Chapter 7 bankruptcy basics",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

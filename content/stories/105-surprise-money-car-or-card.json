@@ -1,7 +1,7 @@
 {
   "slug": "surprise-money-car-or-card",
   "order": 105,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I have $1,400 I didn’t expect. Repairs, savings or a debt?",
@@ -96,7 +96,16 @@
     "Would an extra $35 a month make a difference?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    },
+    {
+      "title": "Investor.gov: Save for a rainy day",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/save-rainy-day"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "two-loans-on-a-good-wage",
   "order": 113,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I earn $90,000 and owe $16,000. What would a plan look like?",
@@ -63,7 +63,16 @@
     "When does each loan end?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    },
+    {
+      "title": "MyCreditUnion.gov: Guide to budgeting and savings",
+      "url": "https://mycreditunion.gov/brochure-publications/brochure/money-basics-guide-budgeting-and-savings"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

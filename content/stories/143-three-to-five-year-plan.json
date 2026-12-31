@@ -1,7 +1,7 @@
 {
   "slug": "three-to-five-year-plan",
   "order": 143,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I want to clear old debts and buy a small home in five years. Where does a plan start?",
@@ -72,7 +72,16 @@
     "How much would a deposit need to be?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "USAGov: Credit reports",
+      "url": "https://www.usa.gov/credit-reports"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "second-opinion-on-bankruptcy",
   "order": 199,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "Several lawyers told me to repay over years. Was one more opinion worth it?",
@@ -47,7 +47,16 @@
     "What would you want to keep?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "United States Courts: Chapter 7 bankruptcy basics",
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics"
+    },
+    {
+      "title": "USAGov: Free and low-cost legal help",
+      "url": "https://www.usa.gov/legal-aid"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

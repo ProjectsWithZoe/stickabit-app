@@ -1,7 +1,7 @@
 {
   "slug": "yearly-gift-for-children",
   "order": 170,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "A relative is giving each of our children $19,000. Where could it go?",
@@ -48,7 +48,16 @@
     "What does the relative want it to pay for?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Savings accounts",
+      "url": "https://mycreditunion.gov/manage-your-money/credit-union-accounts-services/savings-accounts"
+    },
+    {
+      "title": "IRS: Education savings plans (529)",
+      "url": "https://www.irs.gov/taxtopics/tc313"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

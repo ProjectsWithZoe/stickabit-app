@@ -1,7 +1,7 @@
 {
   "slug": "savings-could-clear-student-loans",
   "order": 177,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I have $27,000 saved and owe $23,000. Clear it or keep the cash?",
@@ -59,7 +59,16 @@
     "How fast could you save it back?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "Investor.gov: Save for a rainy day",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/save-rainy-day"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

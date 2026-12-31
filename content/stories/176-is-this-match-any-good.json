@@ -1,7 +1,7 @@
 {
   "slug": "is-this-match-any-good",
   "order": 176,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "My new employer adds 30% of what I save, up to 3% of my pay. What is it worth?",
@@ -47,7 +47,16 @@
     "What else are you saving for?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "IRS: Retirement plan contributions",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-contributions"
+    },
+    {
+      "title": "IRS: Vesting in retirement plans",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-vesting"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

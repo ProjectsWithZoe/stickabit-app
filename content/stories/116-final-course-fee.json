@@ -1,7 +1,7 @@
 {
   "slug": "final-course-fee",
   "order": 116,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I owe $2,000 before I can finish my course. Do I take a high-cost loan?",
@@ -54,7 +54,16 @@
     "What would the loan cost in total?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Payday loans and alternatives",
+      "url": "https://mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/payday-alternative-loans"
+    },
+    {
+      "title": "USAGov: Financial aid for students",
+      "url": "https://www.usa.gov/financial-aid"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

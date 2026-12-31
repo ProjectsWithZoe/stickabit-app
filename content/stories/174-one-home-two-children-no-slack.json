@@ -1,7 +1,7 @@
 {
   "slug": "one-home-two-children-no-slack",
   "order": 174,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "My basic costs are about $4,200 a month and I can’t get more shifts. What can move?",
@@ -72,7 +72,16 @@
     "What are the yearly costs that catch you out?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "USAGov: Food assistance",
+      "url": "https://www.usa.gov/food-help"
+    },
+    {
+      "title": "USAGov: Benefit finder",
+      "url": "https://www.usa.gov/benefit-finder"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

@@ -1,7 +1,7 @@
 {
   "slug": "student-aid-and-holiday-debt",
   "order": 110,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "Student aid of about $4,000 arrives in February. Does it clear my holiday spending?",
@@ -73,7 +73,16 @@
     "How much can come from each payday before February?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    },
+    {
+      "title": "Investor.gov: Save for a rainy day",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/save-rainy-day"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

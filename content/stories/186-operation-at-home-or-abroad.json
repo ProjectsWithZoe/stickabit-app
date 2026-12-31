@@ -1,7 +1,7 @@
 {
   "slug": "operation-at-home-or-abroad",
   "order": 186,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "An operation for my mum costs $35,000 here and $6,000 abroad. How do we compare them?",
@@ -48,7 +48,16 @@
     "Who would travel with her and for how long?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "CDC: Travelling abroad for medical care",
+      "url": "https://wwwnc.cdc.gov/travel/page/medical-tourism"
+    },
+    {
+      "title": "USAGov: Help with medical bills",
+      "url": "https://www.usa.gov/help-with-medical-bills"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

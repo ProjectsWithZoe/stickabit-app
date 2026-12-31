@@ -1,7 +1,7 @@
 {
   "slug": "big-month-cards-and-taxes",
   "order": 112,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I have $16,000 coming in and owe on cards and taxes. How could it be split?",
@@ -136,7 +136,16 @@
     "Could the house saving pause for a while?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "IRS: Payment plans",
+      "url": "https://www.irs.gov/payments/payment-plans-installment-agreements"
+    },
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

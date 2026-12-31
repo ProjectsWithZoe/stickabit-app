@@ -1,7 +1,7 @@
 {
   "slug": "early-inheritance-three-uses",
   "order": 161,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I have $35,000 from my parents. Student loans, a car or retirement?",
@@ -69,7 +69,16 @@
     "How long will the current car last?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "IRS: IRA contribution limits",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits"
+    },
+    {
+      "title": "MyCreditUnion.gov: Auto loans",
+      "url": "https://mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/auto-loans"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

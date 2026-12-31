@@ -1,7 +1,7 @@
 {
   "slug": "ambulance-bill-out-of-network",
   "order": 191,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I got a $3,000 ambulance bill even with insurance. Can I question it?",
@@ -54,7 +54,16 @@
     "What monthly amount could you manage?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "HealthCare.gov: Appeal an insurance decision",
+      "url": "https://www.healthcare.gov/appeal-insurance-company-decision/"
+    },
+    {
+      "title": "USAGov: Help with medical bills",
+      "url": "https://www.usa.gov/help-with-medical-bills"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

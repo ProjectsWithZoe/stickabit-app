@@ -1,7 +1,7 @@
 {
   "slug": "no-benefits-at-work",
   "order": 187,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I earn about $22 an hour with no benefits. Is $300 a month for health cover possible?",
@@ -48,7 +48,12 @@
     "How much is left each month today?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "HealthCare.gov: Income levels and savings",
+      "url": "https://www.healthcare.gov/lower-costs/"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

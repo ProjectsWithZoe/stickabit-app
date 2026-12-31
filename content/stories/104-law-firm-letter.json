@@ -1,7 +1,7 @@
 {
   "slug": "law-firm-letter",
   "order": 104,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "A law firm has written about my $4,500 card. Do I negotiate now or wait?",
@@ -54,7 +54,16 @@
     "What date is on the letter for a reply?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "LawHelp Minnesota: Dealing with debt (Minnesota)",
+      "url": "https://www.lawhelpmn.org/self-help-library/booklet/dealing-debt"
+    },
+    {
+      "title": "New York Attorney General: Your rights when a debt is collected (New York)",
+      "url": "https://ag.ny.gov/press-release/2021/consumer-alert-attorney-general-james-urges-consumers-be-aware-rights-when-faced"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

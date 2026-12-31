@@ -1,7 +1,7 @@
 {
   "slug": "paying-for-a-parents-care",
   "order": 155,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "My mother’s care cover ends in three months. Does her home pay for the next part?",
@@ -47,7 +47,16 @@
     "What happens to the loan if she moves out?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "USAGov: Paid care by family members",
+      "url": "https://www.usa.gov/disability-caregiver"
+    },
+    {
+      "title": "LawHelp Minnesota: Dealing with debt (Minnesota)",
+      "url": "https://www.lawhelpmn.org/self-help-library/booklet/dealing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

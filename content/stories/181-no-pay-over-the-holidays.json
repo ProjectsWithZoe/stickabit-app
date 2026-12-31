@@ -1,7 +1,7 @@
 {
   "slug": "no-pay-over-the-holidays",
   "order": 181,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I don’t get paid when work closes for the holidays. How do I cover January rent?",
@@ -53,7 +53,12 @@
     "What is the late fee?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Payday loans and alternatives",
+      "url": "https://mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/payday-alternative-loans"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

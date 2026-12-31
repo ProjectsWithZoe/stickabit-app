@@ -1,7 +1,7 @@
 {
   "slug": "gift-for-two-students",
   "order": 165,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "My children at college were each given $10,000. What could they do with it?",
@@ -53,7 +53,16 @@
     "What does each of them want it for?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "Investor.gov: Save for a rainy day",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/save-rainy-day"
+    },
+    {
+      "title": "Investor.gov: Diversify your investments",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/diversify-your-investments"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

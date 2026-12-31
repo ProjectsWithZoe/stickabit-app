@@ -1,7 +1,7 @@
 {
   "slug": "loan-until-back-on-my-feet",
   "order": 167,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I was refused help with food costs. Is a $3,000 loan the only way through?",
@@ -47,7 +47,16 @@
     "Did the refusal letter give a date to appeal by?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "USAGov: Food assistance",
+      "url": "https://www.usa.gov/food-help"
+    },
+    {
+      "title": "Food and Nutrition Administration: SNAP eligibility",
+      "url": "https://www.fns.usda.gov/snap/recipient/eligibility"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

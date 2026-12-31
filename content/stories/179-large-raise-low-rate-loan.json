@@ -1,7 +1,7 @@
 {
   "slug": "large-raise-low-rate-loan",
   "order": 179,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I got a $23,000 raise and want to retire at 55. Where could it go?",
@@ -54,7 +54,16 @@
     "What would a year cost you at 55?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "IRS: Early withdrawals from retirement plans",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-tax-on-early-distributions"
+    },
+    {
+      "title": "IRS: Retirement plan contributions",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-contributions"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

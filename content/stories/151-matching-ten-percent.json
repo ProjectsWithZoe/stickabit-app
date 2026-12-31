@@ -1,7 +1,7 @@
 {
   "slug": "matching-ten-percent",
   "order": 151,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "My employer matches 10% of my pay for retirement. Is there more to do?",
@@ -52,7 +52,16 @@
     "What do you want to pay for before you retire?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "IRS: Retirement plan contributions",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-contributions"
+    },
+    {
+      "title": "IRS: IRA contribution limits",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

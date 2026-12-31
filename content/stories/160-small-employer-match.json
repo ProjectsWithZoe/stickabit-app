@@ -1,7 +1,7 @@
 {
   "slug": "small-employer-match",
   "order": 160,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "My employer adds 1% if I put in 10%. Is that worth having?",
@@ -47,7 +47,16 @@
     "How much of your pay can you put away?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "IRS: Retirement plan contributions",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-contributions"
+    },
+    {
+      "title": "IRS: IRA contribution limits",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

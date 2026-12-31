@@ -1,7 +1,7 @@
 {
   "slug": "inheriting-a-retirement-account",
   "order": 149,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I’m 20 and will inherit a retirement account. How can it last?",
@@ -48,7 +48,12 @@
     "What would you want it to pay for in ten years?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "IRS: Inherited retirement accounts",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-beneficiary"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

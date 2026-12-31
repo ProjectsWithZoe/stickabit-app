@@ -1,7 +1,7 @@
 {
   "slug": "paying-for-a-childs-operation",
   "order": 172,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "Our child needs an operation outside our insurance network. How do we pay?",
@@ -47,7 +47,16 @@
     "What is the most your plan can make you pay in a year?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "HealthCare.gov: Appeal an insurance decision",
+      "url": "https://www.healthcare.gov/appeal-insurance-company-decision/"
+    },
+    {
+      "title": "USAGov: Help with medical bills",
+      "url": "https://www.usa.gov/help-with-medical-bills"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

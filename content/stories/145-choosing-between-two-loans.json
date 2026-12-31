@@ -1,7 +1,7 @@
 {
   "slug": "choosing-between-two-loans",
   "order": 145,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "One bank offers $8,800 and another $12,000. How do I compare the two?",
@@ -54,7 +54,12 @@
     "What payment fits your new pay?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "MyCreditUnion.gov: Managing debt",
+      "url": "https://mycreditunion.gov/manage-your-money/dealing-debt/managing-debt"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

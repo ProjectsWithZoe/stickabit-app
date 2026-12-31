@@ -1,7 +1,7 @@
 {
   "slug": "equity-and-a-repossession-date",
   "order": 114,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "I could lose my home soon but have $50,000 of equity. What are my choices?",
@@ -54,7 +54,16 @@
     "How much is needed to catch up?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "HUD: Avoiding foreclosure",
+      "url": "https://www.hud.gov/helping-americans/avoiding-foreclosure"
+    },
+    {
+      "title": "USAGov: Avoid foreclosure",
+      "url": "https://www.usa.gov/avoid-foreclosure"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }

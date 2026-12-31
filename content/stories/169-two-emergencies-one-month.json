@@ -1,7 +1,7 @@
 {
   "slug": "two-emergencies-one-month",
   "order": 169,
-  "status": "draft",
+  "status": "ready",
   "basis": "post",
   "country": "US",
   "question": "Two emergencies in one month came out of our safe savings. How do we refill them?",
@@ -47,7 +47,16 @@
     "Could any of the cost be claimed back?"
   ],
   "support": [],
-  "sources": [],
-  "lastChecked": null,
+  "sources": [
+    {
+      "title": "Investor.gov: Save for a rainy day",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/save-rainy-day"
+    },
+    {
+      "title": "MyCreditUnion.gov: Savings accounts",
+      "url": "https://mycreditunion.gov/manage-your-money/credit-union-accounts-services/savings-accounts"
+    }
+  ],
+  "lastChecked": "2026-12-31",
   "adviserChecked": false
 }
