@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useRef, useState } from 'react';
 import { useAppData } from '@/data/useAppData';
 import { addLog, newId, removeLog, restoreDebt, tickStep } from '@/domain/actions';
-import { monthName } from '@/domain/days';
+import { addDays, monthGrid, monthName } from '@/domain/days';
 import { activeDebts, activeGoals } from '@/domain/totals';
 import type { DayKey, Log } from '@/domain/types';
 import { BackupReminder } from '@/features/settings/BackupReminder';
@@ -36,15 +36,20 @@ type Open =
   | { what: 'logged'; log: Log };
 
 export function Today() {
-  const { data, today, change } = useAppData();
+  const { data, space, today, change } = useAppData();
   const [open, setOpen] = useState<Open | null>(null);
-  const [month, setMonth] = useState<DayKey | null>(null);
+  // Sample stickers are all in the past, so in a month's first days they sit on the page before.
+  const [month, setMonth] = useState<DayKey | null>(() => (space === 'sample' && today.slice(8) <= '07' ? addDays(monthGrid(today)[0]!, -1) : null));
   const [removedDebt, setRemovedDebt] = useState<string | null>(null);
   const [failed, setFailed] = useState(false);
   // Stays true from the tap until the closing screen is gone, so a second quick tap cannot log again.
   const saving = useRef(false);
   const close = () => { saving.current = false; setOpen(null); };
   const shown = month ?? today;
+  const showLogged = (made: Log) => {
+    setMonth(made.on.slice(0, 7) === today.slice(0, 7) ? null : made.on);
+    setOpen({ what: 'logged', log: made });
+  };
 
   const log = async (kind: PickKind, on?: DayKey, amount?: Amount) => {
     if (saving.current) return true;
@@ -55,7 +60,7 @@ export function Today() {
       made = { id, kind, on: on ?? now.today, at: now.at, ...amount };
       return addLog(d, made, now.today);
     });
-    if (ok && made) setOpen({ what: 'logged', log: made });
+    if (ok && made) showLogged(made);
     else saving.current = false;
     return ok;
   };
@@ -83,7 +88,7 @@ export function Today() {
       return next;
     });
     setFailed(!ok);
-    if (ok && made) setOpen({ what: 'logged', log: made });
+    if (ok && made) showLogged(made);
     else saving.current = false;
   };
 

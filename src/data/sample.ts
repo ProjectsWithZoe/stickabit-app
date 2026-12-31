@@ -1,4 +1,4 @@
-import { addDays, monthGrid } from '@/domain/days';
+import { addDays } from '@/domain/days';
 import type { AppData, DayKey, Log, StickerKind } from '@/domain/types';
 
 const PATTERN: (StickerKind | null)[] = [
@@ -8,10 +8,9 @@ const PATTERN: (StickerKind | null)[] = [
 
 /** A made-up person: £2,700 cleared, £5,700 to go. Dates follow today, so the sheet never looks old. */
 export function sampleData(today: DayKey): AppData {
-  const past = monthGrid(today).filter((d) => d < today).slice(-PATTERN.length);
-  const pattern = PATTERN.slice(PATTERN.length - past.length);
+  const past = PATTERN.map((_, i) => addDays(today, i - PATTERN.length));
   const logs = past.flatMap((on, i): Log[] => {
-    const kind = pattern[i];
+    const kind = PATTERN[i];
     if (!kind) return [];
     const base = { id: `sample-${on}`, kind, on, at: i };
     if (kind === 'pay') return [{ ...base, debtId: i % 2 ? 'loan' : 'card', pence: 6000 }];
@@ -20,7 +19,7 @@ export function sampleData(today: DayKey): AppData {
   });
   const paid = (debtId: string) => logs.filter((l) => l.debtId === debtId).reduce((a, l) => a + (l.pence ?? 0), 0);
   const saved = logs.filter((l) => l.goalId === 'rainy').reduce((a, l) => a + (l.pence ?? 0), 0);
-  const createdOn = addDays(past[0] ?? today, -1);
+  const createdOn = addDays(past[0]!, -1);
   return {
     version: 1,
     debts: [

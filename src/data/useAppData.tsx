@@ -4,7 +4,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import { dayKey } from '@/domain/days';
 import { emptyData, type AppData, type DayKey } from '@/domain/types';
 import { sampleData } from './sample';
-import { changeData, clearData, loadData, replaceData, type Space } from './store';
+import { changeData, clearData, loadData, replaceData, SampleGoneError, SaveError, type Space } from './store';
 
 export type Now = { today: DayKey; at: number };
 export type Change = (fn: (data: AppData, now: Now) => AppData) => Promise<boolean>;
@@ -37,10 +37,17 @@ export function AppDataProvider({ children }: { children: React.ReactNode }) {
   const space = useRef<Space>('real');
   const channel = useRef<BroadcastChannel | null>(null);
 
-  const load = useCallback(async (from: Space) => {
+  const load = useCallback(async (wanted: Space) => {
+    let from = wanted;
     space.current = from;
     try {
-      const data = await loadData(from);
+      const data = await loadData(from).catch((error: unknown) => {
+        if (!(error instanceof SampleGoneError)) throw error;
+        from = 'real';
+        space.current = from;
+        rememberSpace(from);
+        return loadData(from);
+      });
       if (space.current === from) setState({ status: 'ready', data, space: from });
     } catch {
       setState({ status: 'unavailable', data: emptyData(), space: from });
@@ -52,10 +59,8 @@ export function AppDataProvider({ children }: { children: React.ReactNode }) {
     const other = typeof BroadcastChannel === 'undefined' ? null : new BroadcastChannel('sticker-sheet');
     if (other) other.onmessage = () => { void load(space.current); };
     channel.current = other;
-    /* eslint-disable react-hooks/set-state-in-effect -- the date and saved data are only known in the browser */
     tick();
     void load(savedSpace());
-    /* eslint-enable react-hooks/set-state-in-effect */
     const timer = setInterval(tick, 30_000);
     document.addEventListener('visibilitychange', tick);
     window.addEventListener('focus', tick);
@@ -75,7 +80,8 @@ export function AppDataProvider({ children }: { children: React.ReactNode }) {
         if (space.current === at) setState({ status: 'ready', data, space: at });
         channel.current?.postMessage('changed');
         return true;
-      } catch {
+      } catch (error) {
+        if (error instanceof SaveError && error.cause instanceof SampleGoneError) await load('real');
         return false;
       }
     };
@@ -96,12 +102,14 @@ export function AppDataProvider({ children }: { children: React.ReactNode }) {
         }
         rememberSpace('sample');
         await load('sample');
+        channel.current?.postMessage('changed');
         return true;
       },
       leaveSample: async () => {
         rememberSpace('real');
         await load('real');
         await clearData('sample').catch(() => undefined);
+        channel.current?.postMessage('changed');
       },
     };
   }, [state, today, load]);

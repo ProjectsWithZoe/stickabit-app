@@ -49,7 +49,7 @@ test('the 15 stories are in place, neutral and sourced', () => {
     expect(s.situation, s.slug).toMatch(/^Example: /);
     expect(s.options, s.slug).toHaveLength(3);
     expect(s.sources.length, s.slug).toBeGreaterThan(0);
-    expect(JSON.stringify(s), s.slug).not.toMatch(/you should|we recommend|best option|you must|reddit|—/i);
+    expect(JSON.stringify(s), s.slug).not.toMatch(/you should|we recommend|best option|you must|reddit|borrow more|—/i);
     if (/gambl/i.test(s.question)) expect(s.support).toContain('gambling');
   }
 });

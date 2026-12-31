@@ -14,7 +14,7 @@ export default function Page() {
         <h2>What we don’t do</h2>
         <p>There are no accounts, no adverts and no tracking. We don’t connect to your bank.</p>
         <h2>What the host may see</h2>
-        <p>Like any website, the company that hosts this one may keep standard visit records, such as the time of a visit and the internet address it came from. Those records never include what you type here.</p>
+        <p>Like any website, the company that hosts this one may keep standard visit records, such as the time of a visit, which pages were opened and the internet address it came from. Those records never include what you type here.</p>
         <h2>Shared devices</h2>
         <p>Anyone who can open this browser can open your sheet. You can remove everything from <Link href="/settings">Settings</Link>.</p>
         <h2>Backups</h2>

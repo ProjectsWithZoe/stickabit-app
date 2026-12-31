@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { useAppData } from '@/data/useAppData';
 import { removeWithdrawal, restoreGoal, setPlan } from '@/domain/actions';
 import { showPounds } from '@/domain/money';
-import { activeGoals, goalSaved, leftOver, planTotals } from '@/domain/totals';
+import { activeGoals, goalSaved, leftOver, planLines, planTotals } from '@/domain/totals';
 import type { AppData, PlanLine } from '@/domain/types';
 import { AddDialog } from '@/features/welcome/AddDialog';
 import { Button } from '@/ui/Button';
@@ -28,7 +28,7 @@ function nameOf(data: AppData, line: PlanLine) {
 function PlanCards({ data }: { data: AppData }) {
   const { living, debt, saving } = planTotals(data);
   const left = leftOver(data);
-  const lines = (group: PlanLine['group']) => data.plan!.lines.filter((l) => l.group === group);
+  const lines = (group: PlanLine['group']) => planLines(data).filter((l) => l.group === group);
   const listed = (group: PlanLine['group']) => lines(group).map((l) => `${nameOf(data, l)} ${showPounds(l.pence)}`).join(', ');
   return (
     <section aria-label="This month" className={styles.cards}>

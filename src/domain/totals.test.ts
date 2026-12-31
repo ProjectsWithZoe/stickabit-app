@@ -64,3 +64,21 @@ test('a payment only counts when it is after the last known balance', () => {
   expect(paymentCounts(data, { debtId: 'card', on: '2026-12-24', at: 5 })).toBe(true);
   expect(paymentCounts(data, { debtId: 'card', on: '2026-11-30', at: 5 })).toBe(false);
 });
+
+test('a new balance wins even if an older one was saved with the clock ahead', () => {
+  let data = act.updateBalance(twoDebts(), { debtId: 'card', pence: 500000, on: '2062-01-01', at: 9 });
+  data = act.updateBalance(data, { debtId: 'card', pence: 400000, on: '2026-12-24', at: 5 });
+  expect(t.debtBalance(data, 'card')).toBe(400000);
+  data = act.addLog(data, { kind: 'pay', debtId: 'card', pence: 10000, on: '2026-12-24', at: 6 }, '2026-12-24');
+  expect(t.debtBalance(data, 'card')).toBe(390000);
+});
+
+test('a removed debt or goal leaves the plan, and comes back with it', () => {
+  const plan = { incomePence: 100000, lines: [{ id: 'card', group: 'debt' as const, label: 'Credit card', pence: 12000 }, { id: 'rainy', group: 'saving' as const, label: 'Rainy day', pence: 5000 }] };
+  const data = act.setPlan(twoDebts(), plan);
+  expect(t.leftOver(data)).toBe(83000);
+  const without = act.removeGoal(act.removeDebt(data, 'card'), 'rainy');
+  expect(t.leftOver(without)).toBe(100000);
+  expect(t.planLines(without)).toEqual([]);
+  expect(t.leftOver(act.restoreDebt(without, 'card'))).toBe(88000);
+});

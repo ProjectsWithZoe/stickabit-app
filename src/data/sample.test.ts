@@ -17,5 +17,6 @@ test.each(['2026-12-01', '2026-12-02', '2026-12-31', '2027-02-10'])('on %s the f
   expect(goalSaved(d, 'rainy')).toBe(64000);
   expect(d.logs.every((l) => l.on < today)).toBe(true);
   expect(staleDebts(d, today)).toEqual([]);
+  expect(d.logs).toHaveLength(18);
   expect(appDataSchema.safeParse(d).success).toBe(true);
 });

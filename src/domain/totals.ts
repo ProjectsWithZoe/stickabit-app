@@ -1,5 +1,5 @@
 import { daysBetween } from './days';
-import type { AppData, DayKey, Debt, Goal, StickerKind } from './types';
+import type { AppData, DayKey, Debt, Goal, PlanLine, StickerKind } from './types';
 
 type Moment = { on: DayKey; at: number };
 const isAfter = (a: Moment, b: Moment) => (a.on === b.on ? a.at > b.at : a.on > b.on);
@@ -10,7 +10,8 @@ export const activeDebts = (data: AppData): Debt[] => data.debts.filter((d) => !
 export const activeGoals = (data: AppData): Goal[] => data.goals.filter((g) => !g.removed);
 
 function lastKnown(data: AppData, debt: Debt): Moment & { pence: number } {
-  return latest(data.updates.filter((u) => u.debtId === debt.id)) ?? { on: debt.createdOn, at: debt.createdAt, pence: debt.owedPence };
+  // The last one entered, not the latest date, so a clock that was once wrong cannot block a correction.
+  return data.updates.findLast((u) => u.debtId === debt.id) ?? { on: debt.createdOn, at: debt.createdAt, pence: debt.owedPence };
 }
 
 /** False for a payment made before the last balance, because that balance already includes it. */
@@ -62,8 +63,14 @@ export function stickerFor(data: AppData, day: DayKey): StickerKind | null {
   return latest(data.logs.filter((l) => l.on === day))?.kind ?? null;
 }
 
+/** Plan lines, without those for a debt or goal that has been removed. */
+export function planLines(data: AppData): PlanLine[] {
+  const removed = new Set([...data.debts, ...data.goals].filter((x) => x.removed).map((x) => x.id));
+  return (data.plan?.lines ?? []).filter((l) => !removed.has(l.id));
+}
+
 export function planTotals(data: AppData) {
-  const lines = data.plan?.lines ?? [];
+  const lines = planLines(data);
   const of = (group: 'living' | 'debt' | 'saving') => sum(lines.filter((l) => l.group === group).map((l) => l.pence));
   return { income: data.plan?.incomePence ?? 0, living: of('living'), debt: of('debt'), saving: of('saving') };
 }

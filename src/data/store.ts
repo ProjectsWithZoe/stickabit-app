@@ -15,14 +15,21 @@ export class SaveError extends Error {
   }
 }
 
+/** Another tab left sample data and cleared it. It must not be mistaken for a new visitor's empty data. */
+export class SampleGoneError extends Error {}
+
 const open = () => openDB<Schema>('sticker-sheet', 1, { upgrade: (db) => { db.createObjectStore('records'); } });
 
-const read = (stored: unknown): AppData => (stored === undefined ? emptyData() : appDataSchema.parse(stored));
+function read(space: Space, stored: unknown): AppData {
+  if (stored !== undefined) return appDataSchema.parse(stored);
+  if (space === 'sample') throw new SampleGoneError('Sample data has been cleared.');
+  return emptyData();
+}
 
 export async function loadData(space: Space): Promise<AppData> {
   const db = await open();
   try {
-    return read(await db.get('records', space));
+    return read(space, await db.get('records', space));
   } finally {
     db.close();
   }
@@ -36,7 +43,7 @@ export async function changeData(space: Space, fn: (data: AppData) => AppData): 
       const tx = db.transaction('records', 'readwrite');
       const settled = tx.done.catch(() => undefined);
       try {
-        const next = fn(read(await tx.store.get(space)));
+        const next = fn(read(space, await tx.store.get(space)));
         await tx.store.put(next, space);
         await tx.done;
         return next;

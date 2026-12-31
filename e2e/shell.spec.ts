@@ -14,7 +14,7 @@ for (const { path, tab } of tabs) {
   });
 }
 
-for (const path of ['/', '/plan', '/stories', '/help', '/settings', '/privacy']) {
+for (const path of ['/', '/plan', '/stories', '/help', '/settings', '/privacy', '/stories/gone']) {
   test(`${path} offers help and is accessible`, async ({ page }) => {
     await page.goto(path);
     if (path !== '/help') await expect(page.getByRole('link', { name: 'Help', exact: true })).toBeVisible();

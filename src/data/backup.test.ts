@@ -24,3 +24,14 @@ test.each([
   ['29 days after a backup', logged('2026-01-01', '2026-11-25'), false],
   ['30 days after a backup', logged('2026-01-01', '2026-11-24'), true],
 ])('%s, a backup is suggested: %s', (_, d, due) => expect(backupDue(d, '2026-12-24')).toBe(due));
+
+const card = { id: 'card', name: 'Card', startPence: 100, owedPence: 100, createdOn: '2026-12-01', createdAt: 1, removed: false };
+test.each<[string, Partial<AppData>]>([
+  ['an impossible date', { logs: [{ id: 'a', kind: 'hard', on: '2026-99-99', at: 1 }] }],
+  ['the same debt twice', { debts: [card, card] }],
+  ['a payment to no debt', { logs: [{ id: 'a', kind: 'pay', pence: 5, on: '2026-12-02', at: 1 }] }],
+  ['a payment with no amount', { debts: [card], logs: [{ id: 'a', kind: 'pay', debtId: 'card', on: '2026-12-02', at: 1 }] }],
+  ['a payment to a debt that is not there', { logs: [{ id: 'a', kind: 'pay', debtId: 'x', pence: 5, on: '2026-12-02', at: 1 }] }],
+  ['a balance for a debt that is not there', { updates: [{ id: 'a', debtId: 'x', pence: 5, on: '2026-12-02', at: 1 }] }],
+  ['money taken from a goal that is not there', { withdrawals: [{ id: 'a', goalId: 'x', pence: 5, on: '2026-12-02', at: 1 }] }],
+])('a file with %s is refused', (_, patch) => expect(readBackup(JSON.stringify({ ...emptyData(), ...patch }))).toEqual({ ok: false }));

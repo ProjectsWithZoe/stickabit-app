@@ -34,6 +34,18 @@ test('the sheet shows stickers, today and plain numbers', async () => {
   expect(document.body).not.toHaveTextContent(/miss|streak|gap/i);
 });
 
+test('early in the month, sample data opens on last month and moves on after a log', async () => {
+  setToday(2027, 1, 1);
+  await renderWith(<Home />);
+  await userEvent.click(await screen.findByRole('button', { name: 'Try with sample data' }));
+  expect(await screen.findByRole('heading', { level: 1, name: 'December' })).toBeVisible();
+  expect(screen.getByText('18 days logged')).toBeVisible();
+  await userEvent.click(screen.getByRole('button', { name: 'Skipped a spend' }));
+  await screen.findByRole('dialog');
+  await tap('Stick it on the sheet');
+  expect(screen.getByRole('button', { name: '1 January, today, skipped a spend' })).toBeVisible();
+});
+
 test('future days are not buttons', async () => {
   await show();
   expect(screen.queryByRole('button', { name: /^25 December/ })).toBeNull();

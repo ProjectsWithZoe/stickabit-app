@@ -1,6 +1,6 @@
 import { addLog, addDebt } from '@/domain/actions';
 import { emptyData } from '@/domain/types';
-import { changeData, clearData, loadData, replaceData, SaveError } from './store';
+import { changeData, clearData, loadData, replaceData, SampleGoneError, SaveError } from './store';
 
 const today = '2026-12-24';
 const hardDay = (id: string) => (d: ReturnType<typeof emptyData>) => addLog(d, { id, kind: 'hard', on: today, at: 1 }, today);
@@ -28,6 +28,7 @@ test('a failed write says so and keeps the old data', async () => {
 });
 
 test('sample and real data never mix', async () => {
+  await replaceData('sample', emptyData());
   await changeData('sample', (d) => addDebt(d, { name: 'Pretend', startPence: 1, owedPence: 1, createdOn: today, createdAt: 1 }));
   expect((await loadData('real')).debts).toEqual([]);
 });
@@ -36,4 +37,9 @@ test('replacing swaps everything', async () => {
   await changeData('real', hardDay('a'));
   await replaceData('real', emptyData());
   expect((await loadData('real')).logs).toEqual([]);
+});
+
+test('sample data that has been cleared is gone, not empty', async () => {
+  await expect(loadData('sample')).rejects.toBeInstanceOf(SampleGoneError);
+  await expect(changeData('sample', hardDay('a'))).rejects.toMatchObject({ cause: expect.any(SampleGoneError) });
 });
