@@ -25,7 +25,6 @@ button.day:hover { background: var(--paper2); }
 .debtLine span:last-child { flex: none; }
 .stale { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 12px; padding-top: 10px; }
 .stale button { margin-left: -12px; }
-.notice { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px; margin: 16px var(--gutter) 0; padding: 6px 6px 6px 16px; border: 2px solid var(--ink); border-radius: 16px; background: var(--white); font-weight: 700; }
 
 .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 0; border-top: 2px dashed var(--rule); }
 .row > :first-child { min-width: 0; overflow-wrap: anywhere; }

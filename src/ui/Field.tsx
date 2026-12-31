@@ -1,14 +1,14 @@
 import { useId } from 'react';
 import styles from './Field.module.css';
 
-type Props = { label: string; name: string; value: string; onChange: (value: string) => void; error?: string; hint?: string; type?: 'text' | 'date'; max?: string; money?: boolean };
+type Props = { label: string; name: string; value: string; onChange: (value: string) => void; error?: string; hint?: string; type?: 'text' | 'date'; max?: string; money?: boolean; hideLabel?: boolean };
 
-export function Field({ label, name, value, onChange, error, hint, type = 'text', max, money }: Props) {
+export function Field({ label, name, value, onChange, error, hint, type = 'text', max, money, hideLabel }: Props) {
   const id = useId();
   const about = [hint && `${id}-hint`, error && `${id}-error`].filter(Boolean).join(' ') || undefined;
   return (
     <div className={styles.field}>
-      <label htmlFor={id}>{label}</label>
+      <label htmlFor={id} className={hideLabel ? 'visually-hidden' : undefined}>{label}</label>
       {hint && <p id={`${id}-hint`} className={styles.hint}>{hint}</p>}
       <div className={styles.box}>
         {money && <span aria-hidden="true" className={styles.pound}>£</span>}

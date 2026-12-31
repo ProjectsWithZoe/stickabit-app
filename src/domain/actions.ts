@@ -44,6 +44,8 @@ export function withdraw(data: AppData, withdrawal: New<Withdrawal>, today: DayK
   return { ...data, withdrawals: [...data.withdrawals, withId<Withdrawal>(withdrawal)] };
 }
 
+export const removeWithdrawal = (data: AppData, id: string): AppData => ({ ...data, withdrawals: data.withdrawals.filter((w) => w.id !== id) });
+
 export const setPlan = (data: AppData, plan: Plan | null): AppData => ({ ...data, plan });
 
 export const chooseStep = (data: AppData, id: string, today: DayKey): AppData => ({ ...data, step: { id, on: today, done: false } });

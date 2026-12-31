@@ -10,6 +10,7 @@ import { AddDialog } from '@/features/welcome/AddDialog';
 import { Button } from '@/ui/Button';
 import { Dialog } from '@/ui/Dialog';
 import { SaveProblem } from '@/ui/Field';
+import { Notice } from '@/ui/Notice';
 import { ScreenHeader } from '@/ui/ScreenHeader';
 import { DayLogs } from './DayLogs';
 import { DebtHistory, type DebtView } from './DebtHistory';
@@ -84,10 +85,7 @@ export function Today() {
       </section>
       {failed && <div className="section"><SaveProblem /></div>}
       {removedDebt && (
-        <div role="status" className={styles.notice}>
-          <span>{data.debts.find((d) => d.id === removedDebt)?.name} is removed.</span>
-          <Button variant="text" onClick={() => void putDebtBack(removedDebt)}>Undo</Button>
-        </div>
+        <Notice text={`${data.debts.find((d) => d.id === removedDebt)?.name} is removed.`} onUndo={() => void putDebtBack(removedDebt)} />
       )}
 
       <Totals data={data} />
