@@ -48,9 +48,8 @@ Use `null` or `[]` when the post does not say. Never guess, and never work out a
 
 ## Where things stand
 
-Zoe approved all 258 stories on 31 December 2026. 236 are ready. These 22 are approved but still drafts:
+Zoe approved all 258 stories on 31 December 2026. 237 are ready. These 21 are approved but still drafts:
 
 - No page found that covers the main point: 35, 37, 72, 78, 91, 101, 107, 132, 138, 148, 153, 173, 180, 185, 192, 225, 248, 252, 256, 257, 258.
-- The source says something different: 152. The IRS says gift cards from an employer are taxable, and the story says tax "may" be due.
 
 No adviser has checked any story.

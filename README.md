@@ -35,4 +35,4 @@ The first `npm run e2e` needs a browser: `npx playwright install chromium`, or s
 
 `npm run build` writes a plain website to `out/`. Any static host can serve it, as long as `/plan` opens `plan.html` and `sw.js` is not cached for long. `npm start` serves `out/` on your own computer at http://localhost:4173.
 
-Before a public launch: find sources for the 22 draft stories or leave them out, check the help numbers in `src/config.ts` again, confirm the reading of the FCA guidance in the design document, and choose a name.
+Before a public launch: find sources for the 21 draft stories or leave them out, check the help numbers in `src/config.ts` again, confirm the reading of the FCA guidance in the design document, and choose a name.
