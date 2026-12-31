@@ -18,7 +18,7 @@ test('after one visit, everything opens offline and a log survives a reload', as
   await page.getByRole('button', { name: 'Try with sample data' }).click();
   await page.getByRole('link', { name: 'Stories' }).click();
   await expect(page.getByRole('heading', { name: 'People like me' })).toBeVisible();
-  await page.getByRole('link', { name: 'Today' }).click();
+  await page.getByRole('link', { name: 'Today', exact: true }).click();
   await page.getByRole('button', { name: 'Just a hard day', exact: true }).click();
   await page.getByRole('button', { name: 'Stick it on the sheet' }).click();
   await page.reload();
