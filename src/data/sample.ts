@@ -20,7 +20,7 @@ export function sampleData(today: DayKey): AppData {
   });
   const paid = (debtId: string) => logs.filter((l) => l.debtId === debtId).reduce((a, l) => a + (l.pence ?? 0), 0);
   const saved = logs.filter((l) => l.goalId === 'rainy').reduce((a, l) => a + (l.pence ?? 0), 0);
-  const createdOn = addDays(monthGrid(today)[0]!, -1);
+  const createdOn = addDays(past[0] ?? today, -1);
   return {
     version: 1,
     debts: [

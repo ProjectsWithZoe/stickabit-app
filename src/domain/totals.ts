@@ -13,6 +13,12 @@ function lastKnown(data: AppData, debt: Debt): Moment & { pence: number } {
   return latest(data.updates.filter((u) => u.debtId === debt.id)) ?? { on: debt.createdOn, at: debt.createdAt, pence: debt.owedPence };
 }
 
+/** False for a payment made before the last balance, because that balance already includes it. */
+export function paymentCounts(data: AppData, { debtId, on, at }: Moment & { debtId: string }): boolean {
+  const debt = data.debts.find((d) => d.id === debtId);
+  return !!debt && isAfter({ on, at }, lastKnown(data, debt));
+}
+
 /** The latest balance someone gave us, minus payments made after it. */
 export function debtBalance(data: AppData, debtId: string): number {
   const debt = data.debts.find((d) => d.id === debtId);

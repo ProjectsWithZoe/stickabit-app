@@ -1,16 +1,124 @@
 'use client';
 
+import { useRef, useState } from 'react';
 import { useAppData } from '@/data/useAppData';
+import { addLog, newId, removeLog, restoreDebt } from '@/domain/actions';
 import { monthName } from '@/domain/days';
+import { activeDebts, activeGoals } from '@/domain/totals';
+import type { DayKey, Log } from '@/domain/types';
+import { AddDialog } from '@/features/welcome/AddDialog';
+import { Button } from '@/ui/Button';
+import { Dialog } from '@/ui/Dialog';
+import { SaveProblem } from '@/ui/Field';
 import { ScreenHeader } from '@/ui/ScreenHeader';
+import { DayLogs } from './DayLogs';
+import { DebtHistory, type DebtView } from './DebtHistory';
+import { DebtList } from './DebtList';
+import { LoggedScreen } from './LoggedScreen';
+import { LogForm, type Amount } from './LogForm';
+import { MonthSheet } from './MonthSheet';
+import { StickerPicker } from './StickerPicker';
+import styles from './today.module.css';
+import { Totals } from './Totals';
+import type { PickKind } from './words';
+
+/** `on` is only set for an earlier day. Without it a log belongs to the moment it is saved. */
+type Open =
+  | { what: 'amount'; kind: 'pay' | 'save'; on?: DayKey }
+  | { what: 'day'; on: DayKey }
+  | { what: 'debt'; id: string; view: DebtView }
+  | { what: 'add'; kind?: 'debt' | 'goal' }
+  | { what: 'no-goal' }
+  | { what: 'logged'; log: Log };
 
 export function Today() {
-  const { data, today } = useAppData();
+  const { data, today, change } = useAppData();
+  const [open, setOpen] = useState<Open | null>(null);
+  const [month, setMonth] = useState<DayKey | null>(null);
+  const [removedDebt, setRemovedDebt] = useState<string | null>(null);
+  const [failed, setFailed] = useState(false);
+  const saving = useRef(false);
+  const close = () => setOpen(null);
+  const shown = month ?? today;
+
+  const log = async (kind: PickKind, on?: DayKey, amount?: Amount) => {
+    if (saving.current) return true;
+    saving.current = true;
+    const id = newId();
+    let made: Log | undefined;
+    const ok = await change((d, now) => {
+      made = { id, kind, on: on ?? now.today, at: now.at, ...amount };
+      return addLog(d, made, now.today);
+    });
+    saving.current = false;
+    if (ok && made) setOpen({ what: 'logged', log: made });
+    return ok;
+  };
+
+  const pick = async (kind: PickKind, on?: DayKey) => {
+    if (open && open.what !== 'day') return; // a second quick tap
+    setFailed(false);
+    if (kind === 'save' && !activeGoals(data).length) return setOpen({ what: 'no-goal' });
+    if (kind === 'pay' || kind === 'save') return setOpen({ what: 'amount', kind, on });
+    const ok = await log(kind, on);
+    if (!ok) {
+      close();
+      setFailed(true);
+    }
+  };
+
+  const putDebtBack = async (id: string) => {
+    const ok = await change((d) => restoreDebt(d, id));
+    setFailed(!ok);
+    if (ok) setRemovedDebt(null);
+  };
+
   return (
     <>
-      <ScreenHeader title={monthName(today)} />
+      <ScreenHeader title={monthName(shown)} />
+      <MonthSheet data={data} today={today} month={shown} onMonth={(day) => setMonth(day.slice(0, 7) === today.slice(0, 7) ? null : day)} onDay={(on) => setOpen({ what: 'day', on })} />
+
+      <section className={styles.pick}>
+        <h2>Pick today’s sticker</h2>
+        <StickerPicker hasDebts={activeDebts(data).length > 0} onPick={(kind) => void pick(kind)} />
+      </section>
+      {failed && <div className="section"><SaveProblem /></div>}
+      {removedDebt && (
+        <div role="status" className={styles.notice}>
+          <span>{data.debts.find((d) => d.id === removedDebt)?.name} is removed.</span>
+          <Button variant="text" onClick={() => void putDebtBack(removedDebt)}>Undo</Button>
+        </div>
+      )}
+
+      <Totals data={data} />
+      <DebtList data={data} today={today} onOpen={(id, view) => setOpen({ what: 'debt', id, view })} />
+      <div className="section"><Button variant="ghost" wide onClick={() => setOpen({ what: 'add' })}>Add a debt or savings goal</Button></div>
       {data.logs.length === 0 && (
         <p className="section small quiet">Saved on this device only. Add this app to your home screen to find it again.</p>
+      )}
+
+      {open?.what === 'amount' && <LogForm kind={open.kind} data={data} day={open.on ?? today} onSave={(amount) => log(open.kind, open.on, amount)} onClose={close} />}
+      {open?.what === 'day' && <DayLogs day={open.on} onPick={(kind) => void pick(kind, open.on === today ? undefined : open.on)} onClose={close} />}
+      {open?.what === 'debt' && <DebtHistory debtId={open.id} view={open.view} onClose={close} onRemoved={() => { setRemovedDebt(open.id); close(); }} />}
+      {open?.what === 'add' && <AddDialog kind={open.kind} onClose={close} />}
+      {open?.what === 'no-goal' && (
+        <Dialog open title="Saved something" onClose={close}>
+          <div className="stack">
+            <p>Add what you are saving for, then log it there.</p>
+            <Button wide onClick={() => setOpen({ what: 'add', kind: 'goal' })}>Add a savings goal</Button>
+          </div>
+        </Dialog>
+      )}
+      {open?.what === 'logged' && (
+        <LoggedScreen
+          log={open.log}
+          onClose={close}
+          onUndo={async () => {
+            const ok = await change((d) => removeLog(d, open.log.id));
+            if (ok) close();
+            return ok;
+          }}
+        />
       )}
     </>
   );

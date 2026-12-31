@@ -1,4 +1,4 @@
-import { clearedTotal, daysLogged, goalSaved, leftOver, owedTotal } from '@/domain/totals';
+import { clearedTotal, daysLogged, goalSaved, leftOver, owedTotal, staleDebts } from '@/domain/totals';
 import { appDataSchema } from '@/domain/types';
 import { sampleData } from './sample';
 
@@ -16,5 +16,6 @@ test.each(['2026-12-01', '2026-12-02', '2026-12-31', '2027-02-10'])('on %s the f
   expect(clearedTotal(d)).toBe(270000);
   expect(goalSaved(d, 'rainy')).toBe(64000);
   expect(d.logs.every((l) => l.on < today)).toBe(true);
+  expect(staleDebts(d, today)).toEqual([]);
   expect(appDataSchema.safeParse(d).success).toBe(true);
 });

@@ -1,23 +1,16 @@
 'use client';
 
-import { useEffect, useId, useRef } from 'react';
+import { useId } from 'react';
 import { Button } from './Button';
 import styles from './Dialog.module.css';
+import { useModal } from './useModal';
 
 type Props = { open: boolean; title: string; onClose: () => void; children: React.ReactNode };
 
 /** A modal sheet. The browser traps focus and gives it back on closing. */
 export function Dialog({ open, title, onClose, children }: Props) {
-  const ref = useRef<HTMLDialogElement>(null);
+  const ref = useModal(open);
   const titleId = useId();
-
-  useEffect(() => {
-    const dialog = ref.current;
-    if (!dialog || !open) return;
-    if (!dialog.open) dialog.showModal();
-    return () => { if (dialog.open) dialog.close(); };
-  }, [open]);
-
   if (!open) return null;
   return (
     <dialog ref={ref} className={styles.sheet} aria-labelledby={titleId} onCancel={(e) => { e.preventDefault(); onClose(); }}>

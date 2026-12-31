@@ -17,7 +17,8 @@ export function useSaveForm() {
     setFailed(false);
     const first = Object.keys(result.errors).find((k) => result.errors[k]);
     if (first) {
-      const field = form.elements.namedItem(first);
+      const found = form.elements.namedItem(first);
+      const field = found instanceof RadioNodeList ? found[0] : found;
       if (field instanceof HTMLElement) field.focus();
       return;
     }

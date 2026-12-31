@@ -9,7 +9,7 @@ export function SampleBanner() {
   if (space !== 'sample' || status !== 'ready') return null;
   return (
     <aside aria-label="Sample data" className={styles.banner}>
-      <p>This is made-up sample data.</p>
+      <p>Made-up numbers</p>
       <Button variant="text" onClick={() => void leaveSample()}>Leave sample data</Button>
     </aside>
   );

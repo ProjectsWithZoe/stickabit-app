@@ -1,6 +1,7 @@
 import * as act from './actions';
 import { oneDebt, twoDebts } from './fixtures';
 import * as t from './totals';
+import { paymentCounts } from './totals';
 import { emptyData } from './types';
 
 const today = '2026-12-24';
@@ -57,3 +58,9 @@ test('a debt asks for a check 30 days after its last update', () => {
   expect(t.staleDebts(d, '2026-12-31')).toHaveLength(1);
 });
 test('a cleared debt is never asked about', () => expect(t.staleDebts(oneDebt(100000, 0), '2027-06-01')).toHaveLength(0));
+
+test('a payment only counts when it is after the last known balance', () => {
+  const data = twoDebts();
+  expect(paymentCounts(data, { debtId: 'card', on: '2026-12-24', at: 5 })).toBe(true);
+  expect(paymentCounts(data, { debtId: 'card', on: '2026-11-30', at: 5 })).toBe(false);
+});
