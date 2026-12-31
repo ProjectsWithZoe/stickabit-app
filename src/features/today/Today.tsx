@@ -1,11 +1,13 @@
 'use client';
 
+import Link from 'next/link';
 import { useRef, useState } from 'react';
 import { useAppData } from '@/data/useAppData';
 import { addLog, newId, removeLog, restoreDebt, tickStep } from '@/domain/actions';
 import { monthName } from '@/domain/days';
 import { activeDebts, activeGoals } from '@/domain/totals';
 import type { DayKey, Log } from '@/domain/types';
+import { BackupReminder } from '@/features/settings/BackupReminder';
 import { AddDialog } from '@/features/welcome/AddDialog';
 import { Button } from '@/ui/Button';
 import { Dialog } from '@/ui/Dialog';
@@ -102,12 +104,15 @@ export function Today() {
         <Notice text={`${data.debts.find((d) => d.id === removedDebt)?.name} is removed.`} onUndo={() => void putDebtBack(removedDebt)} />
       )}
 
+      <BackupReminder />
       <Totals data={data} />
       <DebtList data={data} today={today} onOpen={(id, view) => setOpen({ what: 'debt', id, view })} />
       <div className="section"><Button variant="ghost" wide onClick={() => setOpen({ what: 'add' })}>Add a debt or savings goal</Button></div>
       {data.logs.length === 0 && (
         <p className="section small quiet">Saved on this device only. Add this app to your home screen to find it again.</p>
       )}
+
+      <p className="section"><Link href="/settings" className={styles.settings}>Settings and backups</Link></p>
 
       {open?.what === 'amount' && <LogForm kind={open.kind} data={data} day={open.on ?? today} onSave={(amount) => log(open.kind, open.on, amount)} onClose={close} />}
       {open?.what === 'day' && <DayLogs day={open.on} onPick={(kind) => void pick(kind, open.on === today ? undefined : open.on)} onClose={close} />}

@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
-import { ScreenHeader } from '@/ui/ScreenHeader';
+import { HelpScreen } from '@/features/help/HelpScreen';
 
 export const metadata: Metadata = { title: 'Help' };
 
 export default function Page() {
-  return <ScreenHeader title="Help" />;
+  return <HelpScreen />;
 }

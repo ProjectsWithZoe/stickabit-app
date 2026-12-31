@@ -1,0 +1,9 @@
+.part { padding: 28px var(--gutter) 0; display: flex; flex-direction: column; gap: 18px; }
+.part h2 { font-size: 25px; }
+.contact h3 { font-size: 22px; }
+.contact p { margin-top: 6px; }
+.call { display: inline-flex; align-items: center; min-height: 52px; margin-top: 12px; padding: 0 20px; border-radius: 26px; background: var(--ink); color: var(--white); font-weight: 800; font-size: 19px; text-decoration: none; }
+.site { display: flex; align-items: center; min-height: 44px; font-weight: 700; }
+.danger a { font-weight: 800; }
+.links { display: flex; flex-direction: column; padding: 28px var(--gutter) 0; }
+.links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }

@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
-import { ScreenHeader } from '@/ui/ScreenHeader';
+import { Settings } from '@/features/settings/Settings';
 
 export const metadata: Metadata = { title: 'Settings' };
 
 export default function Page() {
-  return <ScreenHeader title="Settings" />;
+  return <Settings />;
 }
