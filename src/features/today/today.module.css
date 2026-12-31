@@ -49,3 +49,4 @@ button.day:hover { background: var(--paper2); }
 .loggedActions { margin-top: auto; padding: 24px 25px 14px; display: flex; flex-direction: column; gap: 8px; }
 @keyframes stick { from { transform: scale(1.25) rotate(8deg); opacity: 0; } }
 .settings { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+@media (max-width: 340px) { .choices { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 8px; } }

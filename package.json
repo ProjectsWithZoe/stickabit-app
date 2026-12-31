@@ -2,14 +2,16 @@
   "name": "sticker-sheet",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "engines": {
     "node": ">=22.22.2"
   },
   "scripts": {
     "dev": "next dev",
     "dev:drafts": "SHOW_DRAFTS=1 next dev",
-    "build": "next build",
-    "build:drafts": "SHOW_DRAFTS=1 next build",
+    "build": "next build && node scripts/make-sw.mjs",
+    "build:drafts": "SHOW_DRAFTS=1 npm run build",
+    "start": "node scripts/serve-out.mjs",
     "test": "vitest run",
     "e2e": "playwright test",
     "typecheck": "next typegen && tsc --noEmit",

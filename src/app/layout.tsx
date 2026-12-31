@@ -6,6 +6,7 @@ import { APP_DESCRIPTION, APP_NAME } from '@/config';
 import { AppDataProvider } from '@/data/useAppData';
 import { SampleBanner } from '@/features/welcome/SampleBanner';
 import { Nav } from '@/ui/Nav';
+import { Offline } from '@/ui/Offline';
 
 export const metadata: Metadata = {
   title: { default: APP_NAME, template: `%s | ${APP_NAME}` },
@@ -26,6 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <main id="main">{children}</main>
           </AppDataProvider>
           <Nav />
+          <Offline />
         </div>
       </body>
     </html>
