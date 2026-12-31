@@ -33,16 +33,16 @@ test('saving a backup first says who can read it', async () => {
   await waitFor(() => expect(downloaded).toBeDefined());
   expect(fileName).toBe('stickabit-backup-2026-12-24.json');
   expect(JSON.parse(await downloaded!.text())).toMatchObject({ version: 1, debts: [{ name: 'Credit card' }, { name: 'Loan' }] });
-  expect((await loadData('real')).lastBackupOn).toBe('2026-12-24');
+  expect((await loadData()).lastBackupOn).toBe('2026-12-24');
 });
 
 test('restoring asks first, then replaces everything', async () => {
   await renderWith(<Settings />, twoDebts());
   await upload(makeBackup(oneDebt(5000, 4000)));
   expect(await screen.findByRole('dialog', { name: 'Replace what is here?' })).toHaveTextContent('1 debt, 0 savings goals and 0 logs');
-  expect((await loadData('real')).debts).toHaveLength(2);
+  expect((await loadData()).debts).toHaveLength(2);
   await tap('Yes, replace it');
-  await waitFor(async () => expect((await loadData('real')).debts).toHaveLength(1));
+  await waitFor(async () => expect((await loadData()).debts).toHaveLength(1));
   expect(await screen.findByRole('status')).toHaveTextContent('Your backup is restored.');
 });
 
@@ -50,22 +50,22 @@ test('a backup file saved under the first app name still restores', async () => 
   await renderWith(<Settings />, twoDebts());
   await upload(makeBackup(oneDebt(5000, 4000)), 'sticker-sheet-backup-2026-12-20.json');
   await userEvent.click(await screen.findByRole('button', { name: 'Yes, replace it' }));
-  await waitFor(async () => expect((await loadData('real')).debts).toHaveLength(1));
+  await waitFor(async () => expect((await loadData()).debts).toHaveLength(1));
 });
 
 test('a damaged file changes nothing', async () => {
   await renderWith(<Settings />, twoDebts());
   await upload('{"version":1,"debts":[');
   expect(await screen.findByRole('alert')).toHaveTextContent('That file could not be read, so nothing has changed.');
-  expect((await loadData('real')).debts).toHaveLength(2);
+  expect((await loadData()).debts).toHaveLength(2);
 });
 
 test('deleting everything asks first', async () => {
   await renderWith(<Settings />, twoDebts());
   await userEvent.click(await screen.findByRole('button', { name: 'Delete everything' }));
-  expect((await loadData('real')).debts).toHaveLength(2);
+  expect((await loadData()).debts).toHaveLength(2);
   await tap('Yes, delete everything');
-  await waitFor(async () => expect(await loadData('real')).toEqual(emptyData()));
+  await waitFor(async () => expect(await loadData()).toEqual(emptyData()));
 });
 
 test('a failed delete says so', async () => {

@@ -28,7 +28,7 @@ const count = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? on
 type Open = { what: 'backup' } | { what: 'restore'; data: AppData } | { what: 'delete' };
 
 export function Settings() {
-  const { status, space, data, today, change, replace } = useAppData();
+  const { status, data, today, change, replace } = useAppData();
   const [open, setOpen] = useState<Open | null>(null);
   const [failed, setFailed] = useState(false);
   const [badFile, setBadFile] = useState(false);
@@ -36,9 +36,6 @@ export function Settings() {
 
   if (status === 'loading') return <ScreenHeader title="Settings" />;
   if (status === 'unavailable') return <StorageBlocked title="Settings" />;
-  if (space === 'sample') {
-    return <ScreenHeader title="Settings"><p>You are looking at sample data. Leave it to back up or delete your own.</p></ScreenHeader>;
-  }
 
   const show = (next: Open) => { setOpen(next); setFailed(false); setBadFile(false); setDone(''); };
   const finish = (ok: boolean, words: string) => {

@@ -4,7 +4,6 @@ import { loadData } from '@/data/store';
 import { clearedTotal } from '@/domain/totals';
 import { blockSaving, renderWith, setToday } from '../../../test/render';
 import { Home } from './Home';
-import { SampleBanner } from './SampleBanner';
 
 beforeEach(() => setToday(2026, 12, 24));
 afterEach(() => { vi.useRealTimers(); vi.restoreAllMocks(); });
@@ -17,10 +16,10 @@ const openDebtForm = async () => {
 const type = (label: RegExp, text: string) => userEvent.type(screen.getByLabelText(label), text);
 const save = () => userEvent.click(screen.getByRole('button', { name: 'Save' }));
 
-test('a new visitor sees two ways to start', async () => {
+test('a new visitor sees one way to start, with no sample data', async () => {
   await renderWith(<Home />);
   expect(await screen.findByRole('button', { name: 'Add a debt or savings goal' })).toBeVisible();
-  expect(screen.getByRole('button', { name: 'Try with sample data' })).toBeVisible();
+  expect(screen.queryByText(/sample/i)).toBeNull();
 });
 
 test('a debt needs a name and what is owed now', async () => {
@@ -29,7 +28,7 @@ test('a debt needs a name and what is owed now', async () => {
   expect(screen.getByText('Give it a name you will recognise.')).toBeVisible();
   expect(screen.getByText('Type an amount.')).toBeVisible();
   expect(screen.getByLabelText(/name/i)).toHaveFocus();
-  expect((await loadData('real')).debts).toHaveLength(0);
+  expect((await loadData()).debts).toHaveLength(0);
 });
 
 test('without an earlier amount, progress starts from today', async () => {
@@ -37,7 +36,7 @@ test('without an earlier amount, progress starts from today', async () => {
   await type(/name/i, 'Credit card');
   await type(/owe now/i, '900');
   await save();
-  await waitFor(async () => expect((await loadData('real')).debts[0]).toMatchObject({ name: 'Credit card', owedPence: 90000, startPence: 90000 }));
+  await waitFor(async () => expect((await loadData()).debts[0]).toMatchObject({ name: 'Credit card', owedPence: 90000, startPence: 90000 }));
 });
 
 test('an earlier amount counts what was already paid', async () => {
@@ -46,7 +45,7 @@ test('an earlier amount counts what was already paid', async () => {
   await type(/owe now/i, '900');
   await type(/when you started/i, '£2,400');
   await save();
-  await waitFor(async () => expect(clearedTotal(await loadData('real'))).toBe(150000));
+  await waitFor(async () => expect(clearedTotal(await loadData())).toBe(150000));
 });
 
 test('an earlier amount below today’s is accepted without a warning', async () => {
@@ -55,7 +54,7 @@ test('an earlier amount below today’s is accepted without a warning', async ()
   await type(/owe now/i, '900');
   await type(/when you started/i, '800');
   await save();
-  await waitFor(async () => expect(clearedTotal(await loadData('real'))).toBe(-10000));
+  await waitFor(async () => expect(clearedTotal(await loadData())).toBe(-10000));
 });
 
 test('an amount that makes no sense is explained', async () => {
@@ -74,7 +73,7 @@ test('a savings goal can be the first thing added', async () => {
   await type(/name/i, 'Rainy day');
   await type(/aiming for/i, '1000');
   await save();
-  await waitFor(async () => expect((await loadData('real')).goals[0]).toMatchObject({ targetPence: 100000, startSavedPence: 0 }));
+  await waitFor(async () => expect((await loadData()).goals[0]).toMatchObject({ targetPence: 100000, startSavedPence: 0 }));
 });
 
 test('after saving, Today opens and says where the data lives', async () => {
@@ -94,12 +93,4 @@ test('a failed save keeps what was typed', async () => {
   await save();
   expect(await screen.findByRole('alert')).toHaveTextContent('That did not save. Your browser may be blocking storage.');
   expect(screen.getByLabelText(/name/i)).toHaveValue('Credit card');
-});
-
-test('sample data can be tried and left', async () => {
-  await renderWith(<><SampleBanner /><Home /></>);
-  await userEvent.click(await screen.findByRole('button', { name: 'Try with sample data' }));
-  await userEvent.click(await screen.findByRole('button', { name: 'Leave sample data' }));
-  expect(await screen.findByRole('button', { name: 'Try with sample data' })).toBeVisible();
-  expect(screen.queryByRole('button', { name: 'Leave sample data' })).toBeNull();
 });

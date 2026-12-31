@@ -21,6 +21,7 @@
   "dependencies": {
     "@fontsource-variable/sofia-sans": "^6.0.1",
     "@fontsource/bowlby-one-sc": "^6.0.1",
+    "@vercel/analytics": "^2.0.1",
     "idb": "^8.0.4",
     "next": "^16.5.3",
     "react": "^19.3.1",

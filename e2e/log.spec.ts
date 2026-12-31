@@ -1,10 +1,9 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
+import { seed } from './seed';
 
-test('with sample data, a payment moves the total and focus comes back', async ({ page }) => {
-  await page.goto('/');
-  await page.getByRole('button', { name: 'Try with sample data' }).click();
-  await expect(page.getByText('£2,700', { exact: true })).toBeVisible();
+test('with saved data, a payment moves the total and focus comes back', async ({ page }) => {
+  await seed(page);
   expect((await new AxeBuilder({ page }).analyze()).violations.map((v) => v.id)).toEqual([]);
   await page.getByRole('button', { name: 'Paid some debt', exact: true }).click();
   await page.getByRole('radio', { name: /Credit card/ }).check();

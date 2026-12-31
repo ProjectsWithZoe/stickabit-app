@@ -23,7 +23,11 @@ test('after one visit, every screen and an opened story work offline, and a log 
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
     expect(new URL(page.url()).pathname).toBe(path);
   }
-  await page.getByRole('button', { name: 'Try with sample data' }).click();
+  await page.getByRole('button', { name: 'Add a debt or savings goal' }).click();
+  await page.getByRole('button', { name: 'A debt', exact: true }).click();
+  await page.getByLabel('Name').fill('Card');
+  await page.getByLabel('What do you owe now?').fill('500');
+  await page.getByRole('button', { name: 'Save', exact: true }).click();
   await page.getByRole('link', { name: 'Stories' }).click();
   await expect(page.getByRole('heading', { name: 'People like me' })).toBeVisible();
   await page.getByRole('link', { name: 'Today', exact: true }).click();

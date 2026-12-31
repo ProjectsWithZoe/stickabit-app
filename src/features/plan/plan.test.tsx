@@ -1,8 +1,7 @@
 import { screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { sampleData } from '@/data/sample';
 import { loadData } from '@/data/store';
-import { twoDebts } from '@/domain/fixtures';
+import { plannedData, twoDebts } from '@/domain/fixtures';
 import { goalSaved, owedTotal } from '@/domain/totals';
 import { emptyData, type AppData } from '@/domain/types';
 import { blockSaving, renderWith, setToday } from '../../../test/render';
@@ -11,7 +10,7 @@ import { PlanScreen } from './PlanScreen';
 beforeEach(() => setToday(2026, 12, 24));
 afterEach(() => { vi.useRealTimers(); vi.restoreAllMocks(); });
 
-const planned = () => sampleData('2026-12-24');
+const planned = () => plannedData('2026-12-24');
 const show = async (data: AppData) => {
   await renderWith(<PlanScreen />, data);
   await screen.findByText(/This tab is optional/);
@@ -22,7 +21,7 @@ const fill = async (label: string | RegExp, text: string) => {
   await userEvent.clear(box);
   await userEvent.type(box, text);
 };
-const saved = () => loadData('real');
+const saved = () => loadData();
 
 test('shows what is left over and where the rest goes', async () => {
   await show(planned());

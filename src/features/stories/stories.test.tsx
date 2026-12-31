@@ -155,10 +155,10 @@ test('a chosen step waits on Today and ticking it counts as a log', async () => 
   await tap('Open a letter');
   expect(await screen.findByRole('status')).toHaveTextContent('Open a letter is waiting on Today.');
   unmount();
-  await renderWith(<Home />, await loadData('real'));
+  await renderWith(<Home />, await loadData());
   await userEvent.click(await screen.findByRole('checkbox', { name: 'Open a letter' }));
   expect(await screen.findByRole('dialog', { name: 'Small step done.' })).toBeVisible();
-  expect((await loadData('real')).logs).toMatchObject([{ kind: 'step', on: '2026-12-24' }]);
+  expect((await loadData()).logs).toMatchObject([{ kind: 'step', on: '2026-12-24' }]);
   await tap('Undo');
   expect(await screen.findByRole('checkbox', { name: 'Open a letter' })).not.toBeChecked();
 });

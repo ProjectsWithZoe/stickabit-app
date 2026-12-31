@@ -1,10 +1,10 @@
+import { Analytics } from '@vercel/analytics/next';
 import type { Metadata, Viewport } from 'next';
 import '@fontsource/bowlby-one-sc/latin-400.css';
 import '@fontsource-variable/sofia-sans/wght.css';
 import './globals.css';
 import { APP_DESCRIPTION, APP_NAME } from '@/config';
 import { AppDataProvider } from '@/data/useAppData';
-import { SampleBanner } from '@/features/welcome/SampleBanner';
 import { Nav } from '@/ui/Nav';
 import { Offline } from '@/ui/Offline';
 
@@ -23,12 +23,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a href="#main" className="skip">Skip to content</a>
         <div className="shell">
           <AppDataProvider>
-            <SampleBanner />
             <main id="main">{children}</main>
           </AppDataProvider>
           <Nav />
           <Offline />
         </div>
+        {/* Counts page visits on Vercel. Left out of dev, where it would load a script from another site. */}
+        {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
   );

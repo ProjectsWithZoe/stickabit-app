@@ -8,7 +8,7 @@ A static Next.js site (`output: 'export'`, no server) for people in the UK payin
 
 ## Rules that must hold
 
-- Personal data never leaves the browser. No analytics, and no requests to other sites at runtime.
+- Personal data never leaves the browser. No requests to other sites at runtime. The one exception to "no analytics" is Vercel Web Analytics, added at Zoe's request on 31 Dec 2026. It counts page visits from the site's own address (`/_vercel/insights`), runs only in production builds, and must never be sent amounts, names or anything typed in. The Privacy page says what it records.
 - Never recommend a debt option, say which debt to pay first, or match a story to someone's own debts. This keeps the app clear of regulated debt advice.
 - No streaks, no mention of missed days, no blame, no red warnings.
 - A Help link is on every screen, closing screens included.
@@ -20,7 +20,8 @@ A static Next.js site (`output: 'export'`, no server) for people in the UK payin
 ## Layout
 
 - `src/domain`: pure rules. No React, no storage.
-- `src/data`: saving on the device. The database and channel are still called `sticker-sheet`, the app's first name. Do not rename them, or saved data is lost.
+- `src/data`: saving on the device. The database and channel are still called `sticker-sheet`, the app's first name, and everything is saved under the key `real`. Do not rename them, or saved data is lost. There is no sample data (removed on 31 Dec 2026). An old `sample` record from an earlier version is deleted when data is replaced or deleted.
+- `src/domain/fixtures.ts`: made-up data for tests only. `e2e/seed.ts` puts it in the browser for the e2e tests.
 - `src/ui`: shared pieces in the sticker look, each with a CSS module. Colours come from the tokens in `src/app/globals.css`.
 - `src/features`: one folder per screen. `src/app` holds thin routes.
 - `content/stories`: story files, one per story, all with the same sections. `README.md` there explains each one, and `content/story-template.json` is a blank to copy. `scripts/story-rules.mjs` holds the checks. Only `"status": "ready"` ones are built, and a build with none stops. Never mark one ready, or set `adviserChecked`, unless a person says it has been checked. Zoe approved all 258 on 31 Dec 2026. That was not an adviser check, so `adviserChecked` is false on every one. 237 are ready, and the README lists the 21 still waiting for a source. A source for another country, or for one US state, says so in its title. `lastChecked` is the day a story was approved and its sources read. The list shows UK stories first, then `null`, then US and other, by `order` within each. The order is the same for everyone and never uses their own numbers.

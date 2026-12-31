@@ -11,9 +11,9 @@ const KEY = 'backup-not-today';
 const dismissedOn = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
 
 export function BackupReminder() {
-  const { data, space, today } = useAppData();
+  const { data, today } = useAppData();
   const [dismissed, setDismissed] = useState(dismissedOn);
-  if (space !== 'real' || dismissed === today || !backupDue(data, today)) return null;
+  if (dismissed === today || !backupDue(data, today)) return null;
   const notToday = () => {
     try { localStorage.setItem(KEY, today); } catch { /* it will ask again next time */ }
     setDismissed(today);

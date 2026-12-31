@@ -12,7 +12,9 @@ export default function Page() {
         <h2>What is saved</h2>
         <p>Your debts, savings, plan and stickers are saved in this browser, on this device. They are never sent to us or anyone else. Stories you open are kept here too, so you can read them again with no connection.</p>
         <h2>What we don’t do</h2>
-        <p>There are no accounts, no adverts and no tracking. We don’t connect to your bank.</p>
+        <p>There are no accounts and no adverts. We don’t connect to your bank.</p>
+        <h2>Counting visits</h2>
+        <p>We use Vercel Web Analytics to count visits. It records which pages are opened, the site you came from, your country, and the kind of device and browser. It uses no cookies, does not follow you to other sites, and never sees your debts, savings, plan or stickers.</p>
         <h2>What the host may see</h2>
         <p>Like any website, the company that hosts this one may keep standard visit records, such as the time of a visit, which pages were opened and the internet address it came from. Those records never include what you type here.</p>
         <h2>Shared devices</h2>

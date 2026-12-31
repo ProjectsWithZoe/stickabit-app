@@ -2,18 +2,14 @@
 
 import { useState } from 'react';
 import { APP_NAME } from '@/config';
-import { useAppData } from '@/data/useAppData';
 import { Button } from '@/ui/Button';
-import { SaveProblem } from '@/ui/Field';
 import { HelpLink } from '@/ui/ScreenHeader';
 import { Sticker } from '@/ui/Sticker';
 import { AddDialog } from './AddDialog';
 import styles from './welcome.module.css';
 
 export function Welcome() {
-  const { enterSample } = useAppData();
   const [adding, setAdding] = useState(false);
-  const [failed, setFailed] = useState(false);
   return (
     <>
       <div className={styles.top}>
@@ -36,8 +32,6 @@ export function Welcome() {
       </div>
       <div className={styles.actions}>
         <Button wide onClick={() => setAdding(true)}>Add a debt or savings goal</Button>
-        <Button variant="ghost" wide onClick={async () => setFailed(!(await enterSample()))}>Try with sample data</Button>
-        {failed && <SaveProblem />}
         <p className="small quiet">Free, with no account. What you type stays on this device.</p>
       </div>
       {adding && <AddDialog onClose={() => setAdding(false)} />}

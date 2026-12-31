@@ -5,9 +5,8 @@ import type { AppData } from '@/domain/types';
 
 /** Renders with saved data already in the browser. */
 export async function renderWith(ui: React.ReactNode, data?: AppData) {
-  sessionStorage.clear();
-  await clearData('real');
-  if (data) await replaceData('real', data);
+  await clearData();
+  if (data) await replaceData(data);
   return render(<AppDataProvider>{ui}</AppDataProvider>);
 }
 

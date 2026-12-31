@@ -29,11 +29,11 @@ The look is Design 5, The sticker sheet, which Zoe chose from [Debt and savings 
 
 ### First visit
 
-1. One sentence on what the app does, with two buttons: **Add a debt or savings goal** and **Try with sample data**.
+1. One sentence on what the app does, with one button: **Add a debt or savings goal**.
 2. Adding a debt asks for a name and what is owed now. What they owed when they started paying is optional, so earlier progress can count.
 3. Today opens straight away with their progress. A short note says the data stays on this device and suggests adding the app to the home screen.
 
-Sample data is kept apart from real data. A banner shows it is on, with a button to leave.
+There is no sample data. It was removed on 31 Dec 2026 at Zoe's request.
 
 ### Today
 

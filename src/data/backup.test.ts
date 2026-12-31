@@ -1,9 +1,9 @@
 import { addLog } from '@/domain/actions';
 import { emptyData, type AppData } from '@/domain/types';
 import { backupDue, makeBackup, readBackup } from './backup';
-import { sampleData } from './sample';
+import { plannedData } from '@/domain/fixtures';
 
-const data = sampleData('2026-12-24');
+const data = plannedData('2026-12-24');
 const logged = (on: string, lastBackupOn: string | null): AppData => ({ ...addLog(emptyData(), { kind: 'hard', on, at: 1 }, on), lastBackupOn });
 
 test('a backup restores to the same data', async () => {
