@@ -13,6 +13,6 @@ next-env.d.ts
 .env*
 
 # research only: contains other people's posts and usernames
-r-*-posts-only-*.md
+r-*-posts-only-*
 
 .superpowers/
