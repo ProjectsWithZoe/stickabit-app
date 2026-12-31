@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { useState } from 'react';
 import { makeBackup, readBackup } from '@/data/backup';
+import { forgetStories } from '@/data/savedStories';
 import { useAppData } from '@/data/useAppData';
 import { activeDebts, activeGoals } from '@/domain/totals';
 import { emptyData, type AppData, type DayKey } from '@/domain/types';
@@ -50,6 +51,10 @@ export function Settings() {
     const next = { ...data, lastBackupOn: today };
     download(next, today);
     finish(await change((d, now) => ({ ...d, lastBackupOn: now.today })), 'Your backup is in your downloads.');
+  };
+  const remove = async () => {
+    const ok = await replace(emptyData()) && await forgetStories();
+    finish(ok, 'Everything is deleted from this device.');
   };
   const choose = async (input: HTMLInputElement) => {
     const file = input.files?.[0];
@@ -109,7 +114,7 @@ export function Settings() {
           <div className="stack">
             <p>This cannot be undone. Save a backup first if you might want it later.</p>
             {failed && <SaveProblem />}
-            <Button variant="ink" wide onClick={async () => finish(await replace(emptyData()), 'Everything is deleted from this device.')}>Yes, delete everything</Button>
+            <Button variant="ink" wide onClick={remove}>Yes, delete everything</Button>
             <Button variant="ghost" wide onClick={() => setOpen(null)}>Keep it</Button>
           </div>
         </Dialog>

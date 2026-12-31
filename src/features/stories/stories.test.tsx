@@ -7,6 +7,7 @@ import { twoDebts } from '@/domain/fixtures';
 import { emptyData } from '@/domain/types';
 import { blockSaving, renderWith, setToday } from '../../../test/render';
 import { Home } from '../welcome/Home';
+import { toListItem } from './listItem';
 import { StoryList } from './StoryList';
 import { StoryPage } from './StoryPage';
 
@@ -22,7 +23,7 @@ const story = (patch: Partial<Story> = {}): Story => ({
 const tap = (name: string | RegExp) => userEvent.click(screen.getByRole('button', { name }));
 
 test('filters keep the order', async () => {
-  await renderWith(<StoryList stories={[story(), story({ slug: 'b', question: 'Two?', topics: ['behind'] }), story({ slug: 'c', question: 'Three?', topics: ['spending', 'saving'] })]} />);
+  await renderWith(<StoryList stories={[story(), story({ slug: 'b', question: 'Two?', topics: ['behind'] }), story({ slug: 'c', question: 'Three?', topics: ['spending', 'saving'] })].map(toListItem)} />);
   await tap('Saving');
   expect(screen.getAllByRole('heading', { level: 2 }).map((h) => h.textContent)).toEqual(['One?', 'Three?']);
   expect(screen.getByRole('button', { name: 'Saving' })).toHaveAttribute('aria-pressed', 'true');
@@ -57,7 +58,7 @@ test('each page says where the story came from', async () => {
 });
 
 test('the list does not call every story made up', async () => {
-  await renderWith(<StoryList stories={[story()]} />);
+  await renderWith(<StoryList stories={[toListItem(story())]} />);
   expect(screen.getByText(/Some are made-up examples and some are based on posts people shared online/)).toBeVisible();
 });
 

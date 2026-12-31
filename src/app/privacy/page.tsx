@@ -10,7 +10,7 @@ export default function Page() {
       <ScreenHeader title="Privacy"><p>The short version: what you type stays with you.</p></ScreenHeader>
       <div className="section stack">
         <h2>What is saved</h2>
-        <p>Your debts, savings, plan and stickers are saved in this browser, on this device. They are never sent to us or anyone else.</p>
+        <p>Your debts, savings, plan and stickers are saved in this browser, on this device. They are never sent to us or anyone else. Stories you open are kept here too, so you can read them again with no connection.</p>
         <h2>What we don’t do</h2>
         <p>There are no accounts, no adverts and no tracking. We don’t connect to your bank.</p>
         <h2>What the host may see</h2>

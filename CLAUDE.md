@@ -24,7 +24,7 @@ A static Next.js site (`output: 'export'`, no server) for people in the UK payin
 - `src/ui`: shared pieces in the sticker look, each with a CSS module. Colours come from the tokens in `src/app/globals.css`.
 - `src/features`: one folder per screen. `src/app` holds thin routes.
 - `content/stories`: story files, one per story, all with the same sections. `README.md` there explains each one, and `content/story-template.json` is a blank to copy. `scripts/story-rules.mjs` holds the checks. Only `"status": "ready"` ones are built, and a build with none stops. Never mark one ready, or set `adviserChecked`, unless a person says it has been checked. `lastChecked` is the day they checked it.
-- `scripts/make-sw.mjs`: runs after each build and writes `out/sw.js` from `sw.template.js`, so the site opens offline. A new version takes over once the old one is closed.
+- `scripts/make-sw.mjs`: runs after each build and writes `out/sw.js` from `sw.template.js`, so the site opens offline. A first visit saves the main screens and the story list, not the stories. Each story is saved when it is opened, and "Delete everything" in Settings removes the saved ones. A new version takes over once the old one is closed.
 - `src/config.ts`: app name and help contacts, with the date the numbers were read.
 
 ## Commands

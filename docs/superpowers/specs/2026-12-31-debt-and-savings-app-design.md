@@ -191,7 +191,7 @@ Zoe chose the web app that saves on the phone.
 
 - Next.js and TypeScript, published as a static site with no server or database.
 - Saved in the browser’s built-in database, with a version number so later updates can carry old data forward.
-- Installable to the home screen, and usable offline after the first visit.
+- Installable to the home screen, and usable offline after the first visit. A story opens offline once it has been opened with a connection.
 - Stories are files in the project. Only those marked ready are included when the app is built.
 - Designed for phones first, and usable on a computer.
 - Text contrast of at least 4.5:1, touch targets of about 44 pixels, full keyboard use, and never colour alone to show meaning.

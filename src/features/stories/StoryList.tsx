@@ -2,9 +2,10 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
-import type { Story, Topic } from '@/content/schema';
+import type { Topic } from '@/content/schema';
 import { Card, type Tone } from '@/ui/Card';
 import { ScreenHeader } from '@/ui/ScreenHeader';
+import type { ListItem } from './listItem';
 import styles from './stories.module.css';
 
 const FILTERS: { id: Topic | 'all'; label: string }[] = [
@@ -18,7 +19,7 @@ const FILTERS: { id: Topic | 'all'; label: string }[] = [
 const TONES: Tone[] = ['pink', 'white', 'lime', 'white', 'sky', 'white'];
 const TILTS = [-1.2, 1, -0.8, 1.2, -1, 0.8];
 
-export function StoryList({ stories }: { stories: Story[] }) {
+export function StoryList({ stories }: { stories: ListItem[] }) {
   const [topic, setTopic] = useState<Topic | 'all'>('all');
   const shown = stories.filter((s) => topic === 'all' || s.topics.includes(topic));
   return (
@@ -38,7 +39,7 @@ export function StoryList({ stories }: { stories: Story[] }) {
             <Card key={s.slug} as="li" tone={TONES[i % TONES.length]!} tilt={TILTS[i % TILTS.length]} className={i === 0 ? styles.first : ''}>
               <Link href={`/stories/${s.slug}`} className={styles.link}>
                 <h2>{s.question}</h2>
-                <ul className={styles.chips}>{s.options.map((o) => <li key={o.name}>{o.name}</li>)}</ul>
+                <ul className={styles.chips}>{s.options.map((o) => <li key={o}>{o}</li>)}</ul>
               </Link>
             </Card>
           );
