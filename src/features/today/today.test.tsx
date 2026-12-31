@@ -47,9 +47,13 @@ test.each([['Skipped a spend', 'skip'], ['Just a hard day', 'hard']])('%s logs i
   expect((await saved()).logs).toMatchObject([{ kind, on: '2026-12-24' }]);
 });
 
-test('two quick taps log once', async () => {
+test('quick taps log once, however they fall', { repeats: 5 }, async () => {
   await show();
-  await userEvent.dblClick(screen.getByRole('button', { name: 'Skipped a spend' }));
+  const button = screen.getByRole('button', { name: 'Skipped a spend' });
+  for (let i = 0; i < 40; i++) {
+    button.click();
+    await new Promise((done) => setImmediate(done));
+  }
   await screen.findByRole('dialog');
   expect((await saved()).logs).toHaveLength(1);
 });

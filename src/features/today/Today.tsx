@@ -41,8 +41,9 @@ export function Today() {
   const [month, setMonth] = useState<DayKey | null>(null);
   const [removedDebt, setRemovedDebt] = useState<string | null>(null);
   const [failed, setFailed] = useState(false);
+  // Stays true from the tap until the closing screen is gone, so a second quick tap cannot log again.
   const saving = useRef(false);
-  const close = () => setOpen(null);
+  const close = () => { saving.current = false; setOpen(null); };
   const shown = month ?? today;
 
   const log = async (kind: PickKind, on?: DayKey, amount?: Amount) => {
@@ -54,8 +55,8 @@ export function Today() {
       made = { id, kind, on: on ?? now.today, at: now.at, ...amount };
       return addLog(d, made, now.today);
     });
-    saving.current = false;
     if (ok && made) setOpen({ what: 'logged', log: made });
+    else saving.current = false;
     return ok;
   };
 
@@ -72,6 +73,8 @@ export function Today() {
   };
 
   const tick = async () => {
+    if (saving.current) return;
+    saving.current = true;
     const id = newId();
     let made: Log | undefined;
     const ok = await change((d, now) => {
@@ -81,6 +84,7 @@ export function Today() {
     });
     setFailed(!ok);
     if (ok && made) setOpen({ what: 'logged', log: made });
+    else saving.current = false;
   };
 
   const putDebtBack = async (id: string) => {
