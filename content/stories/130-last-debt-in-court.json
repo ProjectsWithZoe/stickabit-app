@@ -1,0 +1,60 @@
+{
+  "slug": "last-debt-in-court",
+  "order": 130,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I repaid $50,000 after a divorce, and the last $15,000 is going to court. What now?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Divorced",
+    "work": "Two jobs",
+    "income": null,
+    "debts": [
+      {
+        "type": "Debt, court claim started",
+        "amount": 15000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Finish the last debt",
+        "amount": 15000,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The lender wants the full amount and has refused instalments. Two jobs only just cover living costs.",
+  "options": [
+    {
+      "name": "Reply to the court claim",
+      "good": "Your side is on record, and a plan could be agreed.",
+      "but": "There is a deadline and paperwork."
+    },
+    {
+      "name": "Offer a lump sum if you can raise one",
+      "good": "It may settle for less.",
+      "but": "There may be nothing to raise it from."
+    },
+    {
+      "name": "Ask a lawyer about bankruptcy",
+      "good": "You learn if it would stop the claim.",
+      "but": "There are fees, and it stays on a credit record."
+    }
+  ],
+  "ask": [
+    "What date does the court need a reply by?",
+    "What monthly amount could you show you can pay?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "loan-made-it-harder",
+  "order": 124,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "I owe 35,000 and my hours have been cut. What can ease it?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": null,
+    "work": "Employed, hours cut",
+    "income": null,
+    "debts": [
+      {
+        "type": "Debts, including a personal loan",
+        "amount": 35000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Lower the monthly payments",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A personal loan was meant to help with the other debts, but the total is higher now. Work is in its slow season.",
+  "options": [
+    {
+      "name": "Ask for lower payments until spring",
+      "good": "The bills fit the smaller pay.",
+      "but": "Interest may still build."
+    },
+    {
+      "name": "Speak to a debt adviser",
+      "good": "They can compare every route.",
+      "but": "It may mean closing cards."
+    },
+    {
+      "name": "List every payment by date",
+      "good": "You can see which weeks are tight.",
+      "but": "It does not change the total."
+    }
+  ],
+  "ask": [
+    "How many hours can you count on each week?",
+    "What does each debt cost a month?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "car-loan-before-a-mortgage",
+  "order": 122,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I have $10,000 spare before buying a home. Clear the 3% car loan or add to the deposit?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Buying a home",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Car loan",
+        "amount": 10000,
+        "ratePercent": 3,
+        "monthlyPayment": 430
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Buy a home",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The 20% deposit, buying costs and emergency fund are already covered. The car loan has two years left.",
+  "options": [
+    {
+      "name": "Clear the car loan",
+      "good": "About $430 a month is free.",
+      "but": "The money is no longer in cash."
+    },
+    {
+      "name": "Add it to the deposit",
+      "good": "The mortgage payment drops by about $85 a month.",
+      "but": "The car payment stays for two years."
+    },
+    {
+      "name": "Keep it for the new home",
+      "good": "There is cash for early repairs.",
+      "but": "Both loans stay as they are."
+    }
+  ],
+  "ask": [
+    "What might need fixing in the first year?",
+    "Would a lender look at the car payment?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

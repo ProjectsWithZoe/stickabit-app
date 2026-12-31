@@ -1,0 +1,78 @@
+{
+  "slug": "tax-debt-in-a-bankruptcy",
+  "order": 200,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I owed $28,000 in taxes and $70,000 on cards. Can bankruptcy cover tax?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit cards",
+        "amount": 70000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Federal tax",
+        "amount": 22000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "State tax",
+        "amount": 6000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Leased car mileage",
+        "amount": 5000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear cards and tax",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "In this case it covered both. There was also $5,000 owed for going over the mileage on a leased car, and an early check of income turned out to be wrong.",
+  "options": [
+    {
+      "name": "Ask a lawyer about each tax year",
+      "good": "Some tax may be covered and some not.",
+      "but": "It depends on dates and paperwork."
+    },
+    {
+      "name": "Ask the tax office for a payment plan",
+      "good": "The tax is dealt with alone.",
+      "but": "Charges may carry on."
+    },
+    {
+      "name": "Get the income check done twice",
+      "good": "A mistake is found early.",
+      "but": "It may slow things down."
+    }
+  ],
+  "ask": [
+    "Were all the tax returns sent on time?",
+    "Which years is the tax from?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

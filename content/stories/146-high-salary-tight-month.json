@@ -1,0 +1,103 @@
+{
+  "slug": "high-salary-tight-month",
+  "order": 146,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I earn $250,000 but nearly $9,000 a month is already spoken for. What could give?",
+  "topics": [
+    "paying-off",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Single, homeowner",
+    "work": "Employed",
+    "income": {
+      "amount": 11000,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [
+      {
+        "type": "Personal loan",
+        "amount": 41000,
+        "ratePercent": 14,
+        "monthlyPayment": 900
+      },
+      {
+        "type": "Personal loan",
+        "amount": 38000,
+        "ratePercent": 24,
+        "monthlyPayment": 1200
+      },
+      {
+        "type": "Car loan",
+        "amount": 30000,
+        "ratePercent": 5.6,
+        "monthlyPayment": 1000
+      },
+      {
+        "type": "Credit cards",
+        "amount": 10000,
+        "ratePercent": 23,
+        "monthlyPayment": 300
+      },
+      {
+        "type": "Student loan",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": 400
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Bring in an extra 2,000 a month",
+        "amount": 2000,
+        "by": null
+      },
+      {
+        "name": "Clear the loans",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Mortgage",
+        "monthly": 3700
+      },
+      {
+        "name": "Car insurance",
+        "monthly": 370
+      }
+    ]
+  },
+  "situation": "Take-home pay is $11,000 a month. The mortgage is $3,700 and four debts take another $3,400. Bankruptcy and settlement are not wanted.",
+  "options": [
+    {
+      "name": "Put spare cash on the 24% loan",
+      "good": "The highest-rate loan shrinks.",
+      "but": "About $2,000 a month also has to cover food."
+    },
+    {
+      "name": "Sell the car and buy cheaper",
+      "good": "Up to $1,000 a month could be freed.",
+      "but": "The sale may not clear the loan."
+    },
+    {
+      "name": "Rent out a room",
+      "good": "It adds income each month.",
+      "but": "It changes how you live at home."
+    }
+  ],
+  "ask": [
+    "What is the car worth today?",
+    "Where does the last $2,000 go?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "co-signer-went-bankrupt",
+  "order": 180,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My mum co-signed my car loan and has gone bankrupt. What happens to the loan?",
+  "topics": [
+    "family",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Full-time",
+    "income": null,
+    "debts": [
+      {
+        "type": "Car loan",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Keep the car",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Every payment has been on time since the loan began. Full-time pay covers it, and another relative has offered to help with a new loan.",
+  "options": [
+    {
+      "name": "Ask the lender what changes",
+      "good": "You hear it from them, in writing if you ask.",
+      "but": "It may take a few calls."
+    },
+    {
+      "name": "Keep paying on time",
+      "good": "The record stays clean.",
+      "but": "The loan terms may still mention the co-signer."
+    },
+    {
+      "name": "Move the loan to your own name",
+      "good": "It no longer depends on anyone else.",
+      "but": "The rate could be higher."
+    }
+  ],
+  "ask": [
+    "What does your contract say about a co-signer?",
+    "What rate could you get alone?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

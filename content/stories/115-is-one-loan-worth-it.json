@@ -1,0 +1,69 @@
+{
+  "slug": "is-one-loan-worth-it",
+  "order": 115,
+  "status": "draft",
+  "basis": "post",
+  "country": "UK",
+  "question": "I owe £25,000 and interest eats my payments. Is one loan worth looking at?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "GBP",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Debts",
+        "amount": 25000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Bring the interest down",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "High interest means the balance hardly changes. Combining it all into one loan is being considered.",
+  "options": [
+    {
+      "name": "Combine it into one loan",
+      "good": "One payment and one end date.",
+      "but": "A longer loan can cost more in total, and the old cards stay open unless you close them."
+    },
+    {
+      "name": "Move part of it to a 0% card",
+      "good": "That part stops growing for a while.",
+      "but": "There is usually a fee, and you might not be accepted."
+    },
+    {
+      "name": "Ask a free debt adviser",
+      "good": "They can go through every route with you.",
+      "but": "It can take a few appointments."
+    }
+  ],
+  "ask": [
+    "What is the total cost of the new loan, start to finish?",
+    "How much of last month’s payment was interest?"
+  ],
+  "support": [],
+  "sources": [
+    {
+      "title": "MoneyHelper: How to reduce your borrowing",
+      "url": "https://www.moneyhelper.org.uk/en/everyday-money/credit/reduce-borrowing-on-credit"
+    },
+    {
+      "title": "MoneyHelper: Transferring your credit card balance",
+      "url": "https://www.moneyhelper.org.uk/en/everyday-money/credit/deciding-whether-to-transfer-your-credit-card-balance"
+    }
+  ],
+  "lastChecked": null,
+  "adviserChecked": false
+}

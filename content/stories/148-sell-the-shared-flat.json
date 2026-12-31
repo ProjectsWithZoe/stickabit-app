@@ -1,0 +1,60 @@
+{
+  "slug": "sell-the-shared-flat",
+  "order": 148,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "We split up and I’m paying for our flat alone. Sell at a loss or take it on?",
+  "topics": [
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Separated, living alone in a shared purchase",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Mortgage",
+        "amount": 220000,
+        "ratePercent": 6.6,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Decide by spring",
+        "amount": null,
+        "by": "In the spring"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "It cost $290,000 and similar homes now sell for $270,000 to $280,000. A rented home nearby would cost $300 to $400 a month less.",
+  "options": [
+    {
+      "name": "Sell it",
+      "good": "Both people are free of the loan.",
+      "but": "Selling costs and a lower price reduce the deposits you get back."
+    },
+    {
+      "name": "Take over the mortgage",
+      "good": "You keep the home and the 6.6% rate.",
+      "but": "You would need to pay your former partner a share."
+    },
+    {
+      "name": "Stay for a set time, then decide",
+      "good": "There is time to see where prices go.",
+      "but": "You carry the full cost each month."
+    }
+  ],
+  "ask": [
+    "How long do you expect to stay in this city?",
+    "What would each of you get back after costs?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

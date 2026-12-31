@@ -1,0 +1,65 @@
+{
+  "slug": "give-up-a-low-mortgage-rate",
+  "order": 173,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "We want to move but our mortgage is 2.5%. Do we sell or wait two years?",
+  "topics": [
+    "family",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple with a baby, homeowners",
+    "work": "Two earners",
+    "income": {
+      "amount": 150000,
+      "period": "year",
+      "tax": "unknown"
+    },
+    "debts": [
+      {
+        "type": "Mortgage",
+        "amount": 160000,
+        "ratePercent": 2.5,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Buy a home in another area",
+        "amount": 400000,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The home is worth about $300,000 with $160,000 owed. Household income is $150,000, and the next home could cost about $400,000.",
+  "options": [
+    {
+      "name": "Sell and move now",
+      "good": "The deposit comes from the sale.",
+      "but": "The new loan is larger and at a higher rate."
+    },
+    {
+      "name": "Wait and keep this one to rent out",
+      "good": "You keep the low rate.",
+      "but": "Two more years here, and being a landlord takes work."
+    },
+    {
+      "name": "Move and rent for a while",
+      "good": "You leave sooner without buying in a hurry.",
+      "but": "Rent is paid on top of the mortgage until it sells or lets."
+    }
+  ],
+  "ask": [
+    "What would the new monthly payment be?",
+    "What rent would your home bring in after costs?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

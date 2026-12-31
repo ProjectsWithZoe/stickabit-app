@@ -1,0 +1,78 @@
+{
+  "slug": "loans-taking-every-payday",
+  "order": 168,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I earn $22 an hour and loans take most of each payday. How do I break the cycle?",
+  "topics": [
+    "behind",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Renting",
+    "work": "Employed, paid weekly at $22 an hour",
+    "income": null,
+    "debts": [
+      {
+        "type": "Cards and loans",
+        "amount": 25000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Student loans",
+        "amount": 20000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "High-cost loan, taken every two weeks",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Get payments under control",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Rent and bills",
+        "monthly": 1000
+      }
+    ]
+  },
+  "situation": "About $25,000 is owed on cards and loans, some with very high interest, plus $20,000 in student loans. New advances have been paying for old ones.",
+  "options": [
+    {
+      "name": "Ask a non-profit adviser about the high-cost loans",
+      "good": "Some may break state rules.",
+      "but": "It takes time to check each one."
+    },
+    {
+      "name": "Stop taking new advances",
+      "good": "The total stops rising.",
+      "but": "One or two paydays will be very short."
+    },
+    {
+      "name": "List what leaves on each payday",
+      "good": "You can see which payment to question first.",
+      "but": "It does not lower any of them."
+    }
+  ],
+  "ask": [
+    "Which lenders can take money straight from your account?",
+    "What is left after rent on a weekly wage?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "inheritance-cleared-the-cards",
+  "order": 126,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "An inheritance of $65,000 cleared my cards. What do I do with the rest?",
+  "topics": [
+    "saving",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Long-term security",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "$12,000 of card debt is gone. The rest is going into savings.",
+  "options": [
+    {
+      "name": "Keep it all in easy-access savings",
+      "good": "It is there when needed.",
+      "but": "Prices may rise faster than the interest."
+    },
+    {
+      "name": "Split it into a fund and a longer-term pot",
+      "good": "Each part has a job.",
+      "but": "The longer-term part could fall in value."
+    },
+    {
+      "name": "Wait six months before choosing",
+      "good": "There is no rush.",
+      "but": "The choice still has to be made."
+    }
+  ],
+  "ask": [
+    "How many months of bills would you want in reach?",
+    "What would you want this money to do in five years?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

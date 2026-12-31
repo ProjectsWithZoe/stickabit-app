@@ -1,0 +1,60 @@
+{
+  "slug": "laid-off-and-400-behind",
+  "order": 189,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I’ve been laid off and I’m $400 behind. What can I do this week?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Laid off",
+    "income": null,
+    "debts": [
+      {
+        "type": "Behind on bills",
+        "amount": 400,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Catch up",
+        "amount": 400,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "No payment has been late so far, and there was a bankruptcy about two years ago.",
+  "options": [
+    {
+      "name": "Call before the payment is late",
+      "good": "They may give you more time.",
+      "but": "The amount is still due."
+    },
+    {
+      "name": "Claim unemployment pay today",
+      "good": "It could start sooner.",
+      "but": "The first payment may take weeks."
+    },
+    {
+      "name": "Sort bills by what happens if they are missed",
+      "good": "Rent and power are covered first.",
+      "but": "Something else will be late."
+    }
+  ],
+  "ask": [
+    "What is due in the next seven days?",
+    "Is there a last payday still to come?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

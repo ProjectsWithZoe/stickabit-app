@@ -1,0 +1,71 @@
+{
+  "slug": "car-paid-off-early",
+  "order": 127,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "I paid my car off six months early. Wedding, debts or repairs next?",
+  "topics": [
+    "saving",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Other debts",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Pay for a wedding",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Lower other debts",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Keep the car running",
+        "amount": null,
+        "by": "For two to four years"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The payment was $300 a month, with an extra $50 to $75 when possible. The car needs to last a few more years.",
+  "options": [
+    {
+      "name": "Save it for the wedding",
+      "good": "$300 a month is $3,600 in a year.",
+      "but": "Other debts move at the same pace."
+    },
+    {
+      "name": "Put it on another debt",
+      "good": "One more balance falls.",
+      "but": "The wedding fund waits."
+    },
+    {
+      "name": "Split it three ways",
+      "good": "About $100 each to the wedding, debts and car repairs.",
+      "but": "Each one grows slowly."
+    }
+  ],
+  "ask": [
+    "What is the wedding budget?",
+    "What might the car need this year?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

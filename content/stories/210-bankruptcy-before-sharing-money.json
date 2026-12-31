@@ -1,0 +1,60 @@
+{
+  "slug": "bankruptcy-before-sharing-money",
+  "order": 210,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I’m thinking of bankruptcy before we join our finances. What do we check?",
+  "topics": [
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple, separate finances",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Debts",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear debt before sharing finances",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Two lawyers have explained the process. A partner wants to know what it could mean for travel, emergencies and new credit.",
+  "options": [
+    {
+      "name": "File before joining accounts",
+      "good": "One person’s debts stay separate.",
+      "but": "A record of it stays for years."
+    },
+    {
+      "name": "Keep money separate either way",
+      "good": "Both credit records stand alone.",
+      "but": "Bills need more planning."
+    },
+    {
+      "name": "Repay instead and set a date",
+      "good": "There is no bankruptcy.",
+      "but": "Joining finances may wait for years."
+    }
+  ],
+  "ask": [
+    "Which debts are in one name only?",
+    "How would you pay for an emergency without a card?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

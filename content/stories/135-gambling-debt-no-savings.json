@@ -1,0 +1,67 @@
+{
+  "slug": "gambling-debt-no-savings",
+  "order": 135,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "Gambling left me about 100,000 in debt with no savings. Where can I start?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": "In a relationship",
+    "work": "Employed, engineer",
+    "income": null,
+    "debts": [
+      {
+        "type": "Debts from gambling",
+        "amount": 100000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Repay the debt",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Start again with savings",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Four years of pay and more has gone, some of it trying to win losses back. There is steady work and nothing to sell.",
+  "options": [
+    {
+      "name": "Block gambling payments and sites",
+      "good": "The next pay stays with you.",
+      "but": "It does not reduce the debt."
+    },
+    {
+      "name": "See a debt adviser with a full list",
+      "good": "Every route is on the table.",
+      "but": "All of the debts need to be written down."
+    },
+    {
+      "name": "Ask someone trusted to see the accounts",
+      "good": "A second person can spot problems early.",
+      "but": "They need to know the full amount."
+    }
+  ],
+  "ask": [
+    "Who needs to know the total?",
+    "What is the smallest set of bills you have to cover each month?"
+  ],
+  "support": [
+    "gambling"
+  ],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

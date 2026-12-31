@@ -1,0 +1,54 @@
+{
+  "slug": "pooling-money-for-gifts",
+  "order": 192,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "Everyone in our family can afford a different amount for gifts. How do we make it fair?",
+  "topics": [
+    "family",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": "Large family",
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Share the cost of gifts",
+        "amount": null,
+        "by": "Each year"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Each person says what they can pay, the total is shared equally, and everyone’s gift costs the same.",
+  "options": [
+    {
+      "name": "Pool the money",
+      "good": "Nobody has to spend more than they have.",
+      "but": "People may guess who gave less."
+    },
+    {
+      "name": "Draw one name each",
+      "good": "Each person buys one gift.",
+      "but": "There are fewer surprises."
+    },
+    {
+      "name": "Set a low limit for all",
+      "good": "It is simple to follow.",
+      "but": "It may still be too much for someone."
+    }
+  ],
+  "ask": [
+    "Who collects the money?",
+    "When would you start saving for next year?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

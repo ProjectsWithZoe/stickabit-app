@@ -1,0 +1,101 @@
+{
+  "slug": "savings-before-extra-payments",
+  "order": 109,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I have $5,300 a month spare and a $15,000 loan. Do I save first?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Sharing a home",
+    "work": "Employed",
+    "income": {
+      "amount": 7800,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [
+      {
+        "type": "Car loan",
+        "amount": 25000,
+        "ratePercent": 6,
+        "monthlyPayment": 460
+      },
+      {
+        "type": "Personal loan",
+        "amount": 15000,
+        "ratePercent": 16,
+        "monthlyPayment": 400
+      }
+    ],
+    "savings": 1000,
+    "goals": [
+      {
+        "name": "Clear the personal loan",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Build savings",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Rent",
+        "monthly": 700
+      },
+      {
+        "name": "Food",
+        "monthly": 300
+      },
+      {
+        "name": "Car insurance",
+        "monthly": 190
+      },
+      {
+        "name": "Fuel",
+        "monthly": 150
+      },
+      {
+        "name": "Other spending",
+        "monthly": 150
+      },
+      {
+        "name": "Phone",
+        "monthly": 100
+      }
+    ]
+  },
+  "situation": "The loan charges 16% and the car loan 6%. No payments have been missed, and there is $1,000 in the bank.",
+  "options": [
+    {
+      "name": "Put it all on the loan",
+      "good": "It could be gone in about three months.",
+      "but": "Only $1,000 is there for a surprise."
+    },
+    {
+      "name": "Save one month first, then the loan",
+      "good": "About $5,300 becomes the cushion.",
+      "but": "The loan lasts about a month longer."
+    },
+    {
+      "name": "Split it each month",
+      "good": "Savings and the loan both move.",
+      "but": "The loan takes about six months."
+    }
+  ],
+  "ask": [
+    "How many months of bills would you want saved?",
+    "What will the spare money do after the loan?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

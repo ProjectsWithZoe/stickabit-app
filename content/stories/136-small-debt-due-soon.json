@@ -1,0 +1,60 @@
+{
+  "slug": "small-debt-due-soon",
+  "order": 136,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "I owe $310 by the 25th and have no car. What can I try?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Studying",
+    "income": null,
+    "debts": [
+      {
+        "type": "Debt",
+        "amount": 310,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Repay what is due",
+        "amount": 310,
+        "by": "By the 25th"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A student has looked for quick work without luck.",
+  "options": [
+    {
+      "name": "Ask for more time or two payments",
+      "good": "The date could move.",
+      "but": "They may add a charge."
+    },
+    {
+      "name": "Ask the college about emergency money",
+      "good": "Some colleges have a small fund.",
+      "but": "It may take days to arrive."
+    },
+    {
+      "name": "Sell something you own",
+      "good": "It could be quick.",
+      "but": "It may not reach $310."
+    }
+  ],
+  "ask": [
+    "What happens if it is a week late?",
+    "Is any part of it payable now?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

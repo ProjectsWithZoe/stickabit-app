@@ -1,0 +1,60 @@
+{
+  "slug": "informal-loans-called-in",
+  "order": 107,
+  "status": "draft",
+  "basis": "post",
+  "country": "other",
+  "question": "I owe a private lender about $15,000 and they want it now. What are the options?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Informal private loan",
+        "amount": 15000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Agree more time to repay",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Informal loans were made through the lender’s own cards over about 15 months. About $20,000 was used and $5,000 repaid.",
+  "options": [
+    {
+      "name": "Offer a written repayment plan",
+      "good": "Both sides know the amounts and dates.",
+      "but": "They may turn it down."
+    },
+    {
+      "name": "Get legal advice before replying",
+      "good": "You learn what they can and cannot do.",
+      "but": "There may be a fee."
+    },
+    {
+      "name": "Gather every message and payment",
+      "good": "You can show what was agreed.",
+      "but": "It does not reduce the debt."
+    }
+  ],
+  "ask": [
+    "What is written down about the loans?",
+    "What could you pay each month?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

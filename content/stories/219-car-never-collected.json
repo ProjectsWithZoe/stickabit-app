@@ -1,0 +1,53 @@
+{
+  "slug": "car-never-collected",
+  "order": 219,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I gave up my car in bankruptcy a year ago and nobody has collected it. Do I spend money on it?",
+  "topics": [
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Car owner",
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Decide whether to repair or replace a car",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "It is still insured and in daily use. The lender has not written or called.",
+  "options": [
+    {
+      "name": "Ask the lender what they plan to do",
+      "good": "You get an answer.",
+      "but": "They may come for the car."
+    },
+    {
+      "name": "Do only the repairs that keep it safe",
+      "good": "Little is lost if it goes.",
+      "but": "Bigger faults build up."
+    },
+    {
+      "name": "Save for a replacement",
+      "good": "You are ready either way.",
+      "but": "The money comes out of the budget."
+    }
+  ],
+  "ask": [
+    "Whose name is on the ownership papers?",
+    "What would a replacement cost?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

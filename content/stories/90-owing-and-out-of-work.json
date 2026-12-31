@@ -1,0 +1,65 @@
+{
+  "slug": "owing-and-out-of-work",
+  "order": 90,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I owe $50,000 and have just lost my job. What can I do first?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Out of work",
+    "income": null,
+    "debts": [
+      {
+        "type": "Debts",
+        "amount": 50000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Find work",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Deal with the debt",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Work stopped less than two months ago. The debt built up before then and there is no pay coming in.",
+  "options": [
+    {
+      "name": "Tell the lenders now",
+      "good": "They may pause or lower payments.",
+      "but": "Interest may still be added."
+    },
+    {
+      "name": "Cover rent and food, then see what is left",
+      "good": "The basics are paid.",
+      "but": "Some debts may fall behind."
+    },
+    {
+      "name": "Speak to a non-profit debt adviser",
+      "good": "One person looks at all of it.",
+      "but": "They will need a full list of debts."
+    }
+  ],
+  "ask": [
+    "What help is there while you look for work?",
+    "Which bills are due in the next two weeks?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

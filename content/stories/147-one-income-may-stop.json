@@ -1,0 +1,67 @@
+{
+  "slug": "one-income-may-stop",
+  "order": 147,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "One of our two incomes is about to stop. What could $100,000 do for our daughters?",
+  "topics": [
+    "family",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple with four daughters, homeowners",
+    "work": "Two earners, one with commission",
+    "income": null,
+    "debts": [
+      {
+        "type": "Mortgage",
+        "amount": 240000,
+        "ratePercent": 3.6,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Loan against the home",
+        "amount": 120000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 75000,
+    "goals": [
+      {
+        "name": "Provide for four daughters",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The household has another $75,000 in the bank and owes $240,000 on the mortgage and $120,000 against the home. Each daughter already has an education account.",
+  "options": [
+    {
+      "name": "Repay most of the loan against the home",
+      "good": "A monthly payment shrinks or ends.",
+      "but": "The cash becomes part of the house."
+    },
+    {
+      "name": "Keep a year or more of bills in savings",
+      "good": "There is time to adjust to one income.",
+      "but": "It may earn less than other choices."
+    },
+    {
+      "name": "Add to the education accounts",
+      "good": "Money is set aside for study.",
+      "but": "There can be rules on what it is used for."
+    }
+  ],
+  "ask": [
+    "What would one income cover each month?",
+    "What rate does the loan against the home charge?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

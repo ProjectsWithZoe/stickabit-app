@@ -1,0 +1,78 @@
+{
+  "slug": "minimums-on-three-cards",
+  "order": 178,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I pay extra on all four cards. What changes if the extra goes to one?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit card",
+        "amount": 14000,
+        "ratePercent": 22,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 9300,
+        "ratePercent": 25,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 2000,
+        "ratePercent": 27,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 770,
+        "ratePercent": 30,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear four cards",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The balances run from about $770 to $14,000, at 22% to 30%. Much of each payment is taken up by interest.",
+  "options": [
+    {
+      "name": "Put all the extra on one card",
+      "good": "One balance closes and frees its payment.",
+      "but": "The others barely move for now."
+    },
+    {
+      "name": "Start with the smallest",
+      "good": "It could be gone in a month or two.",
+      "but": "Larger cards wait."
+    },
+    {
+      "name": "Keep spreading it",
+      "good": "Every balance falls a little.",
+      "but": "It takes longer to close any of them."
+    }
+  ],
+  "ask": [
+    "What do the four minimum payments add up to?",
+    "How much extra is there each month?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

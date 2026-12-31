@@ -1,0 +1,60 @@
+{
+  "slug": "fewer-hours-less-debt",
+  "order": 118,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "My hours were cut and I still owe $3,000. How do I keep going?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed, hours cut",
+    "income": null,
+    "debts": [
+      {
+        "type": "Debts",
+        "amount": 3000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the debt",
+        "amount": 3000,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The total was almost $5,000 a few months ago. One instalment plan has been cleared completely.",
+  "options": [
+    {
+      "name": "Use the old instalment payment on the next debt",
+      "good": "The total paid stays the same.",
+      "but": "It is harder with fewer hours."
+    },
+    {
+      "name": "Drop to minimums until hours return",
+      "good": "Bills are easier to cover.",
+      "but": "The balance falls slowly."
+    },
+    {
+      "name": "Look for a few extra shifts elsewhere",
+      "good": "The gap could be filled.",
+      "but": "It takes time to find."
+    }
+  ],
+  "ask": [
+    "What is the lowest amount you can pay in a quiet month?",
+    "When might your hours go back up?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

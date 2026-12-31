@@ -1,0 +1,71 @@
+{
+  "slug": "how-much-to-save-each-month",
+  "order": 154,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I save $600 a month from $3,800. Is it worth pushing for $1,000?",
+  "topics": [
+    "saving",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Renting",
+    "work": "Employed",
+    "income": {
+      "amount": 3800,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [],
+    "savings": 5000,
+    "goals": [
+      {
+        "name": "Save more each month",
+        "amount": 1000,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Rent",
+        "monthly": 1500
+      },
+      {
+        "name": "Food and utilities",
+        "monthly": 550
+      },
+      {
+        "name": "Car payment and insurance",
+        "monthly": 480
+      }
+    ]
+  },
+  "situation": "Rent, the car and food come to about $2,500. There is $5,000 in savings and no card debt, and coupons and cashback are already in use.",
+  "options": [
+    {
+      "name": "Stay at $600",
+      "good": "It is $7,200 in a year.",
+      "but": "Bigger goals take longer."
+    },
+    {
+      "name": "Find where the rest goes",
+      "good": "About $700 a month is not in the list.",
+      "but": "It takes a month or two of tracking."
+    },
+    {
+      "name": "Aim for $1,000",
+      "good": "It is $12,000 in a year.",
+      "but": "There is little left for fun or surprises."
+    }
+  ],
+  "ask": [
+    "What are you saving for?",
+    "How many months would $5,000 cover?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

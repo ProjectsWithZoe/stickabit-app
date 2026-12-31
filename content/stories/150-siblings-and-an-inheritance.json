@@ -1,0 +1,61 @@
+{
+  "slug": "siblings-and-an-inheritance",
+  "order": 150,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My brother and sister will each inherit over $200,000. How could it last them?",
+  "topics": [
+    "family",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Three siblings",
+    "work": "One on state benefits, one on a low wage",
+    "income": null,
+    "debts": [
+      {
+        "type": "Card debt, one sibling",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Turn an inheritance into regular income",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "One lives on state benefits and will soon need to rent. The other is 62, on a low wage and has card debt.",
+  "options": [
+    {
+      "name": "Suggest turning part into a monthly income",
+      "good": "Money arrives regularly.",
+      "but": "It can be hard to undo, and fees vary."
+    },
+    {
+      "name": "Suggest a meeting with a planner each",
+      "good": "They hear their own choices first-hand.",
+      "but": "They have to want to go."
+    },
+    {
+      "name": "Share a simple yearly budget",
+      "good": "They can see how long it lasts.",
+      "but": "It is up to them to follow it."
+    }
+  ],
+  "ask": [
+    "Could the money affect any benefits?",
+    "How much would rent cost each year?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

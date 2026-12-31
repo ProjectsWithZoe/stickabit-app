@@ -1,0 +1,54 @@
+{
+  "slug": "yearly-gift-for-children",
+  "order": 170,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "A relative is giving each of our children $19,000. Where could it go?",
+  "topics": [
+    "family",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple with children",
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Save for the children’s future",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The children already have education accounts that other family pay into, and simple savings accounts in their names.",
+  "options": [
+    {
+      "name": "A higher-interest savings account",
+      "good": "It is safe and easy to reach.",
+      "but": "Prices can rise faster."
+    },
+    {
+      "name": "Investments in the children’s names",
+      "good": "There are many years to grow.",
+      "but": "It can fall, and it becomes theirs as adults."
+    },
+    {
+      "name": "Add it to the education accounts",
+      "good": "It is set aside for study.",
+      "but": "There may be limits on other uses."
+    }
+  ],
+  "ask": [
+    "Do you want them to have it at 18 or later?",
+    "What does the relative hope it will pay for?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

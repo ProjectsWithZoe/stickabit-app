@@ -1,0 +1,61 @@
+{
+  "slug": "one-card-for-fuel-one-for-food",
+  "order": 215,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I have two new cards after bankruptcy. Could one for fuel and one for food work?",
+  "topics": [
+    "spending",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Two new credit cards",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Rebuild credit",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The first has a $1,000 limit and pays back 3% on fuel. The plan is to put $250 aside every two weeks for the food card.",
+  "options": [
+    {
+      "name": "Give each card one job",
+      "good": "It is easy to see what was spent.",
+      "but": "Two bills to clear."
+    },
+    {
+      "name": "Use one card and pay by debit for the rest",
+      "good": "There is less to track.",
+      "but": "You earn less cashback."
+    },
+    {
+      "name": "Pay the card on the day you spend",
+      "good": "Nothing builds up.",
+      "but": "It takes a few minutes each time."
+    }
+  ],
+  "ask": [
+    "What happens if the $250 runs out before payday?",
+    "Do either of the cards have a yearly fee?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "operation-at-home-or-abroad",
+  "order": 186,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "An operation for my mum costs $35,000 here and $6,000 abroad. How do we compare them?",
+  "topics": [
+    "family",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Adult child helping a parent",
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Pay for a parent’s operation",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The quotes are $35,000 to $60,000 at home and $6,000 to $10,000 in another country.",
+  "options": [
+    {
+      "name": "Ask for a lower cash price at home",
+      "good": "Follow-up care is nearby.",
+      "but": "It may still be far higher."
+    },
+    {
+      "name": "Price the whole trip",
+      "good": "You compare full costs: flights, a place to stay and check-ups.",
+      "but": "Problems later may cost more to fix."
+    },
+    {
+      "name": "Check what insurance or public cover would pay",
+      "good": "Her share could be smaller.",
+      "but": "It can take time to approve."
+    }
+  ],
+  "ask": [
+    "What does each quote leave out?",
+    "Who would travel with her and for how long?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

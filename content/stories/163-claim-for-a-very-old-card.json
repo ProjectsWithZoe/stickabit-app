@@ -1,0 +1,60 @@
+{
+  "slug": "claim-for-a-very-old-card",
+  "order": 163,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Someone says I owe $2,200 on a card from decades ago. How do I check?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Old credit card claim",
+        "amount": 2200,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Find out if the debt is real",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A phone call said court papers were ready. No letter ever arrived, though the caller had the right address.",
+  "options": [
+    {
+      "name": "Ask for proof by post",
+      "good": "You see who they are and what they claim.",
+      "but": "It takes time to arrive."
+    },
+    {
+      "name": "Check with the court directly",
+      "good": "You find out if a case exists.",
+      "but": "You need to know which court."
+    },
+    {
+      "name": "Contact the card company yourself",
+      "good": "They may say if the debt was sold.",
+      "but": "Records may be gone after so long."
+    }
+  ],
+  "ask": [
+    "What did they ask you to pay or confirm?",
+    "How old can a debt be in your state before a court won’t hear it?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "new-card-the-next-day",
+  "order": 204,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My debts were cleared and a $3,000 card was approved straight away. Do I use it?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Rebuild credit",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The collection calls and letters have stopped. The card came through the day after the debts were cleared.",
+  "options": [
+    {
+      "name": "Use it for one regular bill",
+      "good": "A record of on-time payments builds up.",
+      "but": "It has to be cleared every month."
+    },
+    {
+      "name": "Keep it in a drawer",
+      "good": "There is nothing to repay.",
+      "but": "It may be closed if it is never used."
+    },
+    {
+      "name": "Turn it down for now",
+      "good": "There is no way to run it up.",
+      "but": "Applying later means another check."
+    }
+  ],
+  "ask": [
+    "What interest rate does it have?",
+    "What would you do with a surprise bill today?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

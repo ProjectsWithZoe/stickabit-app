@@ -1,0 +1,108 @@
+{
+  "slug": "budget-on-25000",
+  "order": 162,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I live on $25,000 a year. Where is there room in the budget?",
+  "topics": [
+    "spending",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Renting",
+    "work": "Employed",
+    "income": {
+      "amount": 25000,
+      "period": "year",
+      "tax": "after"
+    },
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Save for retirement",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Travel",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Rent, utilities and internet",
+        "monthly": 900
+      },
+      {
+        "name": "Retirement or travel",
+        "monthly": 500
+      },
+      {
+        "name": "Food",
+        "monthly": 200
+      },
+      {
+        "name": "Other spending",
+        "monthly": 150
+      },
+      {
+        "name": "Public transport",
+        "monthly": 100
+      },
+      {
+        "name": "Taxi rides",
+        "monthly": 100
+      },
+      {
+        "name": "Dental insurance",
+        "monthly": 30
+      },
+      {
+        "name": "Bike",
+        "monthly": 20
+      },
+      {
+        "name": "Phone 2",
+        "monthly": 18
+      },
+      {
+        "name": "Phone 1",
+        "monthly": 16
+      },
+      {
+        "name": "Online privacy service",
+        "monthly": 6
+      }
+    ]
+  },
+  "situation": "Rent and bills are $900 a month and there is no car. About $500 a month goes to retirement or travel.",
+  "options": [
+    {
+      "name": "Swap some rides for public transport",
+      "good": "Part of $100 a month is saved.",
+      "but": "Some trips take longer."
+    },
+    {
+      "name": "Split the $500 on purpose",
+      "good": "Travel and retirement each get a fixed share.",
+      "but": "Both grow more slowly."
+    },
+    {
+      "name": "Start a fund for health costs",
+      "good": "A bill has money behind it.",
+      "but": "It comes out of something else."
+    }
+  ],
+  "ask": [
+    "What would you pay if the health plan’s first costs were yours?",
+    "Why are there two phone plans?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "second-opinion-on-bankruptcy",
+  "order": 199,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Several lawyers told me to repay over years. Was one more opinion worth it?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Homeowner before the bankruptcy",
+    "work": "Employed, union member",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Rebuild credit",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Income was a bit over the limit, but one lawyer looked at the household’s costs as well. A legal plan through work covered most of the fee, the car was kept and a house in poor repair was given up.",
+  "options": [
+    {
+      "name": "Ask another lawyer",
+      "good": "You may hear about a different route.",
+      "but": "It takes time, and some charge."
+    },
+    {
+      "name": "Check for legal cover at work",
+      "good": "The fee could be small.",
+      "but": "It may limit which lawyers you can use."
+    },
+    {
+      "name": "Take the first answer",
+      "good": "It is quicker.",
+      "but": "You may repay more than you need to."
+    }
+  ],
+  "ask": [
+    "Which monthly costs did the first lawyer leave out?",
+    "What would you want to keep?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

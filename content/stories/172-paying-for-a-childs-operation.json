@@ -1,0 +1,53 @@
+{
+  "slug": "paying-for-a-childs-operation",
+  "order": 172,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Our child needs an operation outside our insurance network. How do we pay?",
+  "topics": [
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple with a child",
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Pay for an operation",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About $6,500 has already gone on scans and other care this year. A bank loan or a medical credit card is being looked at.",
+  "options": [
+    {
+      "name": "Ask the insurer for an exception",
+      "good": "It may be treated as in network.",
+      "but": "It takes forms and a doctor’s letter."
+    },
+    {
+      "name": "Ask the hospital about financial help",
+      "good": "The bill could be lower or spread out.",
+      "but": "It depends on income."
+    },
+    {
+      "name": "Compare a loan with a medical card",
+      "good": "You can plan the payments.",
+      "but": "Some cards add all the interest if it is not cleared in time."
+    }
+  ],
+  "ask": [
+    "Can you get the full price in writing first?",
+    "What is the most your plan can make you pay in a year?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

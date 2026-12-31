@@ -1,0 +1,70 @@
+{
+  "slug": "rent-doubles-after-a-split",
+  "order": 117,
+  "status": "draft",
+  "basis": "post",
+  "country": "other",
+  "question": "My rent will go from 700 to about 1,700 after a split. Can I still pay my debts?",
+  "topics": [
+    "spending",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": "Separating, renting",
+    "work": "Employed",
+    "income": {
+      "amount": 54000,
+      "period": "year",
+      "tax": "unknown"
+    },
+    "debts": [
+      {
+        "type": "Debts",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Move to a new home",
+        "amount": null,
+        "by": "In February"
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Current share of rent and bills",
+        "monthly": 700
+      }
+    ]
+  },
+  "situation": "A shared home cost 700 a month with everything included. Income has gone up from 36,000 to 54,000 a year, and a one-bedroom home now costs 1,600 to 1,800.",
+  "options": [
+    {
+      "name": "Rent alone and pay minimums for a while",
+      "good": "You have your own place.",
+      "but": "The debt lasts longer."
+    },
+    {
+      "name": "Share again for a year",
+      "good": "More is left for debt.",
+      "but": "It can be harder to find with a pet."
+    },
+    {
+      "name": "Test the new rent now",
+      "good": "Put the extra 1,000 aside for a month and see how it goes.",
+      "but": "It only works if there is time before the move."
+    }
+  ],
+  "ask": [
+    "What will bills add on top of the rent?",
+    "What is the total of your minimum payments?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "rebuilding-at-25",
+  "order": 164,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I spent $65,000 of savings and now earn $100,000. How do I rebuild?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Living with parents",
+    "work": "Employed, new job",
+    "income": {
+      "amount": 100000,
+      "period": "year",
+      "tax": "unknown"
+    },
+    "debts": [],
+    "savings": 5000,
+    "goals": [
+      {
+        "name": "Emergency fund",
+        "amount": 30000,
+        "by": null
+      },
+      {
+        "name": "Save for retirement",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Move out",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About $5,000 in savings and $7,500 in a retirement account are left. Living with parents means very low costs.",
+  "options": [
+    {
+      "name": "Safety fund first",
+      "good": "$30,000 is a clear target.",
+      "but": "Investing waits."
+    },
+    {
+      "name": "Take the employer match while saving",
+      "good": "Extra money comes from work.",
+      "but": "The fund fills more slowly."
+    },
+    {
+      "name": "Set up limits on large withdrawals",
+      "good": "Savings are harder to spend quickly.",
+      "but": "Getting money in a hurry is harder too."
+    }
+  ],
+  "ask": [
+    "How much could you save each month at home?",
+    "Who could you ask to look over big money decisions?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

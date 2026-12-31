@@ -1,0 +1,78 @@
+{
+  "slug": "one-home-two-children-no-slack",
+  "order": 174,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My basic costs are about $4,200 a month and I can’t get more shifts. What can move?",
+  "topics": [
+    "spending",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Divorced, two children half the time, homeowner",
+    "work": "Employed, paid by shift",
+    "income": null,
+    "debts": [
+      {
+        "type": "Mortgage",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": 2700
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Bring down fixed costs",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Mortgage, tax and home insurance",
+        "monthly": 2700
+      },
+      {
+        "name": "Other insurance",
+        "monthly": 600
+      },
+      {
+        "name": "Food",
+        "monthly": 600
+      },
+      {
+        "name": "Internet, phone and fuel",
+        "monthly": 300
+      }
+    ]
+  },
+  "situation": "The mortgage payment is close to local rent. Food is $600 for one adult and two children, with every meal cooked at home.",
+  "options": [
+    {
+      "name": "Get new quotes for insurance",
+      "good": "$600 a month is the next biggest bill.",
+      "but": "Lower cover can cost more later."
+    },
+    {
+      "name": "Look for a second source of income",
+      "good": "It does not depend on extra shifts.",
+      "but": "Time with the children is limited."
+    },
+    {
+      "name": "Check for help with food or childcare costs",
+      "good": "It could lower a fixed bill.",
+      "but": "There are income limits."
+    }
+  ],
+  "ask": [
+    "Which insurance policies make up the $600?",
+    "What are the yearly costs that catch you out?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "pay-nearly-doubled",
+  "order": 157,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My salary went from $43,000 to $83,000. How do I use the difference?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Living with family",
+    "work": "Employed, new job",
+    "income": {
+      "amount": 83000,
+      "period": "year",
+      "tax": "unknown"
+    },
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Start saving and investing",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Living at home and owning a car outright keep costs low. This is the first time there has been money to plan with.",
+  "options": [
+    {
+      "name": "Live on the old salary",
+      "good": "The whole rise can be saved.",
+      "but": "It takes discipline if costs go up."
+    },
+    {
+      "name": "Build an emergency fund, then invest",
+      "good": "There is a cushion first.",
+      "but": "Investing starts later."
+    },
+    {
+      "name": "Save for a home of your own",
+      "good": "The goal has a number to reach.",
+      "but": "The money is better kept safe, so growth is slower."
+    }
+  ],
+  "ask": [
+    "What do you want to have in five years?",
+    "Does your job match retirement savings?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "mortgage-or-emergency-fund",
+  "order": 132,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I keep overpaying my mortgage while my emergency fund is half full. How do I choose?",
+  "topics": [
+    "saving",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Homeowner",
+    "work": "Sales",
+    "income": null,
+    "debts": [
+      {
+        "type": "Mortgage",
+        "amount": 130000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 7000,
+    "goals": [
+      {
+        "name": "Emergency fund",
+        "amount": 15000,
+        "by": null
+      },
+      {
+        "name": "Reach 20% equity",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About $130,000 is left on the mortgage. Reaching 20% equity would end an extra insurance cost, and the emergency fund is at $7,000 of $15,000.",
+  "options": [
+    {
+      "name": "Fill the fund first",
+      "good": "A repair can be paid in cash.",
+      "but": "The insurance cost lasts longer."
+    },
+    {
+      "name": "Carry on with the mortgage",
+      "good": "20% equity comes sooner.",
+      "but": "That money is hard to get back."
+    },
+    {
+      "name": "Split each good sales day",
+      "good": "Both move with every extra $20.",
+      "but": "Both take longer."
+    }
+  ],
+  "ask": [
+    "What would your most likely repair cost?",
+    "How much is the mortgage insurance each month?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "debts-back-home-while-abroad",
+  "order": 106,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I live abroad on about $300 a month and owe $30,000 back home. What can I ask for?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Married, living abroad",
+    "work": "Occasional side jobs",
+    "income": {
+      "amount": 300,
+      "period": "month",
+      "tax": "unknown"
+    },
+    "debts": [
+      {
+        "type": "Loans, cards and taxes",
+        "amount": 30000,
+        "ratePercent": null,
+        "monthlyPayment": 2000
+      }
+    ],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Get payments down to something possible",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The payment plans come to about $2,000 a month and are behind. A partner covers living costs, and there is nothing of value to sell.",
+  "options": [
+    {
+      "name": "Find a non-profit adviser who works by phone",
+      "good": "Someone at home can look at the whole list.",
+      "but": "Time zones and paperwork can slow it down."
+    },
+    {
+      "name": "Ask whether bankruptcy is possible from abroad",
+      "good": "You get a clear yes or no.",
+      "but": "There may be fees and travel."
+    },
+    {
+      "name": "Send each lender a budget",
+      "good": "It shows what is possible on $300.",
+      "but": "They may still refuse."
+    }
+  ],
+  "ask": [
+    "Which debts are taxes, and which are loans?",
+    "What letters have come about legal action?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

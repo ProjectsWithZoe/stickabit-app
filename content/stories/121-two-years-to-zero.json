@@ -1,0 +1,54 @@
+{
+  "slug": "two-years-to-zero",
+  "order": 121,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "I cleared $22,000 in two years. Which habits are worth keeping?",
+  "topics": [
+    "paying-off",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Stay debt free",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A spreadsheet tracked every payday, a finish date went on the calendar and no new debt was added. That was three years ago.",
+  "options": [
+    {
+      "name": "Keep tracking each payday",
+      "good": "You can see where money goes.",
+      "but": "It takes a few minutes each time."
+    },
+    {
+      "name": "Save the old debt payment",
+      "good": "It builds a fund.",
+      "but": "There is less to spend."
+    },
+    {
+      "name": "Loosen the budget a little",
+      "good": "There is room for meals out.",
+      "but": "Spending can creep up."
+    }
+  ],
+  "ask": [
+    "Which cut did you hardly notice?",
+    "What date could you put on the next goal?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

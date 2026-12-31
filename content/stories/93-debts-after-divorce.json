@@ -1,0 +1,73 @@
+{
+  "slug": "debts-after-divorce",
+  "order": 93,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I earn $85,000 after a divorce and it all goes on debt. What else is there besides settling?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Divorced, sharing a home",
+    "work": "Employed",
+    "income": {
+      "amount": 85000,
+      "period": "year",
+      "tax": "unknown"
+    },
+    "debts": [
+      {
+        "type": "Four cards and personal loans",
+        "amount": 22000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the debt without a settlement",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Rent",
+        "monthly": 800
+      },
+      {
+        "name": "Car payment and insurance",
+        "monthly": 760
+      }
+    ]
+  },
+  "situation": "Four cards and a few personal loans add up to about $22,000. Rent is shared and low, but the car costs $760 a month with insurance.",
+  "options": [
+    {
+      "name": "Look at a cheaper car",
+      "good": "The biggest bill after debt could shrink.",
+      "but": "You may owe more than it sells for."
+    },
+    {
+      "name": "Ask about a debt management plan",
+      "good": "One payment, and the full amount is repaid.",
+      "but": "Cards are usually closed."
+    },
+    {
+      "name": "Go through each rate",
+      "good": "You can see which debt costs the most.",
+      "but": "It does not lower any payment by itself."
+    }
+  ],
+  "ask": [
+    "What does each debt charge?",
+    "What is the car worth compared with the loan?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

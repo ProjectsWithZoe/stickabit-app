@@ -1,0 +1,58 @@
+{
+  "slug": "matching-ten-percent",
+  "order": 151,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My employer matches 10% of my pay for retirement. Is there more to do?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed, early in career",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Save for retirement",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Own retirement saving",
+        "monthly": 580
+      }
+    ]
+  },
+  "situation": "About $1,200 a month goes in, half from pay and half from the employer. The account holds $26,000 at age 26.",
+  "options": [
+    {
+      "name": "Keep to the matched 10%",
+      "good": "All of the match is used.",
+      "but": "Saving grows only when pay does."
+    },
+    {
+      "name": "Raise it with each pay rise",
+      "good": "It goes up without a drop in pay.",
+      "but": "Less is left from each rise."
+    },
+    {
+      "name": "Save the extra somewhere easy to reach",
+      "good": "It is there before retirement.",
+      "but": "It may not get the same tax treatment."
+    }
+  ],
+  "ask": [
+    "How many months of bills are in ordinary savings?",
+    "What do you want to pay for before you retire?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

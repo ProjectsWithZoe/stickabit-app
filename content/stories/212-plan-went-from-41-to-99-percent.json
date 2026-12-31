@@ -1,0 +1,72 @@
+{
+  "slug": "plan-went-from-41-to-99-percent",
+  "order": 212,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My court plan went from repaying 41% to 99%. What can I ask for?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Single, renting",
+    "work": "Employed, with bonuses",
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit cards",
+        "amount": 33000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Car loan",
+        "amount": 15000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Student loans",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Lower the payment or finish early",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The total rose from about $39,000 to $65,000 over five years, and every bonus has to be handed over. Overtime has now dried up.",
+  "options": [
+    {
+      "name": "Ask to change the plan",
+      "good": "Lower income may lower the payment.",
+      "but": "It needs forms and maybe a fee."
+    },
+    {
+      "name": "Ask another lawyer to review it",
+      "good": "You get a fresh view.",
+      "but": "Changing lawyers can cost more."
+    },
+    {
+      "name": "Carry on and use bonuses to finish early",
+      "good": "It may end in less than five years.",
+      "but": "There is no bonus money for you."
+    }
+  ],
+  "ask": [
+    "What is your income without overtime?",
+    "What reason was given for the change?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

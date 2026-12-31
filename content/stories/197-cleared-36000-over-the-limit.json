@@ -1,0 +1,53 @@
+{
+  "slug": "cleared-36000-over-the-limit",
+  "order": 197,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I earned a little over the limit and still had $36,000 cleared. What comes next?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Lives alone",
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Start again without debt",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A one-person household expected to have to repay over several years. A lawyer found that the debts could be cleared instead.",
+  "options": [
+    {
+      "name": "Start an emergency fund",
+      "good": "The next surprise is covered.",
+      "but": "It is slow at first."
+    },
+    {
+      "name": "Get one small card and clear it monthly",
+      "good": "A credit record starts again.",
+      "but": "A missed payment would show."
+    },
+    {
+      "name": "Stay away from credit for a year",
+      "good": "Nothing new to repay.",
+      "but": "The credit record rebuilds more slowly."
+    }
+  ],
+  "ask": [
+    "What was the monthly debt payment before?",
+    "Where will that money go now?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

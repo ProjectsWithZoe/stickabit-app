@@ -1,0 +1,145 @@
+{
+  "slug": "equity-but-no-spare-cash",
+  "order": 89,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I have equity in my home but $1,500 a month goes on debt. What could change?",
+  "topics": [
+    "paying-off",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Homeowner",
+    "work": "Employed, paid $25 an hour",
+    "income": null,
+    "debts": [
+      {
+        "type": "Private student loans",
+        "amount": 26000,
+        "ratePercent": null,
+        "monthlyPayment": 320
+      },
+      {
+        "type": "Credit card",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": 180
+      },
+      {
+        "type": "Credit card",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": 180
+      },
+      {
+        "type": "Credit card",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": 170
+      },
+      {
+        "type": "Home repair credit line",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": 74
+      },
+      {
+        "type": "Credit card",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": 50
+      },
+      {
+        "type": "Ambulance bill",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": 50
+      },
+      {
+        "type": "Medical bill",
+        "amount": 800,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Start saving",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Reduce the monthly payments",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Mortgage",
+        "monthly": 500
+      },
+      {
+        "name": "Car insurance",
+        "monthly": 130
+      },
+      {
+        "name": "Electricity",
+        "monthly": 120
+      },
+      {
+        "name": "Phone",
+        "monthly": 94
+      },
+      {
+        "name": "Water",
+        "monthly": 80
+      },
+      {
+        "name": "Fuel",
+        "monthly": 60
+      },
+      {
+        "name": "Subscriptions",
+        "monthly": 50
+      },
+      {
+        "name": "Rubbish collection",
+        "monthly": 35
+      },
+      {
+        "name": "Internet",
+        "monthly": 20
+      }
+    ]
+  },
+  "situation": "Cards, student loans and medical bills add up to about $80,000. The home is worth about $180,000, with $130,000 of that owned outright.",
+  "options": [
+    {
+      "name": "Ask for hardship rates on the cards",
+      "good": "The home is not part of the deal.",
+      "but": "Cards may be closed."
+    },
+    {
+      "name": "Look at borrowing against the home",
+      "good": "The rate may be lower than the cards.",
+      "but": "The home is at risk if payments are missed."
+    },
+    {
+      "name": "Set a fixed amount for the medical bill",
+      "good": "That bill becomes predictable.",
+      "but": "It takes longer to clear."
+    }
+  ],
+  "ask": [
+    "Which card has the highest rate?",
+    "What would be left each month if one payment went away?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

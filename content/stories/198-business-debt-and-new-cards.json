@@ -1,0 +1,54 @@
+{
+  "slug": "business-debt-and-new-cards",
+  "order": 198,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I had $70,000 cleared and took two cards two weeks later. How do I use them?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Former business owner",
+    "income": null,
+    "debts": [],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Emergency fund",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About half of the debt was from a business. The lawyer cost $2,500, and the cards are meant as cover while savings build up.",
+  "options": [
+    {
+      "name": "Keep them for emergencies only",
+      "good": "There is cover while savings grow.",
+      "but": "A card left unused may be closed."
+    },
+    {
+      "name": "Put one bill on a card and clear it",
+      "good": "The account stays active.",
+      "but": "It needs an automatic payment."
+    },
+    {
+      "name": "Swap the cards for savings over time",
+      "good": "There is less need to use credit.",
+      "but": "It takes months to build up."
+    }
+  ],
+  "ask": [
+    "What counts as an emergency?",
+    "How much could you save each month now?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "pay-fast-or-pay-as-normal",
+  "order": 133,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "My debt payments are manageable. Do I rush to clear it or build savings?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Debts",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Be debt free or build savings",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Regular payments fit the budget. Going faster would mean several years of cutting back.",
+  "options": [
+    {
+      "name": "Pay it off faster",
+      "good": "The payments end sooner.",
+      "but": "There is less for other things meanwhile."
+    },
+    {
+      "name": "Stay on normal payments and save",
+      "good": "Cash builds up.",
+      "but": "More interest is paid in total."
+    },
+    {
+      "name": "Choose a set extra amount",
+      "good": "It speeds up a little without cutting everything.",
+      "but": "It is slower than going all in."
+    }
+  ],
+  "ask": [
+    "What rate are you paying, and what do savings earn?",
+    "What would you give up to finish a year sooner?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

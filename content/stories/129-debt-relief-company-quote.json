@@ -1,0 +1,69 @@
+{
+  "slug": "debt-relief-company-quote",
+  "order": 129,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I’m late on three cards and was quoted $460 a month to settle. What do I check first?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Renting",
+    "work": "Employed",
+    "income": {
+      "amount": 1400,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [
+      {
+        "type": "Three credit cards, behind",
+        "amount": 22000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Settle the cards",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Rent",
+        "monthly": 750
+      }
+    ]
+  },
+  "situation": "Take-home pay is about $1,400 a month and rent is $750. The cards’ own hardship plans cost more than that.",
+  "options": [
+    {
+      "name": "Ask the company for fees in writing",
+      "good": "You can see the full cost.",
+      "but": "The cards are often left unpaid while it runs."
+    },
+    {
+      "name": "Get a non-profit adviser’s view",
+      "good": "You can compare a second plan.",
+      "but": "It may also be too much each month."
+    },
+    {
+      "name": "Ask what bankruptcy would cost",
+      "good": "You can compare all three.",
+      "but": "It affects credit for years."
+    }
+  ],
+  "ask": [
+    "After rent and $460, is about $190 enough for food and travel?",
+    "What happens if a lender will not settle?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

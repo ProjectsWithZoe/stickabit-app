@@ -1,0 +1,66 @@
+{
+  "slug": "loan-for-house-repairs",
+  "order": 141,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "I can’t keep up with a 13,000 loan for house repairs. What can I ask for?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": "Homeowner",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Loan for house repairs",
+        "amount": 13000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Mortgage",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Keep up with the loan",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A young homeowner borrowed for urgent repairs. There is no family who could help.",
+  "options": [
+    {
+      "name": "Ask the lender for lower payments",
+      "good": "It could fit the budget again.",
+      "but": "The loan may last longer."
+    },
+    {
+      "name": "Go through the budget with an adviser",
+      "good": "They may spot help you can claim.",
+      "but": "It takes some preparation."
+    },
+    {
+      "name": "Rent out a room",
+      "good": "It brings in money each month.",
+      "but": "It means sharing your home."
+    }
+  ],
+  "ask": [
+    "How much can you pay without missing the mortgage?",
+    "Have you missed a payment yet?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

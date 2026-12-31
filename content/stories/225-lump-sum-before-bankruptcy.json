@@ -1,0 +1,53 @@
+{
+  "slug": "lump-sum-before-bankruptcy",
+  "order": 225,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I’m due a lump sum and may go bankrupt after. What goes on the list?",
+  "topics": [
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Cover basics before filing",
+        "amount": null,
+        "by": "In a few months"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A lawyer has said reasonable basics are allowed, as long as every receipt is kept.",
+  "options": [
+    {
+      "name": "Overdue car repairs",
+      "good": "You can get to work.",
+      "but": "It could use a lot of it."
+    },
+    {
+      "name": "Things you will need all year",
+      "good": "Glasses, toiletries and household basics are covered.",
+      "but": "Storing too much may raise questions."
+    },
+    {
+      "name": "Agree a list with the lawyer first",
+      "good": "You know what is allowed.",
+      "but": "It takes some planning."
+    }
+  ],
+  "ask": [
+    "What have you put off paying for?",
+    "How will you store the receipts?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

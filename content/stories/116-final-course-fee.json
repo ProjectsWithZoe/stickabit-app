@@ -1,0 +1,60 @@
+{
+  "slug": "final-course-fee",
+  "order": 116,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I owe $2,000 before I can finish my course. Do I take a high-cost loan?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Studying, working extra shifts",
+    "income": null,
+    "debts": [
+      {
+        "type": "University bill",
+        "amount": 2000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Pay the last of the course bill",
+        "amount": 2000,
+        "by": "Before the final term"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The bill was once over $10,000 and extra shifts have paid most of it. Without the last part, the final term moves back a year.",
+  "options": [
+    {
+      "name": "Ask the university for a payment plan",
+      "good": "You could register while paying.",
+      "but": "They may want it all first."
+    },
+    {
+      "name": "Look for a hardship grant",
+      "good": "It may not need repaying.",
+      "but": "It may not come in time."
+    },
+    {
+      "name": "Take the high-cost loan",
+      "good": "You finish on time.",
+      "but": "A small loan can cost far more than $2,000 to repay."
+    }
+  ],
+  "ask": [
+    "What is the last date to pay?",
+    "What would the loan cost in total?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

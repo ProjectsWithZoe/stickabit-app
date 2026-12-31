@@ -1,0 +1,58 @@
+{
+  "slug": "lean-months-without-debt",
+  "order": 139,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "Our business had a very slow month. Can we still put something aside?",
+  "topics": [
+    "saving",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple",
+    "work": "Running a small business",
+    "income": {
+      "amount": 830,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Keep saving for retirement",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Three weeks without customers paying left about $830 after tax for two people. With no debt, it covered bills, food and $200 for retirement.",
+  "options": [
+    {
+      "name": "Save a small amount every month",
+      "good": "The habit survives slow months.",
+      "but": "There is less for the business."
+    },
+    {
+      "name": "Pause saving when pay is low",
+      "good": "More cash stays in hand.",
+      "but": "It can be hard to restart."
+    },
+    {
+      "name": "Build a slow-season fund in good months",
+      "good": "Quiet months are covered.",
+      "but": "It takes good months to fill."
+    }
+  ],
+  "ask": [
+    "What is the lowest month you have had this year?",
+    "How much do bills come to with nothing extra?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

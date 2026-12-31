@@ -1,0 +1,60 @@
+{
+  "slug": "credit-line-against-a-card",
+  "order": 140,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "I owe $15,000 on a card at 20%. Is it worth moving half to a credit line?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit card",
+        "amount": 15000,
+        "ratePercent": 20,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Pay less interest",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Another bank has a $7,500 credit line with a lower rate.",
+  "options": [
+    {
+      "name": "Move $7,500 across",
+      "good": "Half of the debt costs less.",
+      "but": "There are two payments to make, and the line is then full."
+    },
+    {
+      "name": "Leave it and pay extra",
+      "good": "One bill to follow.",
+      "but": "All of it stays at 20%."
+    },
+    {
+      "name": "Move a smaller part",
+      "good": "Some of the line is kept for emergencies.",
+      "but": "The saving is smaller."
+    }
+  ],
+  "ask": [
+    "Is the credit line’s rate fixed or can it change?",
+    "Is there a fee to move the money?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

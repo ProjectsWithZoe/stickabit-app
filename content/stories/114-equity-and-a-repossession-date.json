@@ -1,0 +1,60 @@
+{
+  "slug": "equity-and-a-repossession-date",
+  "order": 114,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I could lose my home soon but have $50,000 of equity. What are my choices?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Homeowner",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Mortgage, payments missed",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Keep the home or its value",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "There is no cash to catch up on the missed mortgage payments. The next step by the lender could be weeks away.",
+  "options": [
+    {
+      "name": "Ask the lender about a catch-up plan",
+      "good": "You could stay in the home.",
+      "but": "Payments would be higher for a while."
+    },
+    {
+      "name": "Sell before the date",
+      "good": "The equity could come to you.",
+      "but": "There is very little time."
+    },
+    {
+      "name": "Get urgent housing or legal advice",
+      "good": "Someone can say what stops or delays the process.",
+      "but": "It may involve fees or a court process."
+    }
+  ],
+  "ask": [
+    "What is the exact date on the letter?",
+    "How much is needed to catch up?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

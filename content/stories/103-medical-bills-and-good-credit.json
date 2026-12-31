@@ -1,0 +1,72 @@
+{
+  "slug": "medical-bills-and-good-credit",
+  "order": 103,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I owe $200,000 in medical bills and have good credit. What do I weigh up before bankruptcy?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Lives alone, renting",
+    "work": "Part-time, with delivery work",
+    "income": null,
+    "debts": [
+      {
+        "type": "Medical bills",
+        "amount": 200000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit cards",
+        "amount": 2500,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Car loan",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Deal with the medical bills",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The bills came at a time without health insurance. Work is now part-time with delivery jobs on the side, and there is a new one-year lease.",
+  "options": [
+    {
+      "name": "Ask the hospital about financial help",
+      "good": "A bill can sometimes be cut for people on a low income.",
+      "but": "It takes forms and proof of income."
+    },
+    {
+      "name": "Talk to a bankruptcy lawyer",
+      "good": "You learn what happens to the car and the lease.",
+      "but": "A credit score is likely to fall."
+    },
+    {
+      "name": "Ask for one plan across the bills",
+      "good": "There is a set monthly amount.",
+      "but": "On part-time pay it could last many years."
+    }
+  ],
+  "ask": [
+    "Is each bill correct and in your name?",
+    "What does the car cost each month?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

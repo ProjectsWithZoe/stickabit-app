@@ -1,0 +1,72 @@
+{
+  "slug": "first-year-of-a-court-plan",
+  "order": 208,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I’m a year into a court repayment plan. What helps it last?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Renting",
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Car loan",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Tax",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Finish the plan",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Save for retirement",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Car and tax debts are falling, rent goes out before it is due and retirement saving has gone up to get the employer’s match. Relatives no longer share the phone plan.",
+  "options": [
+    {
+      "name": "Save up before buying",
+      "good": "No new payment plans.",
+      "but": "You wait longer for things."
+    },
+    {
+      "name": "Use overtime for one-off costs",
+      "good": "The normal budget stays the same.",
+      "but": "Extra income may need to be reported."
+    },
+    {
+      "name": "Keep raising retirement savings",
+      "good": "The employer adds to it.",
+      "but": "Less is left each month."
+    }
+  ],
+  "ask": [
+    "Which bill was the easiest to cut?",
+    "What cost could come up this year?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

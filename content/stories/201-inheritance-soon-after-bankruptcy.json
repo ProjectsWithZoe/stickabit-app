@@ -1,0 +1,48 @@
+{
+  "slug": "inheritance-soon-after-bankruptcy",
+  "order": 201,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I inherited money just after my bankruptcy. Could it be taken?",
+  "topics": [
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Keep part of an inheritance",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The debts were cleared at the start of the month. Money inherited within 180 days of the filing date may have to go to the people who were owed.",
+  "options": [
+    {
+      "name": "Ask the lawyer what can be protected",
+      "good": "Some of it may be yours to keep.",
+      "but": "It depends on the state and what was used before."
+    },
+    {
+      "name": "Leave the money untouched for now",
+      "good": "Nothing has to be paid back later.",
+      "but": "You can’t use it while you wait."
+    }
+  ],
+  "ask": [
+    "What date did you file, and what date counts for the inheritance?",
+    "How much of your protected allowance is left?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

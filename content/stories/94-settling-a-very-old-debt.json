@@ -1,0 +1,60 @@
+{
+  "slug": "settling-a-very-old-debt",
+  "order": 94,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I want to settle a very old debt for a job check. Could that restart the clock?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Applying for a job with a background check",
+    "income": null,
+    "debts": [
+      {
+        "type": "Old debt",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Settle an old debt",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The debt has not been touched for more than seven years and is off the credit report. A job background check is coming up.",
+  "options": [
+    {
+      "name": "Ask a consumer lawyer first",
+      "good": "You learn the time limits where you live.",
+      "but": "There may be a fee."
+    },
+    {
+      "name": "Ask for settlement terms in writing",
+      "good": "You see the offer before paying anything.",
+      "but": "Contact or a payment may affect the time limit."
+    },
+    {
+      "name": "Leave it and explain it at the check",
+      "good": "No money goes out.",
+      "but": "They may ask why it was not dealt with."
+    }
+  ],
+  "ask": [
+    "Which state’s rules apply to the debt?",
+    "What does the job check ask about old debts?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

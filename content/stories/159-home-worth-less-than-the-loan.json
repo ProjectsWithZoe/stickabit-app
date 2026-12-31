@@ -1,0 +1,61 @@
+{
+  "slug": "home-worth-less-than-the-loan",
+  "order": 159,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My flat has lost $150,000 in value and my job looks uncertain. How do I prepare?",
+  "topics": [
+    "saving",
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Homeowner, living alone",
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Mortgage",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Be ready for a job loss",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "It was bought for $350,000 and is now worth about $200,000. Payments are up to date and there are six months of savings.",
+  "options": [
+    {
+      "name": "Add to the emergency fund",
+      "good": "Seven or eight months lasts longer than six.",
+      "but": "It means cutting back now."
+    },
+    {
+      "name": "Look for work before you need it",
+      "good": "You choose from a job, not a gap.",
+      "but": "It takes evenings and weekends."
+    },
+    {
+      "name": "Check whether you could rent it out",
+      "good": "Rent could cover part of the mortgage.",
+      "but": "Building rules may not allow it."
+    }
+  ],
+  "ask": [
+    "How low could your monthly costs go?",
+    "What help does the lender offer if income stops?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

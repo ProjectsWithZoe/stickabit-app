@@ -1,0 +1,58 @@
+{
+  "slug": "full-time-and-nothing-left",
+  "order": 183,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I earn $25 an hour and nothing is left each month. Where does it go?",
+  "topics": [
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Renting",
+    "work": "Full-time at $25 an hour",
+    "income": null,
+    "debts": [],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Have something left each month",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Rent",
+        "monthly": 900
+      }
+    ]
+  },
+  "situation": "Rent is $900. Food is cooked at home, and the car is 20 years old with no money set aside for repairs.",
+  "options": [
+    {
+      "name": "Track one full month",
+      "good": "You see the costs that don’t show in a list.",
+      "but": "It won’t raise your pay."
+    },
+    {
+      "name": "Start a small car fund",
+      "good": "A repair has some money behind it.",
+      "but": "Even $20 a week has to come from somewhere."
+    },
+    {
+      "name": "Look for higher pay",
+      "good": "It changes every month after.",
+      "but": "It can take months to find."
+    }
+  ],
+  "ask": [
+    "What is your take-home pay after tax?",
+    "What would you do if the car stopped tomorrow?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "overpay-at-seven-percent",
+  "order": 166,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My mortgage rate is just over 7%. Does spare money go there or into investments?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Homeowner",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Mortgage",
+        "amount": null,
+        "ratePercent": 7.1,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Choose where spare money goes",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The home was bought a few months ago and there is money left over each month.",
+  "options": [
+    {
+      "name": "Pay extra on the mortgage",
+      "good": "Interest is saved at a known rate.",
+      "but": "The money is hard to get back."
+    },
+    {
+      "name": "Invest it",
+      "good": "It could grow by more.",
+      "but": "It could also fall."
+    },
+    {
+      "name": "Split it",
+      "good": "Some certainty and some growth.",
+      "but": "Neither gets the full amount."
+    }
+  ],
+  "ask": [
+    "How many months of bills are in savings?",
+    "What would you do if rates fell?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "large-raise-low-rate-loan",
+  "order": 179,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I got a $23,000 raise and want to retire at 55. Where could it go?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Single",
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Student loan",
+        "amount": null,
+        "ratePercent": 4,
+        "monthlyPayment": 320
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Retire early",
+        "amount": null,
+        "by": "At 55"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "15% of pay already goes to retirement, and the employer adds 10%. The only debt is a student loan at $320 a month and a low rate.",
+  "options": [
+    {
+      "name": "Raise retirement saving",
+      "good": "More years to grow.",
+      "but": "It is locked away for longer."
+    },
+    {
+      "name": "Build money you can use before retirement age",
+      "good": "It fills the gap if you stop at 55.",
+      "but": "It may be taxed differently."
+    },
+    {
+      "name": "Clear the student loan",
+      "good": "A payment ends.",
+      "but": "The rate is low, so little interest is saved."
+    }
+  ],
+  "ask": [
+    "How much will the raise add to monthly pay?",
+    "What would a year cost you at 55?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

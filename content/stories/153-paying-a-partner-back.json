@@ -1,0 +1,61 @@
+{
+  "slug": "paying-a-partner-back",
+  "order": 153,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My partner covered my costs for a year. How do we set up paying it back?",
+  "topics": [
+    "family",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple",
+    "work": "Working again after a year out",
+    "income": null,
+    "debts": [
+      {
+        "type": "Owed to a partner",
+        "amount": null,
+        "ratePercent": 0,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Repay a partner",
+        "amount": null,
+        "by": "In about three years"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The total is in the high $20,000s and there is no written agreement. The idea is about $750 a month.",
+  "options": [
+    {
+      "name": "Pay it straight to your partner",
+      "good": "It is simple and easy to track.",
+      "but": "They decide what it goes on."
+    },
+    {
+      "name": "Pay it towards their student loan",
+      "good": "Their debt falls directly.",
+      "but": "Extra payments need to be recorded properly."
+    },
+    {
+      "name": "Write down a simple agreement first",
+      "good": "Both people know the total and the end date.",
+      "but": "It takes a talk about what happens if things change."
+    }
+  ],
+  "ask": [
+    "What happens to the plan if one income stops?",
+    "How will you both keep a record?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

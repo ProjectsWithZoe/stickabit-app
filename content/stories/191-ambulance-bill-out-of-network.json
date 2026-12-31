@@ -1,0 +1,60 @@
+{
+  "slug": "ambulance-bill-out-of-network",
+  "order": 191,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I got a $3,000 ambulance bill even with insurance. Can I question it?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Ambulance bill",
+        "amount": 3000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Lower or spread the bill",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The ambulance company says it was outside the insurance network.",
+  "options": [
+    {
+      "name": "Appeal to the insurer",
+      "good": "An emergency may be treated differently.",
+      "but": "It takes letters and time."
+    },
+    {
+      "name": "Ask the company for a lower price",
+      "good": "They may reduce it for quick payment.",
+      "but": "You need some cash ready."
+    },
+    {
+      "name": "Ask for monthly payments",
+      "good": "The cost is spread out.",
+      "but": "The full $3,000 is still paid."
+    }
+  ],
+  "ask": [
+    "What reason did the insurer give for its share?",
+    "What monthly amount could you manage?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

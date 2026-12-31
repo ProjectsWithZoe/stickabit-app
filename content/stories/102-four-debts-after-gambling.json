@@ -1,0 +1,86 @@
+{
+  "slug": "four-debts-after-gambling",
+  "order": 102,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I stopped gambling and cleared three cards. How do I tackle the other four debts?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Single, homeowner",
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Mortgage",
+        "amount": 180000,
+        "ratePercent": 5.5,
+        "monthlyPayment": 1100
+      },
+      {
+        "type": "Loan against the home",
+        "amount": 37000,
+        "ratePercent": 13,
+        "monthlyPayment": 500
+      },
+      {
+        "type": "Credit card",
+        "amount": 18000,
+        "ratePercent": 22,
+        "monthlyPayment": 360
+      },
+      {
+        "type": "Loan from retirement savings",
+        "amount": 15000,
+        "ratePercent": 10,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card on a hardship plan",
+        "amount": 7500,
+        "ratePercent": 10,
+        "monthlyPayment": 390
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the cards, then the home loan",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Closing three cards took $8,800 off the total. Pay is about $2,500 every two weeks, after a pension and a retirement loan payment of about $220.",
+  "options": [
+    {
+      "name": "Finish the hardship plan card early",
+      "good": "A $390 payment is freed.",
+      "but": "It has one of the lowest rates."
+    },
+    {
+      "name": "Put extra on the 22% card",
+      "good": "The highest rate shrinks.",
+      "but": "At $18,000 it takes a while to see it close."
+    },
+    {
+      "name": "Pause extra retirement saving",
+      "good": "A little more goes to debt each payday.",
+      "but": "Less is put away for later."
+    }
+  ],
+  "ask": [
+    "How much extra can you pay each month?",
+    "What has made it easier to keep going this year?"
+  ],
+  "support": [
+    "gambling"
+  ],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

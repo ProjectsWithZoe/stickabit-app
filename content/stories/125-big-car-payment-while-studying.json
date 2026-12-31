@@ -1,0 +1,72 @@
+{
+  "slug": "big-car-payment-while-studying",
+  "order": 125,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My car costs $800 a month and I’m still studying. Keep it, sell it or swap it?",
+  "topics": [
+    "paying-off",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Renting",
+    "work": "About 32 hours a week, studying",
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit cards",
+        "amount": 10000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Car loan",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": 800
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the cards",
+        "amount": 10000,
+        "by": null
+      },
+      {
+        "name": "Finish the degree",
+        "amount": null,
+        "by": "In about three years"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "There is about $10,000 on cards. Work is about 32 hours a week alongside a degree with three years to go.",
+  "options": [
+    {
+      "name": "Sell and buy something cheaper",
+      "good": "Part of the $800 could go to the cards.",
+      "but": "If the loan is larger than the price, the gap has to be paid."
+    },
+    {
+      "name": "Refinance the car loan",
+      "good": "The payment could drop.",
+      "but": "A longer loan can cost more overall."
+    },
+    {
+      "name": "Keep the car and work on card rates",
+      "good": "Nothing changes with travel.",
+      "but": "$800 a month stays."
+    }
+  ],
+  "ask": [
+    "What is the car worth, and what is left on the loan?",
+    "How much could you pay the cards with half of that $800?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

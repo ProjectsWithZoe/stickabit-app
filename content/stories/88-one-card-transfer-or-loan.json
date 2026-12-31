@@ -1,0 +1,66 @@
+{
+  "slug": "one-card-transfer-or-loan",
+  "order": 88,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Most of my $700 card payment is interest. Balance transfer or loan?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Homeowner",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit card",
+        "amount": 22000,
+        "ratePercent": 22,
+        "monthlyPayment": 700
+      },
+      {
+        "type": "Mortgage",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the card",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "One card holds the whole $22,000 and is no longer used. Between $400 and $450 of each payment goes on interest. The only other debt is a mortgage.",
+  "options": [
+    {
+      "name": "Move it to a 0% card",
+      "good": "For the length of the deal, every payment comes off the debt.",
+      "but": "There is usually a fee, and the limit may not cover it all."
+    },
+    {
+      "name": "Take a fixed loan",
+      "good": "There is a set end date.",
+      "but": "The rate depends on the application."
+    },
+    {
+      "name": "Stay put and pay more",
+      "good": "Nothing new to apply for.",
+      "but": "Interest carries on at 22%."
+    }
+  ],
+  "ask": [
+    "At $700 a month, how much would be left when a 21-month deal ends?",
+    "What would the transfer fee be?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

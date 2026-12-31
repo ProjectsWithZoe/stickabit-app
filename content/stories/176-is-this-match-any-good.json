@@ -1,0 +1,53 @@
+{
+  "slug": "is-this-match-any-good",
+  "order": 176,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My new employer adds 30% of what I save, up to 3% of my pay. What is it worth?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed, new job",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Save for retirement",
+        "amount": null,
+        "by": "Each year"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The most the employer adds is about $3,500 a year. The plan is to save $25,000 to $30,000 a year.",
+  "options": [
+    {
+      "name": "Save enough to get the full match",
+      "good": "You collect all of the $3,500.",
+      "but": "It takes 10% of your pay."
+    },
+    {
+      "name": "Save more than that",
+      "good": "Retirement savings grow faster.",
+      "but": "There is no match on the extra."
+    },
+    {
+      "name": "Send the extra to another account",
+      "good": "You may get more choice.",
+      "but": "It is one more account to manage."
+    }
+  ],
+  "ask": [
+    "When does the employer’s money become yours to keep?",
+    "What else are you saving for?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

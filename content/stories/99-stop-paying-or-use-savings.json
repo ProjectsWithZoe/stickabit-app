@@ -1,0 +1,95 @@
+{
+  "slug": "stop-paying-or-use-savings",
+  "order": 99,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I have $7,500 saved and $14,000 on cards. Pay them down or stop and settle?",
+  "topics": [
+    "paying-off",
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Full-time",
+    "income": {
+      "amount": 2600,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [
+      {
+        "type": "Personal loan",
+        "amount": 15000,
+        "ratePercent": null,
+        "monthlyPayment": 430
+      },
+      {
+        "type": "Credit card",
+        "amount": 5000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 3600,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 2200,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 1900,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 1500,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 7500,
+    "goals": [
+      {
+        "name": "Get the cards under control",
+        "amount": null,
+        "by": "In the coming year"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Take-home pay is $2,600 a month. A loan and the minimum payments on five cards leave little spare, and there is limited time for extra work.",
+  "options": [
+    {
+      "name": "Clear the smallest cards with savings",
+      "good": "Three of them add up to about $5,600.",
+      "but": "Under $2,000 is left for emergencies."
+    },
+    {
+      "name": "Stop paying and offer less later",
+      "good": "Cash builds up in the meantime.",
+      "but": "Charges, collection calls and court claims are possible."
+    },
+    {
+      "name": "Ask for hardship terms while still up to date",
+      "good": "Rates may be lowered.",
+      "but": "The cards may be closed."
+    }
+  ],
+  "ask": [
+    "What would you do if one lender went to court?",
+    "How many months of bills would $7,500 cover?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

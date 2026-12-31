@@ -1,0 +1,62 @@
+{
+  "slug": "large-debt-new-job",
+  "order": 128,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "I owe 85,000, some at 28%, and have a new job. How do I plan the long haul?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": null,
+    "work": "Employed, new job",
+    "income": null,
+    "debts": [
+      {
+        "type": "Debts, some at 28%",
+        "amount": 85000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear all the debt",
+        "amount": 85000,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Payments are automatic and food is cooked at home. Costly insurance policies are also being paid for.",
+  "options": [
+    {
+      "name": "Review the insurance policies",
+      "good": "A cancelled policy frees money each month.",
+      "but": "Some have exit charges or cover you still need."
+    },
+    {
+      "name": "Aim extra money at the 28% part",
+      "good": "The highest interest shrinks.",
+      "but": "The total falls slowly at first."
+    },
+    {
+      "name": "Ask a debt adviser about the total",
+      "good": "Someone checks for other routes.",
+      "but": "Some routes affect credit for years."
+    }
+  ],
+  "ask": [
+    "What does each insurance policy cover?",
+    "How much comes off the total each month?"
+  ],
+  "support": [
+    "gambling"
+  ],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

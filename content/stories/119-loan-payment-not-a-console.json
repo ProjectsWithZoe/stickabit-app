@@ -1,0 +1,61 @@
+{
+  "slug": "loan-payment-not-a-console",
+  "order": 119,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "I put $700 on my student loan and skipped a big buy. Is there a middle way?",
+  "topics": [
+    "paying-off",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Student loan",
+        "amount": 18000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the student loan",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The loan has gone from more than $30,000 to under $18,000 in less than two years.",
+  "options": [
+    {
+      "name": "Keep sending spare money to the loan",
+      "good": "It ends sooner.",
+      "but": "Fun spending waits."
+    },
+    {
+      "name": "Save a little each month for treats",
+      "good": "The next big buy is already paid for.",
+      "but": "The loan takes longer."
+    },
+    {
+      "name": "Choose a treat at each $5,000 cleared",
+      "good": "There is something fixed to aim for.",
+      "but": "It needs a budget of its own."
+    }
+  ],
+  "ask": [
+    "How much a month goes to the loan now?",
+    "What would you like to buy once it is gone?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

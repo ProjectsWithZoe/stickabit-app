@@ -1,0 +1,66 @@
+{
+  "slug": "plan-leaves-300-a-month",
+  "order": 209,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "A court plan would cost up to $2,500 a month and leave me $300. What am I missing?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Homeowner",
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit cards",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Medical bills",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Find a payment that fits",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Income and home equity rule out having the debts cleared. The card companies’ own hardship plans would cost about the same.",
+  "options": [
+    {
+      "name": "See a second lawyer",
+      "good": "They may count costs differently.",
+      "but": "It takes more time."
+    },
+    {
+      "name": "Ask a non-profit about one card plan",
+      "good": "It can be compared with $2,500.",
+      "but": "Medical bills may not be included."
+    },
+    {
+      "name": "Look at selling the home",
+      "good": "Equity could pay the debts.",
+      "but": "You would need somewhere to live."
+    }
+  ],
+  "ask": [
+    "Which costs did the $300 figure include?",
+    "How much equity is there in the home?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

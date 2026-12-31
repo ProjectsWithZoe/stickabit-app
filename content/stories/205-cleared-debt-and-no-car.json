@@ -1,0 +1,54 @@
+{
+  "slug": "cleared-debt-and-no-car",
+  "order": 205,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I had $160,000 cleared and handed back an $800 a month car. How do I replace it?",
+  "topics": [
+    "paying-off",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple",
+    "work": "One earner on overtime, one not working",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Buy a used car",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A partner’s income is only high because of extra overtime. The next car will be a used one.",
+  "options": [
+    {
+      "name": "Save and buy a cheap car with cash",
+      "good": "There is no payment.",
+      "but": "An older car may need repairs."
+    },
+    {
+      "name": "Take a small loan and refinance later",
+      "good": "You can drive sooner.",
+      "but": "The rate may be high at first."
+    },
+    {
+      "name": "Share one car for a few months",
+      "good": "You save the full cost.",
+      "but": "It depends on both work patterns."
+    }
+  ],
+  "ask": [
+    "What monthly amount would fit without overtime?",
+    "How much could you save in three months?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

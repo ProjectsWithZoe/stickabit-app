@@ -1,0 +1,66 @@
+{
+  "slug": "two-zero-percent-cards-for-repairs",
+  "order": 131,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "Repairs put me $11,000 in debt at 0%. Do I carry on with $1,500 a month?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Two jobs",
+    "income": null,
+    "debts": [
+      {
+        "type": "Two 0% credit cards",
+        "amount": 11000,
+        "ratePercent": 0,
+        "monthlyPayment": 1500
+      }
+    ],
+    "savings": 1000,
+    "goals": [
+      {
+        "name": "Clear both cards",
+        "amount": 11000,
+        "by": "Before the 0% ends in autumn 2027"
+      },
+      {
+        "name": "Rebuild savings",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Two cards hold the debt, with deals ending in September and November 2027. Two jobs also leave about $500 a month for savings, which now stand at $1,000.",
+  "options": [
+    {
+      "name": "Keep paying $1,500",
+      "good": "It could be gone in about eight months.",
+      "but": "Savings grow slowly."
+    },
+    {
+      "name": "Pay less and save more",
+      "good": "The deals last long enough at about $1,200 a month.",
+      "but": "There is less room for a mistake with dates."
+    },
+    {
+      "name": "Use the $2,000 to $3,000 settlement on it",
+      "good": "It could end sooner.",
+      "but": "The settlement date is not known."
+    }
+  ],
+  "ask": [
+    "What would each card charge after its deal ends?",
+    "How much would cover the next repair?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

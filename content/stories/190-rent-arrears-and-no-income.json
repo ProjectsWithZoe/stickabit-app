@@ -1,0 +1,60 @@
+{
+  "slug": "rent-arrears-and-no-income",
+  "order": 190,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I have no income and an eviction notice. What can I still do about the rent?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Renting, eviction notice",
+    "work": "No income",
+    "income": null,
+    "debts": [
+      {
+        "type": "Rent arrears",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Find somewhere to stay",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The arrears grew over several months and the landlord has already tried to agree a plan. A games console and a TV could be sold.",
+  "options": [
+    {
+      "name": "Call a housing helpline today",
+      "good": "They can say what the notice means and where to go.",
+      "but": "Lines can be busy."
+    },
+    {
+      "name": "Ask about emergency rent help",
+      "good": "It could cover some of the arrears.",
+      "but": "Funds may have run out."
+    },
+    {
+      "name": "Sell what you can",
+      "good": "It pays for a few days.",
+      "but": "It will not clear the rent."
+    }
+  ],
+  "ask": [
+    "What date is on the notice?",
+    "Who could store your things for a week?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

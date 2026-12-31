@@ -1,0 +1,96 @@
+{
+  "slug": "first-job-high-interest",
+  "order": 86,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My first job pays well but $600 a month goes on interest. What are the ways out?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Living with family",
+    "work": "Employed, first job after university",
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit card",
+        "amount": 10000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Closed card on a payment plan",
+        "amount": 7000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Student loan",
+        "amount": 5000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 3200,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Personal loan",
+        "amount": 2000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 1900,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 1600,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Combine or clear the cards",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Cards paid for study and living costs. This person has moved back home, so living costs are now low, but loan applications are being refused.",
+  "options": [
+    {
+      "name": "Put the rent money on one card",
+      "good": "The balances fall without a new loan.",
+      "but": "Interest carries on while it is paid down."
+    },
+    {
+      "name": "Ask each card for a lower rate",
+      "good": "More of each payment comes off the debt.",
+      "but": "They may close the card or say no."
+    },
+    {
+      "name": "Try for a combining loan later",
+      "good": "Lower balances may help an application.",
+      "but": "It means waiting, and it could still be refused."
+    }
+  ],
+  "ask": [
+    "What can you pay each month now that you live at home?",
+    "Are any more course costs due?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

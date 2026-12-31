@@ -1,0 +1,66 @@
+{
+  "slug": "car-paid-off-500-free",
+  "order": 188,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My car is paid off and $500 a month is free. How do I share it out?",
+  "topics": [
+    "paying-off",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Car owner",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Other debts",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Pay down other debts",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Budget for days out",
+        "amount": null,
+        "by": "Each month"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Some goes to other debts, and some is wanted for a few days out each month.",
+  "options": [
+    {
+      "name": "Most to debt, a little for days out",
+      "good": "The debt falls and there is room for fun.",
+      "but": "Each gets less than all of it."
+    },
+    {
+      "name": "All to debt for six months",
+      "good": "$3,000 comes off.",
+      "but": "Days out wait."
+    },
+    {
+      "name": "Save some for the car",
+      "good": "An older car will need repairs.",
+      "but": "Debt takes longer."
+    }
+  ],
+  "ask": [
+    "What do the other debts charge?",
+    "What does a day out cost?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

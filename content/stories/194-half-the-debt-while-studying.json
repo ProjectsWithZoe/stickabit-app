@@ -1,0 +1,76 @@
+{
+  "slug": "half-the-debt-while-studying",
+  "order": 194,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I halved $20,000 of debt on part-time teaching pay. What gets me to zero?",
+  "topics": [
+    "paying-off",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Single parent with a partner",
+    "work": "Part-time teacher, studying",
+    "income": {
+      "amount": 32000,
+      "period": "year",
+      "tax": "unknown"
+    },
+    "debts": [
+      {
+        "type": "Other debts",
+        "amount": 10000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Student loans",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Clear the rest of the debt",
+        "amount": null,
+        "by": "Six months after the course"
+      },
+      {
+        "name": "Clear student loans",
+        "amount": null,
+        "by": "In five years"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Pay is about $32,000 a year. The car is now paid off, one loan is gone, and a payday advance fills the gap most months.",
+  "options": [
+    {
+      "name": "Use the old car payment to replace the advance",
+      "good": "The fees stop.",
+      "but": "The debt waits a few months."
+    },
+    {
+      "name": "Send it to the next debt",
+      "good": "The balance keeps falling.",
+      "but": "The advance carries on."
+    },
+    {
+      "name": "Hold steady until full-time work",
+      "good": "Pay could go up to about $85,000.",
+      "but": "It depends on finishing the course and finding the job."
+    }
+  ],
+  "ask": [
+    "What does the advance cost each month?",
+    "When does the course end?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

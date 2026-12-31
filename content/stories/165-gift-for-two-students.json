@@ -1,0 +1,59 @@
+{
+  "slug": "gift-for-two-students",
+  "order": 165,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My children at college were each given $10,000. What could they do with it?",
+  "topics": [
+    "family",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Parent of two college students",
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": 10000,
+    "goals": [
+      {
+        "name": "Emergency fund for each child",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Be ready to live independently",
+        "amount": null,
+        "by": "After college"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "One finishes in the spring and one has two more years. Neither has any debt, and both will pay their own way after college.",
+  "options": [
+    {
+      "name": "Keep it in savings until after college",
+      "good": "It covers a deposit, a move or a job hunt.",
+      "but": "It grows slowly."
+    },
+    {
+      "name": "Keep part and invest part",
+      "good": "Some has years to grow.",
+      "but": "The invested part can fall."
+    },
+    {
+      "name": "Leave it all to them",
+      "good": "They learn by choosing.",
+      "but": "It could be spent quickly."
+    }
+  ],
+  "ask": [
+    "What will the first three months after college cost?",
+    "What does each of them want it for?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

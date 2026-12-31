@@ -1,0 +1,67 @@
+{
+  "slug": "renting-after-bankruptcy",
+  "order": 220,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I rent and lease a car. What would bankruptcy change?",
+  "topics": [
+    "behind",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Single, renting",
+    "work": "Full-time",
+    "income": null,
+    "debts": [
+      {
+        "type": "Debts",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Car lease",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Keep renting",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A single person in their twenties can’t cover the debts and living costs from one wage. Buying a home is not planned.",
+  "options": [
+    {
+      "name": "Ask a lawyer about both leases",
+      "good": "You learn what happens to each.",
+      "but": "Some charge for the meeting."
+    },
+    {
+      "name": "Sign a new home lease before filing",
+      "good": "The home is settled first.",
+      "but": "Forms may ask about it later."
+    },
+    {
+      "name": "Try a debt plan first",
+      "good": "There is no bankruptcy on record.",
+      "but": "It may take years."
+    }
+  ],
+  "ask": [
+    "When does each lease end?",
+    "What do local landlords check?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

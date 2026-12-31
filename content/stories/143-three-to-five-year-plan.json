@@ -1,0 +1,78 @@
+{
+  "slug": "three-to-five-year-plan",
+  "order": 143,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I want to clear old debts and buy a small home in five years. Where does a plan start?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed, working from home",
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit cards",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Debt in collections",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Student loans",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear old debts",
+        "amount": null,
+        "by": "In three to five years"
+      },
+      {
+        "name": "Buy a small home",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Living costs have dropped a lot and the car is paid off. There are cards, a debt in collections and a past car repossession, plus student loans.",
+  "options": [
+    {
+      "name": "Get the credit reports first",
+      "good": "You see every debt and date.",
+      "but": "It can be a long list."
+    },
+    {
+      "name": "Clear the cards, then the collections",
+      "good": "New interest slows down.",
+      "but": "Old debts wait."
+    },
+    {
+      "name": "Find a second job",
+      "good": "It could all happen sooner.",
+      "but": "It takes time and energy every week."
+    }
+  ],
+  "ask": [
+    "How much is spare each month since costs dropped?",
+    "How much would a deposit need to be?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

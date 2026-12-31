@@ -1,0 +1,66 @@
+{
+  "slug": "mortgage-on-one-wage",
+  "order": 195,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My husband lost his job. Do we use savings to keep every bill the same?",
+  "topics": [
+    "behind",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple, homeowners",
+    "work": "One employed, one looking for work",
+    "income": null,
+    "debts": [
+      {
+        "type": "Mortgage",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Keep paying the mortgage",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Protect the emergency fund",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "One wage covers the mortgage, with very little left after food, power and insurance. No payment has been missed.",
+  "options": [
+    {
+      "name": "Use a set amount of savings each month",
+      "good": "Bills stay on time and you know how long it lasts.",
+      "but": "The fund gets smaller."
+    },
+    {
+      "name": "Call the mortgage lender now",
+      "good": "You hear what help there is before you need it.",
+      "but": "It may not start until a payment is hard to make."
+    },
+    {
+      "name": "Cut more now",
+      "good": "Savings last longer.",
+      "but": "Most easy cuts have been made."
+    }
+  ],
+  "ask": [
+    "How many months would savings cover the gap?",
+    "At what amount would you make a bigger change?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

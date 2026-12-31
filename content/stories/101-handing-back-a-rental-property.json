@@ -1,0 +1,83 @@
+{
+  "slug": "handing-back-a-rental-property",
+  "order": 101,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I filed for bankruptcy and am giving up a rental property. What happens to it until then?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Landlord",
+    "income": null,
+    "debts": [
+      {
+        "type": "Mortgage on a rental property",
+        "amount": 180000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Second loan on the property",
+        "amount": 20000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit cards",
+        "amount": 20000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Medical bills",
+        "amount": 2000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Finish the bankruptcy",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Live within a budget",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The property has a $180,000 mortgage and a second loan of $20,000. There is also $20,000 on cards, some medical bills and unpaid rent on a lease.",
+  "options": [
+    {
+      "name": "Ask the lawyer about the second loan",
+      "good": "You know whether it is covered.",
+      "but": "The answer may take time."
+    },
+    {
+      "name": "Keep paying to look after the building",
+      "good": "It stays in better condition.",
+      "but": "Heating and visits cost money."
+    },
+    {
+      "name": "Ask the bank to take it back early",
+      "good": "It could be off your hands sooner.",
+      "but": "They may not reply or agree."
+    }
+  ],
+  "ask": [
+    "Whose name is on the insurance until it changes hands?",
+    "What will your monthly budget be once the case ends?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

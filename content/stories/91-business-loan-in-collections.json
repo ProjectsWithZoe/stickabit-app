@@ -1,0 +1,60 @@
+{
+  "slug": "business-loan-in-collections",
+  "order": 91,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My $290,000 business loan is in collections. Can I ask to pay in instalments?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Good income",
+    "income": null,
+    "debts": [
+      {
+        "type": "Business loan",
+        "amount": 290000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Agree a payment plan",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "There is money in the bank and a good income, but not enough to repay everything at once without using nearly all of it.",
+  "options": [
+    {
+      "name": "Ask for a payment plan in writing",
+      "good": "You keep some cash in reach.",
+      "but": "They may ask for full details of what you own."
+    },
+    {
+      "name": "Offer a lump sum",
+      "good": "It could settle the matter sooner.",
+      "but": "They can refuse, and savings drop."
+    },
+    {
+      "name": "Get a lawyer to deal with them",
+      "good": "They know what these lenders accept.",
+      "but": "Fees come on top of the debt."
+    }
+  ],
+  "ask": [
+    "Did you give a personal guarantee?",
+    "How much cash do you need to keep for a year of bills?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

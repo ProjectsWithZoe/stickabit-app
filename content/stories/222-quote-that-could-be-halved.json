@@ -1,0 +1,83 @@
+{
+  "slug": "quote-that-could-be-halved",
+  "order": 222,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I was quoted $1,800 a month for a court plan. Could it be half that?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple, homeowners",
+    "work": "Two earners",
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit cards",
+        "amount": 30000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Truck loan",
+        "amount": 15000,
+        "ratePercent": 16,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Three court judgments",
+        "amount": 11000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Car loan",
+        "amount": 7000,
+        "ratePercent": 13,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Stop money being taken from wages",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Keep the home",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Money was being taken from wages, at almost $1,500 a month. Some card debts may be too old to collect, and both vehicles are worth less than their loans.",
+  "options": [
+    {
+      "name": "Ask how each debt was counted",
+      "good": "Old debts might be challenged.",
+      "but": "It takes checking one by one."
+    },
+    {
+      "name": "Ask about lowering the car loans",
+      "good": "The rate or balance may drop.",
+      "but": "It depends on how old each loan is."
+    },
+    {
+      "name": "Pay the three court judgments",
+      "good": "That is $11,000 instead of a five-year plan.",
+      "but": "The cash is not there today."
+    }
+  ],
+  "ask": [
+    "What is the date of the last payment on each card?",
+    "What did the $1,800 include?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

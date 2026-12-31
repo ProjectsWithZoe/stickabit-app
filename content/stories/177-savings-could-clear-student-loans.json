@@ -1,0 +1,65 @@
+{
+  "slug": "savings-could-clear-student-loans",
+  "order": 177,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I have $27,000 saved and owe $23,000. Clear it or keep the cash?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed, new job",
+    "income": {
+      "amount": 70000,
+      "period": "year",
+      "tax": "unknown"
+    },
+    "debts": [
+      {
+        "type": "Student loans",
+        "amount": 23000,
+        "ratePercent": 5.5,
+        "monthlyPayment": 290
+      }
+    ],
+    "savings": 27000,
+    "goals": [
+      {
+        "name": "Clear student loans",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The loans charge 5.5% and savings earn 4%. Payments are $290 a month and a new job pays $70,000.",
+  "options": [
+    {
+      "name": "Clear it all now",
+      "good": "The $290 payment ends.",
+      "but": "Only $4,000 is left in savings."
+    },
+    {
+      "name": "Keep a cushion and pay down part",
+      "good": "There are three to six months of costs in reach.",
+      "but": "Some interest carries on."
+    },
+    {
+      "name": "Keep paying $290",
+      "good": "All the cash stays available.",
+      "but": "It would take about eight years."
+    }
+  ],
+  "ask": [
+    "What do three months of costs come to?",
+    "How fast could you save it back?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

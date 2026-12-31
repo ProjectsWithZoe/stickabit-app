@@ -1,0 +1,57 @@
+{
+  "slug": "job-that-blocks-a-second-job",
+  "order": 185,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I earn $45,000 and my job won’t allow a second one. What are the choices?",
+  "topics": [
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Full-time, salaried",
+    "income": {
+      "amount": 45000,
+      "period": "year",
+      "tax": "before"
+    },
+    "debts": [],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Cover food and fuel",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The contract says extra work needs permission, and it was refused. A raise was refused too, and fuel and food are hard to cover.",
+  "options": [
+    {
+      "name": "Ask again with a date for a pay review",
+      "good": "There is something to work towards.",
+      "but": "It could still be no."
+    },
+    {
+      "name": "Ask for a day at home each week",
+      "good": "Fuel costs drop.",
+      "but": "It depends on the job."
+    },
+    {
+      "name": "Look for a different main job",
+      "good": "Pay could go up.",
+      "but": "It may take a long time to find."
+    }
+  ],
+  "ask": [
+    "What do rent and fuel take from each payday?",
+    "What exactly does the contract say about other work?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

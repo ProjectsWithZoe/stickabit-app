@@ -1,0 +1,102 @@
+{
+  "slug": "surprise-money-car-or-card",
+  "order": 105,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I have $1,400 I didn’t expect. Repairs, savings or a debt?",
+  "topics": [
+    "saving",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Recently separated",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Car loan",
+        "amount": 10000,
+        "ratePercent": 7,
+        "monthlyPayment": 260
+      },
+      {
+        "type": "Personal loan",
+        "amount": 6700,
+        "ratePercent": 13,
+        "monthlyPayment": 250
+      },
+      {
+        "type": "Loan",
+        "amount": 6300,
+        "ratePercent": 10,
+        "monthlyPayment": 180
+      },
+      {
+        "type": "Credit card",
+        "amount": 2700,
+        "ratePercent": 21,
+        "monthlyPayment": 58
+      },
+      {
+        "type": "Credit card",
+        "amount": 1600,
+        "ratePercent": 30,
+        "monthlyPayment": 40
+      },
+      {
+        "type": "Car parts account",
+        "amount": 1500,
+        "ratePercent": 0,
+        "monthlyPayment": 130
+      },
+      {
+        "type": "Personal loan",
+        "amount": 700,
+        "ratePercent": 30,
+        "monthlyPayment": 35
+      }
+    ],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Pay for car repairs",
+        "amount": 500,
+        "by": "Within two months"
+      },
+      {
+        "name": "Have some savings",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A one-person household owes about $30,000 across seven debts, and bills use about 95% of pay. The car needs another $500 of work within two months.",
+  "options": [
+    {
+      "name": "Set aside the $500 for the car",
+      "good": "The repair does not go on a card.",
+      "but": "$900 is left for everything else."
+    },
+    {
+      "name": "Clear the $700 loan",
+      "good": "A $35 payment at 30% interest ends.",
+      "but": "After the repair, about $200 is left."
+    },
+    {
+      "name": "Keep all of it as savings",
+      "good": "There is a first cushion.",
+      "but": "Every debt carries on as it is."
+    }
+  ],
+  "ask": [
+    "What else is due in the next two months?",
+    "Would an extra $35 a month make a difference?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

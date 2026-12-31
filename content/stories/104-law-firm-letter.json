@@ -1,0 +1,60 @@
+{
+  "slug": "law-firm-letter",
+  "order": 104,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "A law firm has written about my $4,500 card. Do I negotiate now or wait?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit card",
+        "amount": 4500,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Save a lump sum to settle",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The payments had to stop some time ago. The aim is to save a lump sum and offer less than the full balance.",
+  "options": [
+    {
+      "name": "Ask them to prove the debt",
+      "good": "You see who owns it and how much they claim.",
+      "but": "It may only delay things."
+    },
+    {
+      "name": "Offer a lump sum now",
+      "good": "It could end before court.",
+      "but": "There may not be enough saved yet."
+    },
+    {
+      "name": "Wait until there is a court date",
+      "good": "There is more time to save.",
+      "but": "Costs can be added, and missing a deadline can lose the case."
+    }
+  ],
+  "ask": [
+    "How much have you saved so far?",
+    "What date is on the letter for a reply?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

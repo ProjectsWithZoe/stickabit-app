@@ -1,0 +1,60 @@
+{
+  "slug": "choosing-between-two-loans",
+  "order": 145,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "One bank offers $8,800 and another $12,000. How do I compare the two?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed, lower pay in a new job",
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit card",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear a credit card",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Lower pay in a new job meant relying on a card. The smaller loan is $410 a month for two years or $290 for three. The larger is $470 a month.",
+  "options": [
+    {
+      "name": "Take the smaller loan over two years",
+      "good": "It has the lowest rate, about 10%.",
+      "but": "$410 a month, and it may not cover the whole card."
+    },
+    {
+      "name": "Take it over three years",
+      "good": "The payment drops to $290.",
+      "but": "The rate is higher and it lasts longer."
+    },
+    {
+      "name": "Take the larger loan",
+      "good": "More of the card is covered.",
+      "but": "The payment and rate are higher."
+    }
+  ],
+  "ask": [
+    "How much is on the card today?",
+    "What payment fits your new pay?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

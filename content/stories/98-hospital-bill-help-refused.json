@@ -1,0 +1,61 @@
+{
+  "slug": "hospital-bill-help-refused",
+  "order": 98,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I owe a hospital $7,000 and was turned down for help. What else can I ask for?",
+  "topics": [
+    "behind",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Married, renting",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Hospital bill",
+        "amount": 7000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Agree something with the hospital",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The bill is about a year old. A partner’s income took the household just over the limit for financial help, and rent uses most of the money.",
+  "options": [
+    {
+      "name": "Ask again with current figures",
+      "good": "Income or rent may have changed.",
+      "but": "The answer could be the same."
+    },
+    {
+      "name": "Offer a small monthly amount",
+      "good": "There is an agreement in place.",
+      "but": "A small payment means a long plan."
+    },
+    {
+      "name": "Ask for an itemised bill",
+      "good": "Mistakes can be challenged.",
+      "but": "It may turn out to be correct."
+    }
+  ],
+  "ask": [
+    "How far over the limit was your household?",
+    "What amount would still leave the rent covered?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

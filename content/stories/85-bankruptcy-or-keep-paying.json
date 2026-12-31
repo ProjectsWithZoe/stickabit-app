@@ -1,0 +1,83 @@
+{
+  "slug": "bankruptcy-or-keep-paying",
+  "order": 85,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I owe $25,000 on cards and $120,000 in student loans. Do I ask about bankruptcy?",
+  "topics": [
+    "behind",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed, looking for higher pay",
+    "income": {
+      "amount": 60000,
+      "period": "year",
+      "tax": "unknown"
+    },
+    "debts": [
+      {
+        "type": "Student loans",
+        "amount": 120000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 9200,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 9200,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Six smaller cards",
+        "amount": 4900,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Decide about bankruptcy",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Most of the cards are no longer being paid after car repairs, moving costs and four months without work. A meeting with a bankruptcy lawyer is booked.",
+  "options": [
+    {
+      "name": "Go ahead with the meeting",
+      "good": "You learn which debts could be covered before deciding.",
+      "but": "There may be a fee, and student loans may be treated differently."
+    },
+    {
+      "name": "Ask each card company for a settlement",
+      "good": "Two have already offered to take less.",
+      "but": "Several accounts to agree, and each needs a lump sum."
+    },
+    {
+      "name": "Ask a non-profit debt adviser first",
+      "good": "Someone looks at the whole budget.",
+      "but": "It is one more appointment while the accounts stay unpaid."
+    }
+  ],
+  "ask": [
+    "Which debts would still be there after bankruptcy?",
+    "What could you pay each month on your current salary?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

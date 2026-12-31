@@ -1,0 +1,54 @@
+{
+  "slug": "three-years-with-a-car-not-mine",
+  "order": 226,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "The lender never collected my car after bankruptcy. How do I get another one?",
+  "topics": [
+    "spending",
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Parent of three",
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Replace the car",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Payments stopped after a job loss about three years ago. The lender’s records say the car was already taken back.",
+  "options": [
+    {
+      "name": "Ask for the ownership papers",
+      "good": "You could sell it or trade it in.",
+      "but": "They may ask for the car instead."
+    },
+    {
+      "name": "Ask the bankruptcy lawyer",
+      "good": "They know what the case covered.",
+      "but": "There may be a small fee."
+    },
+    {
+      "name": "Buy the next car separately",
+      "good": "You don’t need an answer first.",
+      "but": "The old car still has to go somewhere."
+    }
+  ],
+  "ask": [
+    "Who is named on the ownership papers?",
+    "How much could you spend on the next car?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

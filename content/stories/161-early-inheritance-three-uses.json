@@ -1,0 +1,75 @@
+{
+  "slug": "early-inheritance-three-uses",
+  "order": 161,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I have $35,000 from my parents. Student loans, a car or retirement?",
+  "topics": [
+    "saving",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Living with family",
+    "work": "Employed, new career",
+    "income": {
+      "amount": 4100,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [
+      {
+        "type": "Student loans",
+        "amount": 40000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear student loans",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Buy a car",
+        "amount": null,
+        "by": "Soon"
+      },
+      {
+        "name": "Catch up on retirement",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About $40,000 is owed on student loans, and the lender may accept around $35,000 to clear it. Take-home pay is $4,100 a month and a more reliable car is needed soon.",
+  "options": [
+    {
+      "name": "Clear the student loans",
+      "good": "About $5,000 less is paid.",
+      "but": "The car needs another way to be paid for."
+    },
+    {
+      "name": "Buy a car and pay down part of the loans",
+      "good": "Travel to work is secure.",
+      "but": "The offer to clear the loans may be lost."
+    },
+    {
+      "name": "Put part into retirement",
+      "good": "It has longer to grow.",
+      "but": "The loans and the car are still there."
+    }
+  ],
+  "ask": [
+    "Is the offer to clear the loans in writing?",
+    "How long will the current car last?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

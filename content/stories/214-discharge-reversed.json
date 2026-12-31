@@ -1,0 +1,53 @@
+{
+  "slug": "discharge-reversed",
+  "order": 214,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My bankruptcy was finished, then reversed over a missing form. What do I ask for?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed, lower pay than before",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Reopen the case",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A lost job led to card debt and money being taken from wages. About $6,000 was paid over 10 months to keep a car, then the case was closed over a course certificate. The lawyer says it can be reopened.",
+  "options": [
+    {
+      "name": "Ask for the date it will be reopened",
+      "good": "You can hold someone to it.",
+      "but": "The court sets the pace."
+    },
+    {
+      "name": "Send collectors proof of the case",
+      "good": "They may stop calling.",
+      "but": "Some may want court papers."
+    },
+    {
+      "name": "Dispute the new entry on your credit report",
+      "good": "A mistake can be removed.",
+      "but": "It can take weeks."
+    }
+  ],
+  "ask": [
+    "Do you have copies of both certificates?",
+    "Who pays the cost of reopening?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

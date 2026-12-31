@@ -1,0 +1,142 @@
+{
+  "slug": "big-month-cards-and-taxes",
+  "order": 112,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I have $16,000 coming in and owe on cards and taxes. How could it be split?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Living with a partner",
+    "work": "Sales, with commission",
+    "income": {
+      "amount": 6500,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [
+      {
+        "type": "Student loans",
+        "amount": 33000,
+        "ratePercent": 4.1,
+        "monthlyPayment": 120
+      },
+      {
+        "type": "Federal tax",
+        "amount": 30000,
+        "ratePercent": null,
+        "monthlyPayment": 100
+      },
+      {
+        "type": "State tax",
+        "amount": 6300,
+        "ratePercent": null,
+        "monthlyPayment": 100
+      },
+      {
+        "type": "Credit card",
+        "amount": 2800,
+        "ratePercent": 29,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 2700,
+        "ratePercent": 29,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 2000,
+        "ratePercent": 29,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 1300,
+        "ratePercent": 28,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 270,
+        "ratePercent": 28,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the cards",
+        "amount": null,
+        "by": "By the end of January"
+      },
+      {
+        "name": "Clear the tax bills",
+        "amount": null,
+        "by": "Within 18 months"
+      },
+      {
+        "name": "Buy a home",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Other spending",
+        "monthly": 1200
+      },
+      {
+        "name": "Shared household costs",
+        "monthly": 1100
+      },
+      {
+        "name": "House savings",
+        "monthly": 1000
+      },
+      {
+        "name": "Car lease and running costs",
+        "monthly": 970
+      },
+      {
+        "name": "Rent",
+        "monthly": 700
+      },
+      {
+        "name": "Haircuts, gym and subscriptions",
+        "monthly": 160
+      }
+    ]
+  },
+  "situation": "Commission makes this a strong month. About $9,000 is on cards at close to 30%, about $36,000 is owed in taxes, and $1,000 a month goes towards a house.",
+  "options": [
+    {
+      "name": "Clear all the cards",
+      "good": "About $650 a month is freed.",
+      "but": "Under $2,000 is left once living costs are paid."
+    },
+    {
+      "name": "Clear some cards and keep a larger cushion",
+      "good": "There is cash for a quiet commission month.",
+      "but": "Interest carries on for what is left."
+    },
+    {
+      "name": "Send part to the tax bills",
+      "good": "That balance and its charges shrink.",
+      "but": "The cards stay for longer."
+    }
+  ],
+  "ask": [
+    "What is a normal month without commission?",
+    "Could the house saving pause for a while?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

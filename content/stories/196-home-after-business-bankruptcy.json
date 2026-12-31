@@ -1,0 +1,61 @@
+{
+  "slug": "home-after-business-bankruptcy",
+  "order": 196,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Two years after clearing over $600,000 of debt, we’re buying a home. How do we keep it steady?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple with children",
+    "work": "One nurse, one former business owner",
+    "income": null,
+    "debts": [
+      {
+        "type": "Two car loans",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Buy a first home",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The debts came from loans to keep a business going for 20 years. Since the bankruptcy, a few cards have been used lightly and two cars are on finance.",
+  "options": [
+    {
+      "name": "Build a home repair fund",
+      "good": "A repair doesn’t go on a card.",
+      "but": "It takes time to grow."
+    },
+    {
+      "name": "Clear the car loans early",
+      "good": "Monthly bills shrink.",
+      "but": "There is less cash for the new home."
+    },
+    {
+      "name": "Pay each card in full every month",
+      "good": "No interest is charged.",
+      "but": "It needs checking every month."
+    }
+  ],
+  "ask": [
+    "What will the home cost each month with everything included?",
+    "How much cash is left after buying?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

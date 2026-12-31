@@ -1,0 +1,61 @@
+{
+  "slug": "one-wage-supporting-everyone",
+  "order": 100,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "I support my family on a teacher’s pay and owe about 5,000. What could help?",
+  "topics": [
+    "behind",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": "Main earner for the family",
+    "work": "Teacher",
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit cards",
+        "amount": 5000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the cards",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Emergencies and basic costs went on credit cards, and collection companies now call often. Extra online work has not turned up yet.",
+  "options": [
+    {
+      "name": "Ask for contact in writing only",
+      "good": "There is a record of what is said.",
+      "but": "The debt still has to be dealt with."
+    },
+    {
+      "name": "Offer one affordable amount to each lender",
+      "good": "Payments fit the wage.",
+      "but": "They may ask for more."
+    },
+    {
+      "name": "Look at who shares the family costs",
+      "good": "Some bills could move to someone else.",
+      "but": "It depends on what others can pay."
+    }
+  ],
+  "ask": [
+    "Which family costs come out of your pay?",
+    "How much is left after food and rent?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

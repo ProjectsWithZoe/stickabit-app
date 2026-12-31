@@ -1,0 +1,60 @@
+{
+  "slug": "four-cards-no-new-loan",
+  "order": 134,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "I owe $19,000 on four cards. Can a budget clear it without a loan?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Four credit cards",
+        "amount": 19000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear four cards",
+        "amount": 19000,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Loan applications and credit checks are off-putting, and closing the cards is not wanted either.",
+  "options": [
+    {
+      "name": "Pay a fixed amount every month",
+      "good": "Nothing to apply for.",
+      "but": "Interest stays at the card rates."
+    },
+    {
+      "name": "Ask each card for a lower rate",
+      "good": "There is no new loan.",
+      "but": "They may say no or limit the card."
+    },
+    {
+      "name": "Check loan rates without a full application",
+      "good": "Some lenders show a rate first.",
+      "but": "A real application still brings a credit check."
+    }
+  ],
+  "ask": [
+    "What fixed amount fits your budget?",
+    "How long would $19,000 take at that amount?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

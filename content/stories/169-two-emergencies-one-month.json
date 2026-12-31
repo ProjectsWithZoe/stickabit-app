@@ -1,0 +1,53 @@
+{
+  "slug": "two-emergencies-one-month",
+  "order": 169,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Two emergencies in one month came out of our safe savings. How do we refill them?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple",
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Refill the emergency fund",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The fund was kept in a low-risk place instead of the stock market, so nothing had to be sold at a loss.",
+  "options": [
+    {
+      "name": "Pause other saving until it is full",
+      "good": "The cushion is back sooner.",
+      "but": "Other goals wait."
+    },
+    {
+      "name": "Refill it over a year",
+      "good": "Each month’s amount is small.",
+      "but": "There is less cover until then."
+    },
+    {
+      "name": "Rethink the size of the fund",
+      "good": "Two at once may happen again.",
+      "but": "A larger fund takes longer."
+    }
+  ],
+  "ask": [
+    "How much of the fund was used?",
+    "Could any of the cost be claimed back?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

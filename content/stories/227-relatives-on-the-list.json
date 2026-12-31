@@ -1,0 +1,60 @@
+{
+  "slug": "relatives-on-the-list",
+  "order": 227,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I owe family money and they will get a bankruptcy letter. Do I tell them first?",
+  "topics": [
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Owed to family",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "File for bankruptcy",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A lawyer has explained that everyone who is owed money has to be told, relatives included.",
+  "options": [
+    {
+      "name": "Tell them before the letter",
+      "good": "They hear it from you.",
+      "but": "They may ask when they’ll be repaid."
+    },
+    {
+      "name": "Let the letter arrive",
+      "good": "There is one less conversation now.",
+      "but": "They may have questions later."
+    },
+    {
+      "name": "Ask the lawyer about paying them back",
+      "good": "You know what is allowed.",
+      "but": "Paying family first can cause problems in the case."
+    }
+  ],
+  "ask": [
+    "How much do you owe each person?",
+    "When will the letters go out?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

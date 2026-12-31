@@ -1,0 +1,60 @@
+{
+  "slug": "case-dismissed-for-missed-payments",
+  "order": 224,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My court plan was closed over late payments and papers. Can I get it going again?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Homeowner",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Court plan payments, behind",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Reopen the case",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Two or three payments were missed near the start, and some documents were not received. A trusted relative was about to take over the money side.",
+  "options": [
+    {
+      "name": "Send everything at once and keep copies",
+      "good": "There is proof of what was sent.",
+      "but": "The missed payments are still due."
+    },
+    {
+      "name": "Have the relative set up automatic payments",
+      "good": "The next one is not missed.",
+      "but": "They need access to the account."
+    },
+    {
+      "name": "Ask the lawyer for a written list",
+      "good": "You know exactly what is needed.",
+      "but": "It may take a few chasers."
+    }
+  ],
+  "ask": [
+    "What is the date to reopen the case?",
+    "How much would bring the payments up to date?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

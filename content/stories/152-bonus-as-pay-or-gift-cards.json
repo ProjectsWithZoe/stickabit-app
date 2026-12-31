@@ -1,0 +1,56 @@
+{
+  "slug": "bonus-as-pay-or-gift-cards",
+  "order": 152,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I can have a $2,500 bonus in my pay or as gift cards. How do they compare?",
+  "topics": [
+    "saving",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit card",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Add to savings or pay a card early",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Through pay, about $1,600 to $1,800 would arrive after tax. Gift cards would cover everyday spending, so normal pay could go to savings or a card bill.",
+  "options": [
+    {
+      "name": "Take it through pay",
+      "good": "It is cash and can go straight to savings.",
+      "but": "Less arrives after tax is taken off."
+    },
+    {
+      "name": "Take the gift cards",
+      "good": "The full amount can be spent.",
+      "but": "They can have fees or expiry dates, and tax may still be due later."
+    }
+  ],
+  "ask": [
+    "How will the gift cards be reported for tax?",
+    "Where would the money you save go?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "retirement-money-for-a-loan",
+  "order": 97,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I took $9,500 from retirement savings to clear a loan. What do I do with the freed money?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed, new job",
+    "income": {
+      "amount": 130000,
+      "period": "year",
+      "tax": "before"
+    },
+    "debts": [
+      {
+        "type": "Three personal loans",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Have one loan left",
+        "amount": null,
+        "by": "By June"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Three personal loans came from old card debt. One is now being cleared, and a new job pays $130,000, up from $72,000.",
+  "options": [
+    {
+      "name": "Send it to the next loan",
+      "good": "A second payment could go by summer.",
+      "but": "Retirement savings stay lower for now."
+    },
+    {
+      "name": "Put some back into retirement",
+      "good": "The gap starts to close.",
+      "but": "The loans last longer."
+    },
+    {
+      "name": "Build an emergency fund",
+      "good": "A surprise bill does not go on a card.",
+      "but": "Neither the loans nor retirement moves as fast."
+    }
+  ],
+  "ask": [
+    "Will there be tax or a charge on the withdrawal?",
+    "What was the old monthly payment?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

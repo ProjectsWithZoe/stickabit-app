@@ -1,0 +1,53 @@
+{
+  "slug": "income-drop-changed-the-route",
+  "order": 223,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Four card companies sued me, then I lost my job. How did that change things?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Out of work",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Start again",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A repayment plan looked like the only route while working. With no wage, it became possible to have the debts cleared, about three months after filing.",
+  "options": [
+    {
+      "name": "Check the rules again when income changes",
+      "good": "A new route may open.",
+      "but": "Limits differ by state."
+    },
+    {
+      "name": "Reply to every court claim",
+      "good": "It buys time.",
+      "but": "Each one has its own deadline."
+    },
+    {
+      "name": "Look for work first",
+      "good": "Bills get paid.",
+      "but": "New income may close the route."
+    }
+  ],
+  "ask": [
+    "Which date is used to work out income?",
+    "What will you live on in the meantime?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

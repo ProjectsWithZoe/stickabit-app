@@ -1,0 +1,100 @@
+{
+  "slug": "bankruptcy-with-some-savings",
+  "order": 87,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I have $10,000 saved and owe about $80,000. Is bankruptcy the only way?",
+  "topics": [
+    "paying-off",
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Renting",
+    "work": "Employed",
+    "income": {
+      "amount": 70000,
+      "period": "year",
+      "tax": "unknown"
+    },
+    "debts": [
+      {
+        "type": "Credit card",
+        "amount": 21000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Personal loan",
+        "amount": 19000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 17000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Personal loan",
+        "amount": 12000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 6100,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Personal loan",
+        "amount": 5200,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 10000,
+    "goals": [
+      {
+        "name": "Choose a way to deal with the debt",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Buy a home",
+        "amount": null,
+        "by": "In a few years"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Six loans and cards take more each month than a $70,000 salary comfortably covers. There is about $32,000 in retirement accounts and the car is paid off.",
+  "options": [
+    {
+      "name": "Ask a bankruptcy lawyer what it would mean",
+      "good": "You find out what happens to the savings and the car.",
+      "but": "It stays on a credit record for years."
+    },
+    {
+      "name": "Ask about a debt plan",
+      "good": "One monthly payment, and rates may drop.",
+      "but": "It usually takes several years, and cards may be closed."
+    },
+    {
+      "name": "Use some savings on the smallest loan",
+      "good": "One $5,200 bill goes away.",
+      "but": "About half of the emergency fund goes with it."
+    }
+  ],
+  "ask": [
+    "How much is left each month after the minimum payments?",
+    "What would a loan application need to show in a few years?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

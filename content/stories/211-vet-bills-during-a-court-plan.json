@@ -1,0 +1,53 @@
+{
+  "slug": "vet-bills-during-a-court-plan",
+  "order": 211,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I spent $16,000 on vet bills while in a court plan. How do I plan for next year?",
+  "topics": [
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Household with pets",
+    "work": "Employed, with extra shifts",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Finish the plan",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Extra shifts paid for it. That took income more than 10% over the budget, but the budget did not have to be redone.",
+  "options": [
+    {
+      "name": "Ask before a large cost next time",
+      "good": "There are no surprises for the court.",
+      "but": "Some costs can’t wait."
+    },
+    {
+      "name": "Set up a pet fund",
+      "good": "Part of the next bill is covered.",
+      "but": "There is little spare in a plan."
+    },
+    {
+      "name": "Get insurance quotes",
+      "good": "A large bill could be shared.",
+      "but": "Older problems may not be covered."
+    }
+  ],
+  "ask": [
+    "Are extra shifts likely to continue?",
+    "What has to be reported, and when?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

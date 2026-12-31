@@ -1,0 +1,61 @@
+{
+  "slug": "told-to-stop-and-wait",
+  "order": 218,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "A lawyer told us to stop paying our cards and wait to be sued. What do we compare it with?",
+  "topics": [
+    "behind",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Family",
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Two large credit cards",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Deal with two large cards",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Household income is too high to have the debts cleared. One card has since agreed to a lower rate and another refused.",
+  "options": [
+    {
+      "name": "Stop paying and save",
+      "good": "A lump sum builds up.",
+      "but": "Credit drops, and a court claim is likely."
+    },
+    {
+      "name": "Ask about one combining loan",
+      "good": "One payment and an end date.",
+      "but": "It depends on the rate you are offered."
+    },
+    {
+      "name": "See a different lawyer",
+      "good": "You can check the first answer.",
+      "but": "It takes another meeting."
+    }
+  ],
+  "ask": [
+    "How much could you save each month if you stopped?",
+    "What rate would the new loan need to beat?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

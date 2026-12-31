@@ -1,0 +1,59 @@
+{
+  "slug": "no-pay-over-the-holidays",
+  "order": 181,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I don’t get paid when work closes for the holidays. How do I cover January rent?",
+  "topics": [
+    "behind",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Single parent, renting",
+    "work": "Part-time, studying",
+    "income": null,
+    "debts": [],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Pay rent on time",
+        "amount": null,
+        "by": "In January"
+      },
+      {
+        "name": "Find full-time work",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Work is capped at 29 hours a week and stops for a week and a half. A student payment is delayed, so rent may be late and bring a fee.",
+  "options": [
+    {
+      "name": "Tell the landlord now",
+      "good": "They may move the date or drop the fee.",
+      "but": "They can say no."
+    },
+    {
+      "name": "Set aside a little before each break",
+      "good": "The next closure is covered.",
+      "but": "It is hard on part-time hours."
+    },
+    {
+      "name": "Ask the college for an advance",
+      "good": "It covers the gap.",
+      "but": "It comes off the later payment."
+    }
+  ],
+  "ask": [
+    "Which weeks of the year have no pay?",
+    "What is the late fee?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

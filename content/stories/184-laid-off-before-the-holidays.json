@@ -1,0 +1,58 @@
+{
+  "slug": "laid-off-before-the-holidays",
+  "order": 184,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Our only wage has stopped and we have a small child. What do we sort out first?",
+  "topics": [
+    "behind",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple with a young child",
+    "work": "Recently laid off",
+    "income": {
+      "amount": 36000,
+      "period": "year",
+      "tax": "unknown"
+    },
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Cover basics until there is work",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The household lived on $36,000 a year. One car has broken down, the other barely runs, and savings are needed for regular bills.",
+  "options": [
+    {
+      "name": "Apply for unemployment pay now",
+      "good": "Money could start sooner.",
+      "but": "It may be less than the old wage."
+    },
+    {
+      "name": "Use the food bank and keep cash for bills",
+      "good": "Savings last longer.",
+      "but": "Opening times and choice are limited."
+    },
+    {
+      "name": "Ask each company for a pause",
+      "good": "Bills may be spread out.",
+      "but": "They still have to be paid later."
+    }
+  ],
+  "ask": [
+    "Which bills are due before the next income?",
+    "How long would the savings cover them?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

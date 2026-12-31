@@ -1,0 +1,60 @@
+{
+  "slug": "parent-paying-for-an-adult-child",
+  "order": 138,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My mum is using her savings to pay my sister’s car loan. How can I bring it up?",
+  "topics": [
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Retired parent helping an adult child",
+    "work": "Retired early",
+    "income": null,
+    "debts": [
+      {
+        "type": "Car loan in a parent’s name",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 30000,
+    "goals": [
+      {
+        "name": "Make savings last until the pension starts",
+        "amount": null,
+        "by": "Next year"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "She retired early and has about $30,000 to last until her pension starts next year. The car loan is two months behind, with about $600 owed.",
+  "options": [
+    {
+      "name": "Show her how long the savings last",
+      "good": "The numbers do the talking.",
+      "but": "She may still choose to pay."
+    },
+    {
+      "name": "Ask your sister to take over a part",
+      "good": "The cost is shared.",
+      "but": "It only works if she pays."
+    },
+    {
+      "name": "Look at handing the car back or selling it",
+      "good": "The monthly bill could end.",
+      "but": "There may still be a balance to pay."
+    }
+  ],
+  "ask": [
+    "Whose name is on the loan?",
+    "How much does your mum need each month until next year?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

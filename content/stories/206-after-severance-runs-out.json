@@ -1,0 +1,65 @@
+{
+  "slug": "after-severance-runs-out",
+  "order": 206,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My severance is running out and there is no job yet. Do I start bankruptcy now?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Homeowner",
+    "work": "Out of work for eight months",
+    "income": null,
+    "debts": [
+      {
+        "type": "Mortgage",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Find work",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Keep the home",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A long career in technology ended with a layoff eight months ago. Many final interviews have not led to an offer, and a home may be lost.",
+  "options": [
+    {
+      "name": "Go ahead with the lawyer",
+      "good": "The process has a clear end.",
+      "but": "The home may be affected."
+    },
+    {
+      "name": "Call the mortgage lender first",
+      "good": "There may be a pause for lost income.",
+      "but": "It is usually for a limited time."
+    },
+    {
+      "name": "Take interim work while searching",
+      "good": "Some money comes in.",
+      "but": "It may pay much less than before."
+    }
+  ],
+  "ask": [
+    "How many months of the mortgage could you still pay?",
+    "What would the lawyer need to know about the home?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

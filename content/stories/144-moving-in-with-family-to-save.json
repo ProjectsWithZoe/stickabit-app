@@ -1,0 +1,70 @@
+{
+  "slug": "moving-in-with-family-to-save",
+  "order": 144,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "We owe $18,000 with a second child coming. Does moving in with family help?",
+  "topics": [
+    "family",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Main earner, one child and another on the way",
+    "work": "Full-time",
+    "income": {
+      "amount": 3100,
+      "period": "month",
+      "tax": "unknown"
+    },
+    "debts": [
+      {
+        "type": "Debts",
+        "amount": 18000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the debt",
+        "amount": 18000,
+        "by": null
+      },
+      {
+        "name": "Move somewhere with another bedroom",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Take-home pay is about $3,100 a month. Living with in-laws for a year and a half would cost $100 a month more than now, but the current home keeps needing repairs.",
+  "options": [
+    {
+      "name": "Move in with the in-laws",
+      "good": "The repairs are no longer a problem.",
+      "but": "There is $100 less a month for debt."
+    },
+    {
+      "name": "Stay and push for repairs",
+      "good": "Costs stay the same.",
+      "but": "The home may be too small."
+    },
+    {
+      "name": "Look for extra income",
+      "good": "The plan could move faster.",
+      "but": "Time is short with a new baby."
+    }
+  ],
+  "ask": [
+    "What would change in the budget when the baby arrives?",
+    "How much of the debt could go in a year and a half?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

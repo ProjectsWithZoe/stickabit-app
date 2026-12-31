@@ -1,0 +1,66 @@
+{
+  "slug": "refused-for-combining-loan",
+  "order": 137,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I have never missed a payment but get refused for a combining loan. What else is there?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Renting, and a landlord",
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "High-interest debts",
+        "amount": 15000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Mortgage on a rented-out home",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Combine the debts below 30% interest",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Between $10,000 and $15,000 would cover the debts. A home is rented out for about what its mortgage costs, and a work rule means debt settlement is not possible.",
+  "options": [
+    {
+      "name": "Try a credit union",
+      "good": "They may look at more than a score.",
+      "but": "It is another application."
+    },
+    {
+      "name": "Ask card companies for lower rates",
+      "good": "No new loan is needed.",
+      "but": "The cards may be frozen."
+    },
+    {
+      "name": "Look again at the rented home",
+      "good": "A sale or higher rent could free cash.",
+      "but": "Selling takes time and has costs."
+    }
+  ],
+  "ask": [
+    "What reason was given for each refusal?",
+    "What does the rented home really cost in a year?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

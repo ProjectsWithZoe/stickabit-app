@@ -1,0 +1,61 @@
+{
+  "slug": "partner-looks-after-my-pay",
+  "order": 96,
+  "status": "draft",
+  "basis": "post",
+  "country": "other",
+  "question": "I lost money on crypto and owe 16,000. Would it work if my partner handled my pay?",
+  "topics": [
+    "family",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": "In a relationship",
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Debts",
+        "amount": 16000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Repay the debt",
+        "amount": 16000,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The losses built up over nine months of trying to make money fast. The plan is for a partner to receive the wages and pay the bills.",
+  "options": [
+    {
+      "name": "Hand over all of the pay",
+      "good": "Bills are paid before anything else.",
+      "but": "One person holds all the money."
+    },
+    {
+      "name": "Share access and set limits",
+      "good": "Both people can see each payment.",
+      "but": "It needs checking regularly."
+    },
+    {
+      "name": "Set up automatic payments",
+      "good": "Bills and debts go out on payday.",
+      "but": "Anything left is still easy to spend."
+    }
+  ],
+  "ask": [
+    "What amount would you keep for yourself each week?",
+    "Who does each debt belong to?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

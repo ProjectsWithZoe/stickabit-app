@@ -1,0 +1,78 @@
+{
+  "slug": "court-plan-and-a-new-baby",
+  "order": 216,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Our court plan doesn’t fit since the baby came. Change it, pause it or switch?",
+  "topics": [
+    "family",
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple with children",
+    "work": "Two earners, one returning from leave",
+    "income": null,
+    "debts": [
+      {
+        "type": "Two car loans",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Back taxes",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Student loans",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": 750
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Keep both cars",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Find a payment that fits",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The plan repays everything owed on two cars and back taxes. Since it began, student loans have gone up by $750 a month and pay was lower during leave.",
+  "options": [
+    {
+      "name": "Ask to change the plan",
+      "good": "New costs can be counted.",
+      "but": "A payment is still due each month."
+    },
+    {
+      "name": "Ask about switching to have debts cleared",
+      "good": "Some debts might go.",
+      "but": "The cars and taxes may need paying another way."
+    },
+    {
+      "name": "Stay on the short pause",
+      "good": "There is time to work it out.",
+      "but": "The payments have to be made up."
+    }
+  ],
+  "ask": [
+    "What does the household spend now, with five people?",
+    "Which car could you manage without?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

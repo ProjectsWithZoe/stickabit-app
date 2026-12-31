@@ -1,0 +1,64 @@
+{
+  "slug": "small-plan-then-switch",
+  "order": 203,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "We owe $63,000 and our income fell. Do we start a small repayment plan now or wait?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple",
+    "work": "Employed",
+    "income": {
+      "amount": 73000,
+      "period": "year",
+      "tax": "unknown"
+    },
+    "debts": [
+      {
+        "type": "Debts",
+        "amount": 63000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Afford health insurance",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Household income dropped from about $100,000 to $73,000. A court plan would cost about $120 a month, and in about five months it may be possible to switch to a route that clears the debt.",
+  "options": [
+    {
+      "name": "Start the plan now",
+      "good": "Collection stops and the payment is small.",
+      "but": "A rise in income could change things."
+    },
+    {
+      "name": "Wait and file for the other route",
+      "good": "It may be over sooner.",
+      "but": "Six months of collection calls and possible claims."
+    },
+    {
+      "name": "Ask what switching would cost",
+      "good": "You know the full price first.",
+      "but": "It adds a meeting before you begin."
+    }
+  ],
+  "ask": [
+    "What would happen if one of you earned more?",
+    "What bill could you pay now that you couldn’t before?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

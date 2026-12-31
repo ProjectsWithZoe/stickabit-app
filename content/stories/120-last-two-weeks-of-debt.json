@@ -1,0 +1,65 @@
+{
+  "slug": "last-two-weeks-of-debt",
+  "order": 120,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "I saved $20,000 in three months to clear my debt. What comes after the last payment?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Debts",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Make the final debt payment",
+        "amount": null,
+        "by": "In two weeks"
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Rent and mortgage",
+        "monthly": 4200
+      }
+    ]
+  },
+  "situation": "Ten weeks of extra work nearly finished it. Rent and a mortgage of $4,200 have to be paid first.",
+  "options": [
+    {
+      "name": "Keep the same pace for one more month",
+      "good": "A cushion builds quickly.",
+      "but": "It is another month of long hours."
+    },
+    {
+      "name": "Go back to normal hours",
+      "good": "There is more free time.",
+      "but": "Saving slows down."
+    },
+    {
+      "name": "Set up a smaller automatic saving",
+      "good": "The habit carries on.",
+      "but": "It is slower than the last three months."
+    }
+  ],
+  "ask": [
+    "How many months of the $4,200 would you want saved?",
+    "Which costs did you cut that could stay cut?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

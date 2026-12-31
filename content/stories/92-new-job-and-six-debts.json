@@ -1,0 +1,109 @@
+{
+  "slug": "new-job-and-six-debts",
+  "order": 92,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I have $2,100 a month after bills. How do I save and clear debt together?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Living with parents",
+    "work": "Employed, new job",
+    "income": {
+      "amount": 3600,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [
+      {
+        "type": "Personal loan",
+        "amount": 9700,
+        "ratePercent": 18,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Car loan",
+        "amount": 8100,
+        "ratePercent": 6.8,
+        "monthlyPayment": 430
+      },
+      {
+        "type": "Loan",
+        "amount": 5400,
+        "ratePercent": 15,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Settled credit card",
+        "amount": 4200,
+        "ratePercent": null,
+        "monthlyPayment": 350
+      },
+      {
+        "type": "Credit card",
+        "amount": 1500,
+        "ratePercent": 26,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 150,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": 1500,
+    "goals": [
+      {
+        "name": "Start saving",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Lower the debt",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Room at family home",
+        "monthly": 630
+      },
+      {
+        "name": "Phone",
+        "monthly": 110
+      }
+    ]
+  },
+  "situation": "A gap in work led to missed payments. There is a new job, a settlement being paid over 12 months and $1,500 saved.",
+  "options": [
+    {
+      "name": "Send most of it to debt",
+      "good": "The $1,500 card could go in the first month.",
+      "but": "Savings stay where they are."
+    },
+    {
+      "name": "Split it in half",
+      "good": "About $1,000 a month to each.",
+      "but": "Debts take longer to clear."
+    },
+    {
+      "name": "Save three months of bills first",
+      "good": "There is a cushion if work stops again.",
+      "but": "Interest of up to 26% carries on."
+    }
+  ],
+  "ask": [
+    "When does the car loan payment begin?",
+    "How would you pay bills if work stopped for a month?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

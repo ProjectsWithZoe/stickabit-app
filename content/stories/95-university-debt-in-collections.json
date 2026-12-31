@@ -1,0 +1,67 @@
+{
+  "slug": "university-debt-in-collections",
+  "order": 95,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Do I pay $150 a month for six years or save up to settle?",
+  "topics": [
+    "behind",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "University bill in collections",
+        "amount": 11000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Student loans",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Settle or repay the university bill",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "An unpaid university bill grew to about $11,000 once a collection fee was added. A settlement of about 70% might be possible if the university agrees.",
+  "options": [
+    {
+      "name": "Start the monthly plan",
+      "good": "The debt has an agreed plan.",
+      "but": "At $150 a month it takes about six years."
+    },
+    {
+      "name": "Save for the settlement",
+      "good": "70% would be about $7,700.",
+      "but": "They could take legal action while you save."
+    },
+    {
+      "name": "Ask for a smaller lump sum and a short plan",
+      "good": "It could finish sooner than six years.",
+      "but": "Both sides have to agree to it."
+    }
+  ],
+  "ask": [
+    "Would they put the settlement offer in writing?",
+    "How much could you save in a year?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "court-papers-and-a-deadline",
+  "order": 217,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "A lender is suing me and I have days to reply. What do I do?",
+  "topics": [
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed, long hours",
+    "income": null,
+    "debts": [
+      {
+        "type": "Debt, court claim started",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Reply before the deadline",
+        "amount": null,
+        "by": "Within days"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Extra hours at work pushed income over the limit for having debts cleared. That may change in a few months when hours drop.",
+  "options": [
+    {
+      "name": "Send a written reply to the court",
+      "good": "The lender does not win by default.",
+      "but": "There is a form and maybe a fee."
+    },
+    {
+      "name": "Call the court office",
+      "good": "They can explain how to file.",
+      "but": "They can’t give legal advice."
+    },
+    {
+      "name": "Contact a legal aid office",
+      "good": "They deal with these cases.",
+      "but": "There may be a wait over a holiday."
+    }
+  ],
+  "ask": [
+    "What exactly does the claim say you owe?",
+    "How can the reply be sent: online, by post or in person?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

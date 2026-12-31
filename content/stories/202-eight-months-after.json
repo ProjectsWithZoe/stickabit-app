@@ -1,0 +1,66 @@
+{
+  "slug": "eight-months-after",
+  "order": 202,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I had $110,000 cleared and am paying my car off early. Is that the right pace?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Car loan",
+        "amount": 8000,
+        "ratePercent": 6,
+        "monthlyPayment": 770
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the car loan",
+        "amount": null,
+        "by": "By June"
+      },
+      {
+        "name": "Rebuild savings",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The car loan has gone from $25,000 to $8,000 in about eight months, with double payments. Savings and retirement are being rebuilt too.",
+  "options": [
+    {
+      "name": "Keep doubling the payment",
+      "good": "It ends by about June.",
+      "but": "Savings grow more slowly."
+    },
+    {
+      "name": "Go back to the normal payment",
+      "good": "More goes into savings.",
+      "but": "Interest is paid for longer."
+    },
+    {
+      "name": "Pause at a small balance",
+      "good": "The account stays open on your record.",
+      "but": "It costs a little interest."
+    }
+  ],
+  "ask": [
+    "How many months of bills are saved?",
+    "What will the $770 do when the loan ends?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

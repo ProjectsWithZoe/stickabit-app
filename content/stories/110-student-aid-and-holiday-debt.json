@@ -1,0 +1,79 @@
+{
+  "slug": "student-aid-and-holiday-debt",
+  "order": 110,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "Student aid of about $4,000 arrives in February. Does it clear my holiday spending?",
+  "topics": [
+    "paying-off",
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Part-time, studying",
+    "income": null,
+    "debts": [
+      {
+        "type": "Instalment plan",
+        "amount": 1500,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Instalment plan",
+        "amount": 1500,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 1100,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Credit card",
+        "amount": 500,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the debt and keep savings",
+        "amount": 1000,
+        "by": "By February"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A part-time worker owes about $4,600 across two cards and two instalment plans. The idea is to keep $1,000 back.",
+  "options": [
+    {
+      "name": "Pay $3,000 off and keep $1,000",
+      "good": "Most of the debt goes and there is a cushion.",
+      "but": "About $1,600 is left for wages to clear."
+    },
+    {
+      "name": "Use all of it",
+      "good": "About $600 is left to pay.",
+      "but": "There is nothing set aside for the term."
+    },
+    {
+      "name": "Pay the instalment plans on time and keep the rest",
+      "good": "There is money for study costs.",
+      "but": "The cards carry on charging interest."
+    }
+  ],
+  "ask": [
+    "What else does the student aid need to cover?",
+    "How much can come from each payday before February?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

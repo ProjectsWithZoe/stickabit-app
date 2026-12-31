@@ -1,0 +1,53 @@
+{
+  "slug": "paying-for-a-parents-care",
+  "order": 155,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My mother’s care cover ends in three months. Does her home pay for the next part?",
+  "topics": [
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Parent living in her own home, four adult children",
+    "work": "Retired",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Pay for care at home",
+        "amount": null,
+        "by": "In three months"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "She owns a home worth about $300,000 and has care day and night. Her insurance pays two carers now, and most of her savings have been used.",
+  "options": [
+    {
+      "name": "Borrow against the home",
+      "good": "She can stay and the carers are paid.",
+      "but": "The debt grows, and less of the home is left."
+    },
+    {
+      "name": "Apply for public help with care now",
+      "good": "It could cover some of the hours.",
+      "but": "It may not be enough to stay at home."
+    },
+    {
+      "name": "Share the cost and hours among the family",
+      "good": "More of the home’s value is kept.",
+      "but": "It takes time and money from everyone."
+    }
+  ],
+  "ask": [
+    "What does care cost each month today?",
+    "What happens to the loan if she moves out?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

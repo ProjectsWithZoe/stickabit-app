@@ -1,0 +1,76 @@
+{
+  "slug": "closing-a-business-and-moving",
+  "order": 108,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "We are closing our business and owe about $200,000 on cards and loans. What do we sort out before moving abroad?",
+  "topics": [
+    "paying-off",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple, homeowners",
+    "work": "Retired",
+    "income": {
+      "amount": 1200,
+      "period": "month",
+      "tax": "unknown"
+    },
+    "debts": [
+      {
+        "type": "Cards and loans",
+        "amount": 200000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      },
+      {
+        "type": "Business loan, no personal guarantee",
+        "amount": 150000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Sell the home",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Live on less in retirement",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A home is being sold to pay bills and fund retirement. The household pension is $1,200 a month, and a $150,000 business loan has no personal guarantee.",
+  "options": [
+    {
+      "name": "See a bankruptcy lawyer before the sale",
+      "good": "You know how the sale money is treated.",
+      "but": "It could delay the move."
+    },
+    {
+      "name": "Offer lenders a settlement from the sale",
+      "good": "Debts could end before the move.",
+      "but": "Less is left for retirement."
+    },
+    {
+      "name": "Move first and deal with it later",
+      "good": "Living costs may be lower sooner.",
+      "but": "Court claims could go ahead without you."
+    }
+  ],
+  "ask": [
+    "How much would the sale leave after the mortgage?",
+    "Which debts are joint?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

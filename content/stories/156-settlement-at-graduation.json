@@ -1,0 +1,64 @@
+{
+  "slug": "settlement-at-graduation",
+  "order": 156,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I’m about to graduate with a $510,000 settlement. What do I decide first?",
+  "topics": [
+    "saving",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Studying, about to graduate",
+    "income": null,
+    "debts": [],
+    "savings": 510000,
+    "goals": [
+      {
+        "name": "Buy a home",
+        "amount": null,
+        "by": null
+      },
+      {
+        "name": "Travel",
+        "amount": null,
+        "by": "After graduation"
+      },
+      {
+        "name": "Start a business",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The goals are travel, a home and a business. Family members have asked for help with a home loan and college costs.",
+  "options": [
+    {
+      "name": "Park it in insured savings for six months",
+      "good": "There is time to learn before choosing.",
+      "but": "It may earn less than other places."
+    },
+    {
+      "name": "Split it into pots",
+      "good": "Travel, home and long-term money each have a limit.",
+      "but": "It takes some planning."
+    },
+    {
+      "name": "Set one fixed amount for family",
+      "good": "There is a clear answer when asked.",
+      "but": "It may be less than they hope for."
+    }
+  ],
+  "ask": [
+    "How is each adviser paid?",
+    "How much would a year of living costs be after graduation?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

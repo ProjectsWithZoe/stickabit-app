@@ -1,0 +1,54 @@
+{
+  "slug": "bonus-saved-then-needed",
+  "order": 193,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I saved $200 of a bonus and needed it for food a week later. Is saving still worth it?",
+  "topics": [
+    "saving",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Couple",
+    "work": "Employed",
+    "income": null,
+    "debts": [],
+    "savings": 0,
+    "goals": [
+      {
+        "name": "Emergency fund",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The bonus was $300. Prices keep going up and income stays the same or drops.",
+  "options": [
+    {
+      "name": "Keep a small food fund",
+      "good": "It is there for exactly this.",
+      "but": "It may never grow into more."
+    },
+    {
+      "name": "Use the food bank in tight weeks",
+      "good": "Savings stay in place.",
+      "but": "It takes time and planning."
+    },
+    {
+      "name": "Save on payday, even $5",
+      "good": "It starts again straight away.",
+      "but": "It is slow."
+    }
+  ],
+  "ask": [
+    "Which week of the month is the tightest?",
+    "What would $200 have covered if it had stayed?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "car-loan-after-bankruptcy",
+  "order": 213,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I got a car loan at 13% soon after bankruptcy. How do I know if a rate is fair?",
+  "topics": [
+    "spending",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Car loan",
+        "amount": null,
+        "ratePercent": 13,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Buy a car",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "About 60 dealers were asked first, and most said 16% to 23%. The old debt began when an uninsured car was stolen.",
+  "options": [
+    {
+      "name": "Ask many lenders before applying",
+      "good": "You know the range.",
+      "but": "It takes a lot of calls."
+    },
+    {
+      "name": "Wait and save for a cheaper car",
+      "good": "The loan is smaller or not needed.",
+      "but": "You go without a car for longer."
+    },
+    {
+      "name": "Take the loan and refinance later",
+      "good": "You have a car now.",
+      "but": "A lower rate later is not certain."
+    }
+  ],
+  "ask": [
+    "What is the full cost of the loan?",
+    "What does insurance add each month?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

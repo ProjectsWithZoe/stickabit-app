@@ -1,0 +1,54 @@
+{
+  "slug": "inheriting-a-retirement-account",
+  "order": 149,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I’m 20 and will inherit a retirement account. How can it last?",
+  "topics": [
+    "saving",
+    "family"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Living with family",
+    "work": "Studying",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Make the money last",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Housing is already covered by family and financial aid pays for a low-cost course. There are no big purchases planned.",
+  "options": [
+    {
+      "name": "Leave it invested while you learn the rules",
+      "good": "Nothing is spent in a rush.",
+      "but": "Inherited accounts can have deadlines for taking money out."
+    },
+    {
+      "name": "Pay a fixed-fee adviser for one session",
+      "good": "You get the tax rules explained.",
+      "but": "There is a fee."
+    },
+    {
+      "name": "Take a small set amount each year",
+      "good": "The rest stays put.",
+      "but": "Tax may be due on what comes out."
+    }
+  ],
+  "ask": [
+    "What are the deadlines for taking the money out?",
+    "What would you want it to pay for in ten years?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

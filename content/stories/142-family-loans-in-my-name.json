@@ -1,0 +1,61 @@
+{
+  "slug": "family-loans-in-my-name",
+  "order": 142,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "My family’s loans are in my name and I’ve lost my job. How do I stop borrowing to repay?",
+  "topics": [
+    "family",
+    "behind"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": null,
+    "work": "Out of work",
+    "income": null,
+    "debts": [
+      {
+        "type": "Several loans",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Stop taking new loans",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "Loans were taken out for the family because one person had good credit. New loans have since paid for old ones.",
+  "options": [
+    {
+      "name": "Stop at the loans there are now",
+      "good": "The total stops growing.",
+      "but": "Some payments will be missed."
+    },
+    {
+      "name": "Ask family to pay towards them",
+      "good": "The cost is shared.",
+      "but": "Legally the loans are still yours."
+    },
+    {
+      "name": "Contact the lenders together with an adviser",
+      "good": "One plan could cover them all.",
+      "but": "They will need proof of income."
+    }
+  ],
+  "ask": [
+    "How much of the total was for other people?",
+    "Which lender is charging the most?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

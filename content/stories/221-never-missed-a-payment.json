@@ -1,0 +1,60 @@
+{
+  "slug": "never-missed-a-payment",
+  "order": 221,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I never missed a payment but couldn’t clear $30,000. How do the routes compare?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Single parent",
+    "work": "Full-time",
+    "income": null,
+    "debts": [
+      {
+        "type": "Credit cards and medical bills",
+        "amount": 30000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the debt",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A settlement company dealt with one card earlier. The rest, with some medical bills, was cleared through bankruptcy for a legal fee of about $1,800.",
+  "options": [
+    {
+      "name": "Keep paying in full",
+      "good": "Credit stays in good shape.",
+      "but": "Interest can keep the balance still."
+    },
+    {
+      "name": "Use a settlement company",
+      "good": "You may repay less.",
+      "but": "There are fees and it still marks your credit."
+    },
+    {
+      "name": "File for bankruptcy",
+      "good": "It can end in a few months.",
+      "but": "It stays on record for years."
+    }
+  ],
+  "ask": [
+    "What did last year’s payments take off the total?",
+    "What would each route cost in fees?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

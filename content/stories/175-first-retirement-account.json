@@ -1,0 +1,53 @@
+{
+  "slug": "first-retirement-account",
+  "order": 175,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I put $7,500 into my first retirement account at once. Monthly next time?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [],
+    "savings": 7500,
+    "goals": [
+      {
+        "name": "Pay in the full amount each year",
+        "amount": 7500,
+        "by": "Each year"
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "It all went into one fund that follows the stock market. The plan is to do the same each year.",
+  "options": [
+    {
+      "name": "Pay in once a year",
+      "good": "The money is invested sooner.",
+      "but": "You need the full amount ready."
+    },
+    {
+      "name": "Pay in monthly",
+      "good": "It comes out of each payday.",
+      "but": "Some of it is invested later."
+    },
+    {
+      "name": "Do both",
+      "good": "A small monthly amount, topped up at the end of the year.",
+      "but": "You have to keep track of the limit."
+    }
+  ],
+  "ask": [
+    "When will you need this money?",
+    "How would you react if it fell by a fifth?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

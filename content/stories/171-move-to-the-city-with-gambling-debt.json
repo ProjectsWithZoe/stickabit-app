@@ -1,0 +1,77 @@
+{
+  "slug": "move-to-the-city-with-gambling-debt",
+  "order": 171,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I owe $5,000 from gambling. Is moving closer to work a way to save?",
+  "topics": [
+    "spending",
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed, commuting to a city",
+    "income": {
+      "amount": 3100,
+      "period": "month",
+      "tax": "after"
+    },
+    "debts": [
+      {
+        "type": "Debts from gambling",
+        "amount": 5000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the debt",
+        "amount": 5000,
+        "by": null
+      },
+      {
+        "name": "Make a budget",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": [
+      {
+        "name": "Parking",
+        "monthly": 270
+      }
+    ]
+  },
+  "situation": "Fuel costs $150 to $200 a week and parking $270 a month. A room in the city would be about $1,300 a month, and bets are still being placed.",
+  "options": [
+    {
+      "name": "Move to the city",
+      "good": "Most of the fuel and parking cost could go.",
+      "but": "$1,300 may be more than you save."
+    },
+    {
+      "name": "Stay and clear the debt first",
+      "good": "Nothing new to pay for.",
+      "but": "The travel costs carry on."
+    },
+    {
+      "name": "Block gambling before deciding",
+      "good": "You can see what a normal month costs.",
+      "but": "The move may have to wait."
+    }
+  ],
+  "ask": [
+    "What does travel cost in a full month?",
+    "How much went on bets last month?"
+  ],
+  "support": [
+    "gambling"
+  ],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

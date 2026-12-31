@@ -1,0 +1,53 @@
+{
+  "slug": "small-employer-match",
+  "order": 160,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "My employer adds 1% if I put in 10%. Is that worth having?",
+  "topics": [
+    "saving"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": null,
+    "work": "Employed",
+    "income": null,
+    "debts": [],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Save for retirement",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "The match is one tenth of whatever goes in. A personal retirement account is the other choice.",
+  "options": [
+    {
+      "name": "Use the work account",
+      "good": "Every $100 becomes $110.",
+      "but": "You choose from the funds on offer."
+    },
+    {
+      "name": "Use a personal account",
+      "good": "There may be more funds to pick from.",
+      "but": "There is no match, and a yearly limit."
+    },
+    {
+      "name": "Split between both",
+      "good": "You get some match and some choice.",
+      "but": "Two accounts to follow."
+    }
+  ],
+  "ask": [
+    "What fees do the work funds charge?",
+    "How much of your pay can you put away?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

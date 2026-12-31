@@ -1,0 +1,60 @@
+{
+  "slug": "first-card-cleared",
+  "order": 123,
+  "status": "draft",
+  "basis": "post",
+  "country": null,
+  "question": "I cleared my smallest card, $640. Where does that payment go now?",
+  "topics": [
+    "paying-off"
+  ],
+  "snapshot": {
+    "currency": "other",
+    "household": null,
+    "work": null,
+    "income": null,
+    "debts": [
+      {
+        "type": "Other debts",
+        "amount": null,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Clear the other debts",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "It is the first balance to reach zero in three years. Larger ones are still to go.",
+  "options": [
+    {
+      "name": "Add it to the next smallest",
+      "good": "Another account could close soon.",
+      "but": "A larger one may charge more."
+    },
+    {
+      "name": "Add it to the highest rate",
+      "good": "Less goes on interest.",
+      "but": "It may be a long time before one closes."
+    },
+    {
+      "name": "Save it for a month or two",
+      "good": "There is cash for a surprise.",
+      "but": "The other debts wait."
+    }
+  ],
+  "ask": [
+    "What was the monthly payment on that card?",
+    "What is the next balance on your list?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}

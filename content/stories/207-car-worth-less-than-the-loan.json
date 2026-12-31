@@ -1,0 +1,61 @@
+{
+  "slug": "car-worth-less-than-the-loan",
+  "order": 207,
+  "status": "draft",
+  "basis": "post",
+  "country": "US",
+  "question": "I owe $22,000 on a car worth $4,000. Keep it or let it go?",
+  "topics": [
+    "behind",
+    "spending"
+  ],
+  "snapshot": {
+    "currency": "USD",
+    "household": "Divorced",
+    "work": "Employed",
+    "income": null,
+    "debts": [
+      {
+        "type": "Car loan",
+        "amount": 22000,
+        "ratePercent": null,
+        "monthlyPayment": null
+      }
+    ],
+    "savings": null,
+    "goals": [
+      {
+        "name": "Replace the car",
+        "amount": null,
+        "by": null
+      }
+    ],
+    "outgoings": []
+  },
+  "situation": "A divorce left one income. The car needs $2,500 of engine work and $1,500 to register it in a new state, and bankruptcy papers have just been filed.",
+  "options": [
+    {
+      "name": "Let the car go in the bankruptcy",
+      "good": "The loan may end with it.",
+      "but": "You need another way to get to work."
+    },
+    {
+      "name": "Keep it and carry on paying",
+      "good": "You have the same car.",
+      "but": "You pay far more than it is worth."
+    },
+    {
+      "name": "Ask if the loan can be cut to its value",
+      "good": "The payment could drop.",
+      "but": "Not every route allows it."
+    }
+  ],
+  "ask": [
+    "What would a basic used car cost?",
+    "Does your employer offer legal cover?"
+  ],
+  "support": [],
+  "sources": [],
+  "lastChecked": null,
+  "adviserChecked": false
+}
