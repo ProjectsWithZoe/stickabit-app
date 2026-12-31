@@ -20,7 +20,7 @@
     },
     "debts": [
       {
-        "type": "Personal loan",
+        "type": "Debt",
         "amount": 9700,
         "ratePercent": 18,
         "monthlyPayment": null
@@ -32,7 +32,7 @@
         "monthlyPayment": 430
       },
       {
-        "type": "Loan",
+        "type": "Debt",
         "amount": 5400,
         "ratePercent": 15,
         "monthlyPayment": null
@@ -80,7 +80,7 @@
       }
     ]
   },
-  "situation": "A gap in work led to missed payments. There is a new job, a settlement being paid over 12 months and $1,500 saved.",
+  "situation": "Three months without work led to more debt. There is a new job, a settlement being paid over 12 months and $1,500 saved.",
   "options": [
     {
       "name": "Send most of it to debt",

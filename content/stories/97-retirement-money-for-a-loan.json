@@ -3,7 +3,7 @@
   "order": 97,
   "status": "draft",
   "basis": "post",
-  "country": "US",
+  "country": null,
   "question": "I took $9,500 from retirement savings to clear a loan. What do I do with the freed money?",
   "topics": [
     "paying-off"
@@ -15,7 +15,7 @@
     "income": {
       "amount": 130000,
       "period": "year",
-      "tax": "before"
+      "tax": "unknown"
     },
     "debts": [
       {

@@ -3,7 +3,7 @@
   "order": 189,
   "status": "draft",
   "basis": "post",
-  "country": "US",
+  "country": null,
   "question": "I’ve been laid off and I’m $400 behind. What can I do this week?",
   "topics": [
     "behind"
@@ -21,7 +21,7 @@
         "monthlyPayment": null
       }
     ],
-    "savings": 0,
+    "savings": null,
     "goals": [
       {
         "name": "Catch up",

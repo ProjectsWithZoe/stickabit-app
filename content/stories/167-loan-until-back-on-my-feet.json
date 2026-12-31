@@ -13,14 +13,7 @@
     "household": null,
     "work": null,
     "income": null,
-    "debts": [
-      {
-        "type": "Possible loan",
-        "amount": 3000,
-        "ratePercent": null,
-        "monthlyPayment": null
-      }
-    ],
+    "debts": [],
     "savings": 0,
     "goals": [
       {

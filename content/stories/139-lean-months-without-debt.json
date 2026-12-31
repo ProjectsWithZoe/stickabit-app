@@ -13,11 +13,7 @@
     "currency": "USD",
     "household": "Couple",
     "work": "Running a small business",
-    "income": {
-      "amount": 830,
-      "period": "month",
-      "tax": "after"
-    },
+    "income": null,
     "debts": [],
     "savings": null,
     "goals": [

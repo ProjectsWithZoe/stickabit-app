@@ -12,7 +12,7 @@
   ],
   "snapshot": {
     "currency": "USD",
-    "household": "Supports a parent",
+    "household": null,
     "work": "Self-employed contractor",
     "income": {
       "amount": 6000,

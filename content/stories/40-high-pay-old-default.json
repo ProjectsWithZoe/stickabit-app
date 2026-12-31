@@ -11,7 +11,7 @@
   "snapshot": {
     "currency": "GBP",
     "household": "Owns two homes",
-    "work": "Employed",
+    "work": null,
     "income": {
       "amount": 110000,
       "period": "year",

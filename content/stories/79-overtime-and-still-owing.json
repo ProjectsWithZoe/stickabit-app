@@ -3,7 +3,7 @@
   "order": 79,
   "status": "draft",
   "basis": "post",
-  "country": "US",
+  "country": null,
   "question": "I work about 60 hours a week and still owe $10,000 on cards. What else could move it?",
   "topics": [
     "paying-off",
@@ -37,7 +37,7 @@
     ],
     "outgoings": []
   },
-  "situation": "A year of unexpected bills went on credit cards. There is no more overtime to take, and the next goals are a baby, a home and a newer car.",
+  "situation": "A year of unexpected bills went on credit cards. A second job on top of the overtime would be too much, and the next goals are a baby, a home and a newer car.",
   "options": [
     {
       "name": "Ask for a lower rate",

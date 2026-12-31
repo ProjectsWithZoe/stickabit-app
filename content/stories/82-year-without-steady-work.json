@@ -28,7 +28,7 @@
         "monthlyPayment": null
       }
     ],
-    "savings": 0,
+    "savings": null,
     "goals": [
       {
         "name": "Get full-time work",

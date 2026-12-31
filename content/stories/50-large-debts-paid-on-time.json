@@ -3,7 +3,7 @@
   "order": 50,
   "status": "draft",
   "basis": "post",
-  "country": "US",
+  "country": null,
   "question": "I pay $2,000 or more a month and interest takes most of it. What could change that?",
   "topics": [
     "paying-off"

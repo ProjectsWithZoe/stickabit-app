@@ -10,7 +10,7 @@
   ],
   "snapshot": {
     "currency": "USD",
-    "household": "Lives alone",
+    "household": "Single",
     "work": null,
     "income": null,
     "debts": [],
@@ -24,7 +24,7 @@
     ],
     "outgoings": []
   },
-  "situation": "A one-person household expected to have to repay over several years. A lawyer found that the debts could be cleared instead.",
+  "situation": "A single person expected to have to repay over several years. A lawyer found that the debts could be cleared instead.",
   "options": [
     {
       "name": "Start an emergency fund",

@@ -15,7 +15,7 @@
     "income": null,
     "debts": [
       {
-        "type": "Car loan in a parent’s name",
+        "type": "Car loan",
         "amount": null,
         "ratePercent": null,
         "monthlyPayment": null
@@ -24,14 +24,14 @@
     "savings": 30000,
     "goals": [
       {
-        "name": "Make savings last until the pension starts",
+        "name": "Make savings last until next year",
         "amount": null,
-        "by": "Next year"
+        "by": null
       }
     ],
     "outgoings": []
   },
-  "situation": "She retired early and has about $30,000 to last until her pension starts next year. The car loan is two months behind, with about $600 owed.",
+  "situation": "She retired early and has about $30,000 to last until next year. The car loan is two months behind, with about $600 owed.",
   "options": [
     {
       "name": "Show her how long the savings last",

@@ -12,7 +12,7 @@
   "snapshot": {
     "currency": "GBP",
     "household": "Married, living in the family home",
-    "work": "Full-time, manual work",
+    "work": "Manual work",
     "income": {
       "amount": 1900,
       "period": "month",

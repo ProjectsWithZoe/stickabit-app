@@ -3,7 +3,7 @@
   "order": 153,
   "status": "draft",
   "basis": "post",
-  "country": "US",
+  "country": null,
   "question": "My partner covered my costs for a year. How do we set up paying it back?",
   "topics": [
     "family",
@@ -18,7 +18,7 @@
       {
         "type": "Owed to a partner",
         "amount": null,
-        "ratePercent": 0,
+        "ratePercent": null,
         "monthlyPayment": null
       }
     ],
@@ -27,7 +27,7 @@
       {
         "name": "Repay a partner",
         "amount": null,
-        "by": "In about three years"
+        "by": null
       }
     ],
     "outgoings": []

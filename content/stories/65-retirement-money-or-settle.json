@@ -21,7 +21,7 @@
         "monthlyPayment": 3000
       }
     ],
-    "savings": 160000,
+    "savings": null,
     "goals": [
       {
         "name": "End the minimum payments",

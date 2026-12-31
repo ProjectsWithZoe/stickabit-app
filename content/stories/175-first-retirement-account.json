@@ -14,7 +14,7 @@
     "work": null,
     "income": null,
     "debts": [],
-    "savings": 7500,
+    "savings": null,
     "goals": [
       {
         "name": "Pay in the full amount each year",

@@ -15,7 +15,7 @@
     "income": {
       "amount": 90000,
       "period": "year",
-      "tax": "before"
+      "tax": "unknown"
     },
     "debts": [
       {

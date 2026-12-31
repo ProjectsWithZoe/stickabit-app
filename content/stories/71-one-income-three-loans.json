@@ -11,8 +11,8 @@
   ],
   "snapshot": {
     "currency": "USD",
-    "household": "Lives alone",
-    "work": "Full-time",
+    "household": "Single",
+    "work": "Employed",
     "income": {
       "amount": 78000,
       "period": "year",

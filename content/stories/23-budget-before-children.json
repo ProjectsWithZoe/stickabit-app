@@ -88,6 +88,14 @@
       {
         "name": "Subscriptions",
         "monthly": 70
+      },
+      {
+        "name": "Saving for yearly costs",
+        "monthly": 300
+      },
+      {
+        "name": "Broadband and TV licence",
+        "monthly": 50
       }
     ]
   },

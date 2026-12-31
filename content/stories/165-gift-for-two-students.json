@@ -15,7 +15,7 @@
     "work": null,
     "income": null,
     "debts": [],
-    "savings": 10000,
+    "savings": null,
     "goals": [
       {
         "name": "Emergency fund for each child",

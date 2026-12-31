@@ -12,7 +12,7 @@
   "snapshot": {
     "currency": "USD",
     "household": "Renting in a city",
-    "work": "Full-time, in a new job",
+    "work": "Employed, in a new job",
     "income": {
       "amount": 75000,
       "period": "year",

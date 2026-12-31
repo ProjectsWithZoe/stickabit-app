@@ -31,7 +31,7 @@
         "type": "Student loans",
         "amount": null,
         "ratePercent": null,
-        "monthlyPayment": 750
+        "monthlyPayment": null
       }
     ],
     "savings": null,
@@ -69,7 +69,7 @@
   ],
   "ask": [
     "What does the household spend now, with five people?",
-    "Which car could you manage without?"
+    "How much lower would the payment need to be?"
   ],
   "support": [],
   "sources": [],

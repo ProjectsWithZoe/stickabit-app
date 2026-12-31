@@ -3,7 +3,7 @@
   "order": 150,
   "status": "draft",
   "basis": "post",
-  "country": "US",
+  "country": null,
   "question": "My brother and sister will each inherit over $200,000. How could it last them?",
   "topics": [
     "family",

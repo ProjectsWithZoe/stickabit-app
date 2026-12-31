@@ -3,7 +3,7 @@
   "order": 83,
   "status": "draft",
   "basis": "post",
-  "country": "US",
+  "country": null,
   "question": "I cleared nearly $10,000 of card debt from university. What next for that money?",
   "topics": [
     "saving",
@@ -12,7 +12,7 @@
   "snapshot": {
     "currency": "USD",
     "household": null,
-    "work": "Full-time, first job",
+    "work": "Employed, first job after university",
     "income": null,
     "debts": [],
     "savings": null,
@@ -25,7 +25,7 @@
     ],
     "outgoings": []
   },
-  "situation": "Card spending built up during a degree. A first full-time job paid it all off.",
+  "situation": "Card spending built up during a degree. A first job after it paid it all off.",
   "options": [
     {
       "name": "Save the old payment",

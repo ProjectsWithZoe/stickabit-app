@@ -3,7 +3,7 @@
   "order": 190,
   "status": "draft",
   "basis": "post",
-  "country": "US",
+  "country": null,
   "question": "I have no income and an eviction notice. What can I still do about the rent?",
   "topics": [
     "behind"
@@ -21,7 +21,7 @@
         "monthlyPayment": null
       }
     ],
-    "savings": 0,
+    "savings": null,
     "goals": [
       {
         "name": "Find somewhere to stay",

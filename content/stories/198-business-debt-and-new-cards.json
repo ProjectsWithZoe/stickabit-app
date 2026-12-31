@@ -12,10 +12,10 @@
   "snapshot": {
     "currency": "USD",
     "household": null,
-    "work": "Former business owner",
+    "work": null,
     "income": null,
     "debts": [],
-    "savings": 0,
+    "savings": null,
     "goals": [
       {
         "name": "Emergency fund",

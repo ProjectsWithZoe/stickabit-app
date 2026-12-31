@@ -10,7 +10,7 @@
   ],
   "snapshot": {
     "currency": "USD",
-    "household": "Couple",
+    "household": null,
     "work": null,
     "income": null,
     "debts": [],

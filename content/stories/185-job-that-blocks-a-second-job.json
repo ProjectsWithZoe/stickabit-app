@@ -15,10 +15,10 @@
     "income": {
       "amount": 45000,
       "period": "year",
-      "tax": "before"
+      "tax": "unknown"
     },
     "debts": [],
-    "savings": 0,
+    "savings": null,
     "goals": [
       {
         "name": "Cover food and fuel",

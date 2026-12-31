@@ -3,7 +3,7 @@
   "order": 42,
   "status": "draft",
   "basis": "post",
-  "country": "US",
+  "country": null,
   "question": "Gambling left me overdrawn with several loans. Where do I start?",
   "topics": [
     "behind",

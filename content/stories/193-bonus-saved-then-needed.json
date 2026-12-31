@@ -3,7 +3,7 @@
   "order": 193,
   "status": "draft",
   "basis": "post",
-  "country": "US",
+  "country": null,
   "question": "I saved $200 of a bonus and needed it for food a week later. Is saving still worth it?",
   "topics": [
     "saving",
@@ -15,7 +15,7 @@
     "work": "Employed",
     "income": null,
     "debts": [],
-    "savings": 0,
+    "savings": null,
     "goals": [
       {
         "name": "Emergency fund",

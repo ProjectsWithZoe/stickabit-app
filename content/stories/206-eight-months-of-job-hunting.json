@@ -1,10 +1,10 @@
 {
-  "slug": "after-severance-runs-out",
+  "slug": "eight-months-of-job-hunting",
   "order": 206,
   "status": "draft",
   "basis": "post",
   "country": "US",
-  "question": "My severance is running out and there is no job yet. Do I start bankruptcy now?",
+  "question": "Eight months of job hunting and no offer yet. Do I start bankruptcy now?",
   "topics": [
     "behind"
   ],
@@ -13,14 +13,7 @@
     "household": "Homeowner",
     "work": "Out of work for eight months",
     "income": null,
-    "debts": [
-      {
-        "type": "Mortgage",
-        "amount": null,
-        "ratePercent": null,
-        "monthlyPayment": null
-      }
-    ],
+    "debts": [],
     "savings": null,
     "goals": [
       {
@@ -36,7 +29,7 @@
     ],
     "outgoings": []
   },
-  "situation": "A long career in technology ended with a layoff eight months ago. Many final interviews have not led to an offer, and a home may be lost.",
+  "situation": "A long career in technology ended with a layoff and a severance payment. Many final interviews have not led to an offer, and a home may be lost.",
   "options": [
     {
       "name": "Go ahead with the lawyer",
@@ -44,9 +37,9 @@
       "but": "The home may be affected."
     },
     {
-      "name": "Call the mortgage lender first",
-      "good": "There may be a pause for lost income.",
-      "but": "It is usually for a limited time."
+      "name": "Work out the home costs first",
+      "good": "You know how long you can keep up with them.",
+      "but": "It does not bring any money in."
     },
     {
       "name": "Take interim work while searching",
@@ -55,7 +48,7 @@
     }
   ],
   "ask": [
-    "How many months of the mortgage could you still pay?",
+    "How many months of home costs could you still pay?",
     "What would the lawyer need to know about the home?"
   ],
   "support": [],

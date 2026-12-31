@@ -32,7 +32,7 @@
         "monthlyPayment": null
       }
     ],
-    "savings": 0,
+    "savings": null,
     "goals": [
       {
         "name": "Clear the rest of the debt",

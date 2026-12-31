@@ -3,7 +3,7 @@
   "order": 182,
   "status": "draft",
   "basis": "post",
-  "country": "US",
+  "country": null,
   "question": "A vet quoted $3,400 and I had $140. How do I plan for bills like that?",
   "topics": [
     "spending",
@@ -17,22 +17,22 @@
     "debts": [
       {
         "type": "Vet bill on credit",
-        "amount": 400,
+        "amount": null,
         "ratePercent": null,
         "monthlyPayment": null
       }
     ],
-    "savings": 0,
+    "savings": null,
     "goals": [
       {
         "name": "Repay the vet bill",
-        "amount": 400,
+        "amount": null,
         "by": "In six months"
       }
     ],
     "outgoings": []
   },
-  "situation": "A smaller $400 bill went on credit, to be repaid over six months.",
+  "situation": "A smaller $400 bill was partly paid, and the rest is on credit over six months.",
   "options": [
     {
       "name": "Save a small amount each month for pets",

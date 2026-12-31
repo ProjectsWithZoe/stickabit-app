@@ -3,7 +3,7 @@
   "order": 156,
   "status": "draft",
   "basis": "post",
-  "country": "US",
+  "country": null,
   "question": "I’m about to graduate with a $510,000 settlement. What do I decide first?",
   "topics": [
     "saving",
@@ -15,7 +15,7 @@
     "work": "Studying, about to graduate",
     "income": null,
     "debts": [],
-    "savings": 510000,
+    "savings": null,
     "goals": [
       {
         "name": "Buy a home",

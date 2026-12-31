@@ -28,13 +28,13 @@
         "monthlyPayment": 250
       },
       {
-        "type": "Loan",
+        "type": "Debt",
         "amount": 6300,
         "ratePercent": 10,
         "monthlyPayment": 180
       },
       {
-        "type": "Credit card",
+        "type": "Debt",
         "amount": 2700,
         "ratePercent": 21,
         "monthlyPayment": 58
@@ -52,7 +52,7 @@
         "monthlyPayment": 130
       },
       {
-        "type": "Personal loan",
+        "type": "Debt",
         "amount": 700,
         "ratePercent": 30,
         "monthlyPayment": 35
@@ -73,7 +73,7 @@
     ],
     "outgoings": []
   },
-  "situation": "A one-person household owes about $30,000 across seven debts, and bills use about 95% of pay. The car needs another $500 of work within two months.",
+  "situation": "Someone paying all the bills alone owes about $30,000 across seven debts, and bills use about 95% of pay. The car needs another $500 of work within two months.",
   "options": [
     {
       "name": "Set aside the $500 for the car",
@@ -81,7 +81,7 @@
       "but": "$900 is left for everything else."
     },
     {
-      "name": "Clear the $700 loan",
+      "name": "Clear the $700 debt",
       "good": "A $35 payment at 30% interest ends.",
       "but": "After the repair, about $200 is left."
     },

@@ -99,7 +99,7 @@
         "monthly": 80
       },
       {
-        "name": "Fuel",
+        "name": "Gas",
         "monthly": 60
       },
       {
@@ -116,7 +116,7 @@
       }
     ]
   },
-  "situation": "Cards, student loans and medical bills add up to about $80,000. The home is worth about $180,000, with $130,000 of that owned outright.",
+  "situation": "Cards and student loans add up to about $80,000, with medical bills on top. The home is worth about $180,000, and about $130,000 of that is equity.",
   "options": [
     {
       "name": "Ask for hardship rates on the cards",

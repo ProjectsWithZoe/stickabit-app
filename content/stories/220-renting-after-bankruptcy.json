@@ -3,7 +3,7 @@
   "order": 220,
   "status": "draft",
   "basis": "post",
-  "country": "US",
+  "country": null,
   "question": "I rent and lease a car. What would bankruptcy change?",
   "topics": [
     "behind",
@@ -38,7 +38,7 @@
     ],
     "outgoings": []
   },
-  "situation": "A single person in their twenties can’t cover the debts and living costs from one wage. Buying a home is not planned.",
+  "situation": "One wage has to cover the debts and all the living costs. Buying a home is not planned.",
   "options": [
     {
       "name": "Ask a lawyer about both leases",

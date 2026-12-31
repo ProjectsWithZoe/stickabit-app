@@ -21,7 +21,7 @@
         "monthlyPayment": null
       }
     ],
-    "savings": 0,
+    "savings": null,
     "goals": [
       {
         "name": "Keep the home or its value",

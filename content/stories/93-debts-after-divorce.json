@@ -3,7 +3,7 @@
   "order": 93,
   "status": "draft",
   "basis": "post",
-  "country": "US",
+  "country": null,
   "question": "I earn $85,000 after a divorce and it all goes on debt. What else is there besides settling?",
   "topics": [
     "paying-off"
@@ -48,7 +48,7 @@
   "options": [
     {
       "name": "Look at a cheaper car",
-      "good": "The biggest bill after debt could shrink.",
+      "good": "A $760 monthly bill could shrink.",
       "but": "You may owe more than it sells for."
     },
     {

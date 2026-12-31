@@ -3,7 +3,7 @@
   "order": 125,
   "status": "draft",
   "basis": "post",
-  "country": "US",
+  "country": null,
   "question": "My car costs $800 a month and I’m still studying. Keep it, sell it or swap it?",
   "topics": [
     "paying-off",

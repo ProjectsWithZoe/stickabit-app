@@ -13,7 +13,7 @@
   "snapshot": {
     "currency": "USD",
     "household": "Couple with children",
-    "work": "One full-time earner",
+    "work": "One earner",
     "income": null,
     "debts": [
       {
@@ -23,7 +23,7 @@
         "monthlyPayment": null
       }
     ],
-    "savings": null,
+    "savings": 0,
     "goals": [
       {
         "name": "Keep the cards clear",

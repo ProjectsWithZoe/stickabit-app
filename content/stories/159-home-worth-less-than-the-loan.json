@@ -11,7 +11,7 @@
   ],
   "snapshot": {
     "currency": "USD",
-    "household": "Homeowner, living alone",
+    "household": "Homeowner",
     "work": "Employed",
     "income": null,
     "debts": [

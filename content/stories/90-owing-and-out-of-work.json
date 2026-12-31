@@ -3,7 +3,7 @@
   "order": 90,
   "status": "draft",
   "basis": "post",
-  "country": "US",
+  "country": null,
   "question": "I owe $50,000 and have just lost my job. What can I do first?",
   "topics": [
     "behind"
@@ -36,7 +36,7 @@
     ],
     "outgoings": []
   },
-  "situation": "Work stopped less than two months ago. The debt built up before then and there is no pay coming in.",
+  "situation": "Work stopped less than two months ago. There is no pay coming in.",
   "options": [
     {
       "name": "Tell the lenders now",
